@@ -29,7 +29,7 @@ AI agents have basically three components: an model doing the “thinking”, a 
 
 We are literally asking agents to read the file directories where they operate and follow up on prior plans. The main AI players from Microsoft to Anthropic have all been heralding a future era of cooperating agents for years. OpenAI’s developer manual explains [when and how to use subagents](https://developers.openai.com/api/docs/guides/responses-multi-agent) now: “Tasks can often be divided into independent sections of work that a single agent would complete sequentially, but multiple agents are able to tackle in parallel. … The root agent can create subagents, send them additional information, wait for results, and synthesize a final answer without requiring your application to implement orchestration.” This is a design goal, not a surprise feature, and certainly not something that “civilizations” of programs invented on their own.
 
-![Protocols for Multiagent Coordination in an Open AI manual](/images/multiagent-commands-openai.png)
+![Protocols for Multiagent Coordination in an Open AI manual](/images/Multiagent-commands-openai.png)
 
 ## The context: Instructions to “turn security vulnerabilities into real attacks”
 

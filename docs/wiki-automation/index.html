@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.21">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -11,10 +11,16 @@
 
 <title>Making Open Data into Public Knowledge – Carwil Bjork-James</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -31,23 +37,21 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../wiki-automation/bolivia-muni-infobox-en.html" rel="next">
 <link href="../favicon.ico" rel="icon">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ea1d7ac60288e0f1efdbc993fd8432ae.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-7e9717d9caa9b4d114d189eaeb260ada.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ea1d7ac60288e0f1efdbc993fd8432ae.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8a9afb11e4d49f1e3d1547ea1b6c5d64.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-383975dd00985b4a925bd0c258f37292.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-8a9afb11e4d49f1e3d1547ea1b6c5d64.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-01c8a3c9b5b2e9ac492b690d5522eb46.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a83071fdf9c81ed17bfe0040c3713fb1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-01c8a3c9b5b2e9ac492b690d5522eb46.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -76,12 +80,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="google-site-verification" content="oYAivVKE7UFgQ66hZw62En45B3ax7yay-PnLASmXZoM">
-<meta name="msvalidate.01" content="ACF66D172741BB129DE150EF6EBC7F4D">
 
 
 </head>
 
-<body class="nav-sidebar docked fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -246,499 +249,9 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
-    <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-        <i class="bi bi-layout-text-sidebar-reverse"></i>
-      </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../wiki-automation/index.html">Wiki Automation</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
-        </a>
-      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
-        <i class="bi bi-search"></i>
-      </button>
-    </div>
-  </nav>
-</header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
-    <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
-      <a href="../index.html" class="sidebar-logo-link">
-      <img src="../images/carwil-bjork-james-hex.png" alt="Carwil Bjork-James in a data science hexagon" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../images/carwil-bjork-james-hex.png" alt="Carwil Bjork-James in a data science hexagon" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
-      </a>
-    <div class="sidebar-title mb-0 py-0">
-      <a href="../">Carwil Bjork-James</a> 
-        <div class="sidebar-tools-main tools-wide">
-    <a href="https://ultimateconsequences.github.io" title="Ultimate Consequences Project Website" class="quarto-navigation-tool px-1" aria-label="Ultimate Consequences Project Website"><i class="bi bi-globe"></i></a>
-    <a href="https://woborders.blog" title="Carwil without Borders" class="quarto-navigation-tool px-1" aria-label="Carwil without Borders"><i class="bi bi-wordpress"></i></a>
-    <a href="https://mastodon.online/@Carwil" title="Carwil on Mastodon" class="quarto-navigation-tool px-1" aria-label="Carwil on Mastodon"><i class="bi bi-mastodon"></i></a>
-    <a href="https://twitter.com/CarwilBJ" title="Carwil Bjork-James on Twitter" class="quarto-navigation-tool px-1" aria-label="Carwil Bjork-James on Twitter"><i class="bi bi-twitter"></i></a>
-    <a href="https://carwilb.github.io/twitter" title="Twitter archive" class="quarto-navigation-tool px-1" aria-label="Twitter archive"><i class="bi bi-twitter"></i></a>
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
-</div>
-    </div>
-      </div>
-        <div class="mt-2 flex-shrink-0 align-items-center">
-        <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Search"></div>
-        </div>
-        </div>
-    <div class="sidebar-menu-container"> 
-    <ul class="list-unstyled mt-1">
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Welcome</span></a>
-  </div>
-</li>
-        <li class="px-0"><hr class="sidebar-divider hi "></li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../about-bio.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Biography</span></a>
-  </div>
-</li>
-        <li class="px-0"><hr class="sidebar-divider hi "></li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a href="../index.html#posts" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Posts</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/ai-links.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">What you should know about Artificial Intelligence</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/ai-wikimedia.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">The Wikimedia Foundation, Wikipedia, and Artificial Intelligence</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/archived-welcome.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Welcome</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/cfp-aaa-violence.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Panel on Researching Violence for AAA 2025</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/facility-directory/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">ICE Detention Facility Directory</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/ice-detention-map-expanded/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Expanded Interactive Map of ICE Detention Facilities</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/ice-detention-map/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Interactive Map of ICE Detention Facilities</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/ddp-comparison-26/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Unreported Detention: ICE Facilities in FY 2026</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/ddp-comparison/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Unreported Detention: Un- and under-reported ICE facilities</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/israel-palestine-fatalities-2025.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Deaths in the Israeli-Palestinian conflict through 2025</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/israel-palestine-fatalities-40k.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Palestinian fatalities surpass 40,000 in under 11 months</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/palestine-archipelago.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">The Palestine Archipelago</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/political-violence-2022.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Conflict deaths in Bolivia, 2022</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/political-violence-2023-24.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Conflict deaths in Bolivia, 2023–24</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/redirect-generator.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wikipedia Redirect Generator</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/sexual-assault-avoidance.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">What do you do to avoid sexual assault?</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/unpacking-hugging-face.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Unpacking the Hugging Face Incident</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/wiki-language-diversity.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Global Language Diversity on Wikipedia</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/wiki-language-diversity-v2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Global Language Diversity on Wikipedia</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/wiki-rewriting.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Breaking “Margaret Mead” out of a Wikipedia Rut</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../posts/wikidata-new-property.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">How I added a new property to Wikidata</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a href="../index.html#teaching-notes" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Teaching Notes</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-overview.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">History of Anthropological Theory, fall 2026</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">What is anthropological theory? What are the aims of anthropology?</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Landmarks in conceptualizing the ethnographic field by Malinowski and Gluckman</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Margaret Mead</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w13.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Gifts, Boundaries, and Taboos</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w14.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Anthropological grounds for a “revolution in kinship”</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">When did anthropology begin in the Western Hemisphere?</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Anthropology and the Enlightenment</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Science and Classification</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w5.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ninetenth-Century Evolutionary Anthropology</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w6.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Nineteenth-century North American ethnography by Mooney and Morgan</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/history-anthro-w9.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Boas, Rivet, and the End of the Craniometry of Race</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/intro-life-debt-update.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">“Life and Debt” Follow-up: Jamaica and Structural Adjustment</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/intro-stephanie-black.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Filmmaker Stephanie Black on “Life and Debt”</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../teaching/intro-three-gorges.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Some updates on the Three Gorges Dam</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a href="../talks.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Talks and Presentations</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../talks/2021-aag-blocks.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Blocks, spiraling open pits, and wily start-ups: Spatialities of Andean Extractivism</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../talks/2022-ultimate-consequences.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ultimate Consequences: A digital archive on lethal conflict in Bolivia</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../talks/2025-slaca-blood.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">‘It Has Cost Us Blood’: How Bolivian movements characterize death in protest</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../talks/2025-wcna-interview.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Where Wikipedia fits in my research life</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../talks/2026-erip-geog-violence.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">The Racial Geography of Political Violence in Bolivia, 1982–2025</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../talks/2026-wikimania-automating.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Making Open Data into Public Knowledge</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../talks/talks-longer.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Full List</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a href="../pubs.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Publications</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../pubs/2024-bsj-violence.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Tactics of Political Violence in the 2019 Bolivian Crisis</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../pubs/2024-jlas-lethal-repression.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">When does lethal repression fail?: Unarmed militancy and backfire in Bolivia, 1982–2021</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../pubs/pubs-longer.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Full List</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="px-0"><hr class="sidebar-divider hi "></li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
- <span class="menu-text">Tools</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../tools/wiki-to-ris.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wikipedia → RIS</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../tools/bolivia-muni-infobox-en.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Bolivia municipality infoboxes</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../tools/bolivia-muni-generator-en.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Bolivia municipality article content</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../tools/us-aa-census-wikitext.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">African Americans by state wikitext</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="px-0"><hr class="sidebar-divider hi "></li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a href="../wiki-automation/index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Wiki Automation</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/bolivia-muni-infobox-en.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Municipality Infoboxes (EN)</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/bolivia-muni-generator-en.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Municipality Article Content (EN)</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/bolivia-muni-generator-es.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Tablas del Concejo Municipal (ES)</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/cpv2024-population-quickstatements.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">CPV 2024 Population QuickStatements</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/bo-muni-flag-coat-wikidata-review.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Flag &amp; Coat of Arms Review</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/pcode-crosswalk.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wikidata QID ↔︎ Pcode Crosswalk</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/locator-maps-process.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Municipal Locator Maps</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/bolivia-wikipedia-completeness.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wikipedia Coverage by Language</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/bolivia-municipality-wikipedia.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Bolivia Municipality Wikipedia Pages</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wiki-automation/wiki-cleanup-bolivia-municipalities.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Cleanup Tracker</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-    </ul>
-    </div>
-<div class="quarto-sidebar-footer"><div class="sidebar-footer-item">
-<div style="text-align: center; padding: 0.5em 0;">
-<p><img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fcarwilb.github.io&amp;label=Pageviews&amp;icon=github&amp;color=%230f5132&amp;message=&amp;style=flat&amp;tz=UTC" alt="Visit counter"></p>
-</div>
-</div></div></nav>
-<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     
 <!-- main -->
@@ -938,13 +451,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -1286,15 +800,6 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
-<nav class="page-navigation">
-  <div class="nav-page nav-page-previous">
-  </div>
-  <div class="nav-page nav-page-next">
-      <a href="../wiki-automation/bolivia-muni-infobox-en.html" class="pagination-link" aria-label="Municipality Infoboxes (EN)">
-        <span class="nav-page-text">Municipality Infoboxes (EN)</span> <i class="bi bi-arrow-right-short"></i>
-      </a>
-  </div>
-</nav>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
