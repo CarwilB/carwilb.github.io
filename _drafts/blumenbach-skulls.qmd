@@ -1,0 +1,15 @@
+---
+title: "Blumenbach's Skull Collection"
+subtitle: "The founding figure of craniometry defined three of his racial types off of just 12 skulls"
+author: "Carwil Bjork-James
+date: "22 November 2026"
+image: /images/blumenbach/Bild_Blumenbach.jpg
+---
+
+Johann Friedrich Blumenbach
+
+The full transcription and data work now live on the teaching pages:
+
+- [Blumenbach's Skull Collection, Transcribed: The 1795 Index of Anthropological Materials](/teaching/blumenbach/)
+- [Index of the Author's Anthropological Materials (transcription)](/teaching/blumenbach/appendix)
+- [Rudolph Wagner's 1856 re-survey of the collection](/teaching/blumenbach/wagner)

@@ -1,0 +1,132 @@
+---
+title: "Blumenbach's Skull Collection, Transcribed"
+description: "A transcription and structured table of the appendix to Blumenbach's Anthropological Treatises cataloguing his famous collection of 82 skulls, with inferred racial categories for the unstated entries."
+date: "5 November 2026"
+image: /images/blumenbach/Bild_Blumenbach.jpg
+format:
+  html:
+    theme:
+      light: [cosmo, ../../historical.scss]
+      dark: [slate, ../../historical.scss]
+    page-layout: full
+execute:
+  echo: false
+  message: false
+  warning: false
+bibliography: references.bib
+---
+
+[This text and the underyling data work were produced by a combination of Posit AI and GLM 5.3 Flash under the following initial direction: *Using poppler tools extract pages 174 to 180 of data/Blumenbach-en.pdf to a short PDF of just that appendix.<br>Then examine those pages carefully (visually if necessary) and replicate them in Markdown form.*<br> *There are at least two forms of repetition, but transform the text into a one-numbered-item-one-sample tibble of the crania/skeletons listed on the first four pages of this appendix. Resolve duplicates like "72, 73, 74. Female Turk" into a single item. And interpret the long underline that are used as ditto marks as repetitions of the information above them.* <br> *Attempt to place items 29-82 in the racial categories (five races, but also several intermediate forms) used above that number. Include this result as a column in the tibble. Mark it as "\_inferred" at the end of the name. Also include gender, location (e.g., "of Kazan"), and age_category where the text does.* <br> *Present the text, tibble (as a searchable reactable), and pdf in a new post to this website.* <br> I have reviewed the full text, the inferred categorizations, and made a substantial correction to the racial categorization of Russian and other Eurasian peoples. (GLM 5.3. followed Blumenbach's text too literally.) **--\[CBJ\]**]{.aside}
+
+The 1865 English translation of Johann Friedrich Blumenbach's anthropological writings [@blumenbach1865] closes with a short index of the anthropological materials Blumenbach used: the skull collection for which he is remembered, fœtus specimens, hair samples, anatomical preparations, and his collection of portraits. The index occupies printed pages 155--161 of the volume.
+
+The full transcription, with the appendix’s footnotes set in the margin, is on the [appendix page](appendix.qmd); [the appendix as a PDF](/images/posts/Blumenbach-collection-index.pdf) is embedded at the bottom of both pages. The transcription on the appendix page was made from page images and cross-checked against the OCR text of [the same scan at the Internet Archive](https://archive.org/details/anthropological00bendgoog/page/n173/mode/1up).
+
+## The 82 “skulls of different Nations” as data
+
+Nos. 1--28 come with Blumenbach's own variety labels: the five "principal varieties" (Caucasian, Mongolian, Ethiopian, American, Malay) and three intermediate placements (Caucasian--Mongolian for the Cossacks, Caucasian--Ethiopian for the Egyptian mummy and Zingari, Mongolian--American for the Esquimaux). For Nos. 29--82 the labels stop, so the table below adds an inferred placement, `race_inferred`, using only the categories Blumenbach had already deployed above that number. Each inference records its basis in `inference_basis`; judgments of mine (rather than inferences anchored in the book's own statements) are flagged as such. The main anchors:
+
+- **The five-race recapitulation** (*On the Natural Variety of Mankind*, trans. Bendyshe, p. 304): the Caucasian race is "the Europeans, with the exception of the Lapps, and the rest of the true Finns," plus "the western Asiatics this side the Obi, the Caspian Sea, and the Ganges"; the Mongolian race takes in "the remaining inhabitants of Asia … and the Finnish populations of the cold part of Europe, the Lapps, &c." → the Finns (Nos. 41--43) go to Mongolian, not Caucasian, while the Russians (Nos. 45--63) and Tartars (Nos. 64--68) are securely Caucasian.
+- **The Tartar passage** (pp. 268--269). Blumenbach rejects the old "Tartar variety" label for the Mongolian variety: Buffon and his followers "have erroneously transferred to the genuine Tartars, who beyond a doubt belong to our first variety, the racial characters of the Mongols." The Tartars shade into the Mongolians through the Kirghis, but the transition runs between varieties, not through an intermediate placement of the Tartars themselves.
+- **The footnote to the list.** The Ruthenian (Russian) series, Nos. 45--63, "always more or less approaches the Mongolian, and is doubtless the product of mixed marriages." Read in context, this is a comment on admixture and skull diversity within a people Blumenbach elsewhere places firmly among the European Caucasians (p. 304), not an intermediate racial placement.
+- **Parallel labelled specimens.** Turk → Caucasian (No. 14); Calmuck → Mongolian (No. 15, and the "Calmuck of Orenburg" fœtus in section II); Zingari → Caucasian--Ethiopian (No. 24); Georgian → Caucasian (No. 1, Blumenbach's type specimen); Kazan Tatar → Caucasian (No. 11, the Caucasian exemplar for the *norma verticalis*).
+
+```{r data}
+# The transcription is encoded and the data objects written by
+# teaching/blumenbach/blumenbach-skulls.R (see its header for sources).
+
+library(tidyverse)
+library(reactable)
+
+# Resolve data dir whether chunks run from the project root,
+# the posts directory, or the post directory
+data_dir <- c("teaching/blumenbach/data", "blumenbach/data", "data") |>
+  keep(dir.exists) |>
+  first()
+
+blumenbach_skull_entries <- read_rds(file.path(data_dir, "blumenbach-skull-entries.rds"))
+blumenbach_skulls <- read_rds(file.path(data_dir, "blumenbach-skull-samples.rds"))
+```
+
+The collection holds **82 skulls** described in **67 catalogued entries**. Gender, location, and age category are recorded only where the printed text gives them. The catalogue compresses itself with comma-joined number runs ("72, 73, 74. Female Turk" is one entry for three skulls), ditto underlines, and implied continuations, all resolved in the data. The table below is generated by [blumenbach-skulls.R](blumenbach-skulls.R), which encodes the transcription and writes two data objects to `teaching/blumenbach/data/`: `blumenbach-skull-entries.rds`, shown below, and `blumenbach-skull-samples.rds`, the same information expanded to one row per numbered skull for analysis.
+
+### As catalogued: 67 entries
+
+The catalogue's own unit of description, with comma-joined number runs kept together (e.g. "72–74. Female Turk" is one entry for three skulls).
+
+
+```{r reactable-entries}
+#| column: screen-inset-right
+
+blumenbach_skull_entries |>
+  mutate(across(where(is.character), ~ replace_na(.x, "—"))) |>
+  reactable(
+    searchable = TRUE,
+    filterable = TRUE,
+    defaultPageSize = 15,
+    highlight = TRUE,
+    bordered = TRUE,
+    columns = list(
+      number = colDef(name = "No.", width = 70, sticky = "left"),
+      n = colDef(name = "Skulls", width = 60),
+      specimen = colDef(name = "Specimen (as catalogued)", minWidth = 180),
+      nation = colDef(name = "Nation", width = 110),
+      gender = colDef(name = "Gender", width = 75),
+      location = colDef(name = "Location", width = 110),
+      age_category = colDef(name = "Age", width = 70),
+      source = colDef(name = "Source / donor", minWidth = 140),
+      decanas_reference = colDef(name = "Decas citation", minWidth = 120),
+      race_stated = colDef(name = "Race (stated)", width = 140),
+      race_inferred = colDef(name = "Race (inferred)", width = 140),
+      inference_basis = colDef(name = "Inference basis", minWidth = 220)
+    )
+  )
+```
+
+
+### Race placements
+
+Counted per skull over all 82 samples. The nations column lists the peoples named in the catalogue for each placement (deduplicated, in order of first appearance, without their associated locations). Bracketed terms are editorial: the catalogue used a race-wide term where a nation is meant (\[American\] Indian, \[New York\] Creole), or named a people only by their location (Guinean, Congolese). Specimens labelled only by the variety name contribute no nation.
+
+```{r counts}
+blumenbach_skulls |>
+  mutate(race = coalesce(race_inferred, race_stated, "(unstated)")) |>
+  group_by(race) |>
+  summarise(
+    nations = str_flatten(unique(na.omit(nation)), ", "),
+    skulls = n(),
+    .groups = "drop"
+  ) |>
+  mutate(nations = replace_na(nations, "—")) |>
+  reactable(
+    searchable = TRUE,
+    defaultPageSize = 12,
+    columns = list(
+      race = colDef(name = "Race placement"),
+      nations = colDef(name = "Nations", minWidth = 280),
+      skulls = colDef(name = "Skulls")
+    )
+  )
+```
+
+### The three thinly sampled varieties, in Blumenbach's own words
+
+The inferred column never had to reach the American or Malay varieties—Nos. 29--82 are all Europeans, Volga-region peoples, or Africans—but Blumenbach's treatment of his three thinly documented varieties is worth gathering, since their sample sizes (2 Malays, 4 Americans including the Esquimaux) were as thin in 1795 as they appear in this table.
+
+- **Place in the scheme.** The five-variety scheme (§ 81, p. 264) makes the Caucasian the primeval variety, which "diverges in both directions into two, most remote and very different from each other; on the one side, namely, into the Ethiopian, and on the other into the Mongolian. The remaining two occupy the intermediate positions between that primeval one and these two extremes." Blumenbach's American variety "comprehends the inhabitants of America except the Esquimaux" (who belong to the Mongolian); the Malay "includes the islanders of the Pacific Ocean, together with the inhabitants of the Marianne, the Philippine, the Molucca and the Sunda Islands, and of the Malayan peninsula."
+
+- **Mongolian.** Colour yellow; "hair black, stiff, straight and scanty; head almost square"; a face "flat and depressed," its parts "running into one another" rather than distinct; "nose small, apish; cheeks usually globular, projecting outwardly; the opening of the eyelids narrow, linear; chin slightly prominent" (p. 265). In the *norma verticalis* demonstration (s. 61), the Reindeer Tungus skull is the dilated, flattened extreme opposite the "keeled" Ethiopian skull of Guinea, with the Georgian woman's skull as the symmetrical middle. The recapitulation adds the Lapps in Europe and the Esquimaux from Behring's Straits to Labrador and Greenland, "for the most part of a wheaten yellow, with scanty, straight, black hair," flat faces with laterally projecting cheek-bones, and narrowly slit eyelids (p. 304).
+
+- **American.** "Copper-coloured; hair black, straight and scanty; forehead short; eyes set very deep; nose somewhat apish, but prominent; the face invariably broad, with cheeks prominent, but not flat or depressed; its parts, if seen in profile, very distinct, and as it were deeply chiselled; the shape of the forehead and head in many artificially distorted" (p. 266). In the five-race recapitulation: "generally tan-coloured, or like molten copper, with long straight hair, and broad, but not withal flat face, but with strongly distinctive marks" (p. 304). On facial hair, Blumenbach insists the Americans are not naturally beardless: "the beard of the Americans is thin and scanty, as is also the case with so many Mongolian nations," and much of the apparent hairlessness is achieved by plucking.
+
+- **Malay.** "Tawny-coloured; hair black, soft, curly, thick and plentiful; head moderately narrowed \[above\], forehead slightly swelling; nose full, rather wide, as it were diffuse, end thick; mouth large, upper jaw somewhat prominent, with the parts of the face when seen in profile sufficiently prominent and distinct from each other" (p. 266). In the recapitulation: "generally of brownish colour (from clear mahogany to the very deepest chestnut), with thick black ringleted hair, broad noses and large mouth" (p. 304). In Blumenbach's own formulation the Malay "makes the transition from that medial variety \[Caucasian\] to the other extreme, namely, the Ethiopian"—so much so that the name was chosen on linguistic grounds, because peoples from Madagascar to Easter Island "use the Malay idiom." He even reports proposals to split the Otaheitans themselves "into two distinct races; the first paler in colour, of lofty stature," with features close to the Caucasian.
+
+Two contemporaries printed in the same volume already saw the trouble with these categories. The editor's preface quotes a modern anthropologist's summary that matches the appendix's intermediate headings—"the American is the passage from the Caucasian to the Mongolian; and the Malay, from the Caucasian to the Ethiopian"—while ranking the American and Malay as "divisions of an inferior rank." And Flourens's memoir concedes: "The Malay race is not a simple or a single race. Precise characteristics have been sought, but not yet found, by which to describe the American race."
+
+## The appendix as PDF
+
+{{< pdf /images/posts/Blumenbach-collection-index.pdf width=100% height=800px border=1 >}}
+
+<iframe src="https://archive.org/embed/anthropologicalt00blum_0/page/155" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen>
+
+</iframe>

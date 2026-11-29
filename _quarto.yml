@@ -64,7 +64,7 @@ website:
       - href: index.qmd#teaching-notes
         text: Teaching Notes
         sort: "date desc" # Ensure this is aligned with 'contents' or under the section
-        contents: teaching/*
+        contents: teaching/**/*.qmd
       - href: talks.qmd
         text: Talks and Presentations
         sort: "date desc" # Ensure this is aligned with 'contents' or under the section

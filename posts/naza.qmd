@@ -1,0 +1,27 @@
+---
+title: Go see NAZA
+description: A note on the film NAZA and the targeting systems it documents
+author: Carwil Bjork-James
+date: 18 October 2026
+image: /images/naza-still-credit-naza-the-guardian-scaled-1.jpeg
+---
+
+They knew exactly what they were doing.
+
+Someone had devised an algorithm called "Daddy's Home." And when a cellphone belonging to a relative of a man on their list, their child or spouse, sent a message saying the target had made it, was in a house that he shared with his children, his spouse, his family... That's when the message would get set to the pilots to go ahead. And when the American-made explosives broke through the roof, the young men and women in the targeting room listened in on those same cellphones. They heard how the strike went. They evaluated its success.
+
+And weeks or months later, they confessed to this knowing, this part they played in killing, this responsibility, to a journalist on the roof of a building just across town from where they had played their deadly role.
+
+NAZA is haunting. Even for those who, like me, already knew codenames like "Daddy's Home." Like "Gospel": a list of targets. Like "Lavender": the rating system for every human being in the Strip, deciding whether to put them on the list. Like "power targets": the name for prominent buildings to be destroyed without further justification.
+
+If you don't know those words, go let the young soldiers who used them explain them to you. If you just saw the videos of what was done by them, go to understand how it happened. Either way, go to try to comprehend how all this can be packaged as a work, as a job, as a duty.
+
+## Further reading
+
+- [NAZA directors: "it's a film about systems of mass killings"](https://www.youtube.com/watch?v=0M2JcojZ7Ao)
+- [Interview](https://www.theguardian.com/film/video/2026/oct/16/naza-the-film-israel-does-not-want-you-to-see-video)
+- Investigative articles that overlap:
+  - [https://www.972mag.com/mass-assassination-factory-israel-calculated-bombing-gaza/](https://www.972mag.com/mass-assassination-factory-israel-calculated-bombing-gaza/)
+  - [https://www.972mag.com/lavender-ai-israeli-army-gaza/](https://www.972mag.com/lavender-ai-israeli-army-gaza/)
+  - [https://www.972mag.com/drones-grenades-gaza-chinese-autel/](https://www.972mag.com/drones-grenades-gaza-chinese-autel/)
+  - [https://www.972mag.com/israelis-logic-gaza-genocide/](https://www.972mag.com/israelis-logic-gaza-genocide/)

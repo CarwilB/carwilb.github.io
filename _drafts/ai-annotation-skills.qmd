@@ -1,0 +1,28 @@
+---
+title: AI models' capacity for cultural annotation is being oversold
+description: A case study in overly optimistic academic citation 
+author: Carwil Bjork-James
+date: 21 November 2026
+bibliography: references.bib
+reference-location: margin
+citation-location: margin
+image: /images/Meng2025-Diagram-clip-LLM.png
+---
+
+In 2023, researcher Stefano de Paoli was concerned about the possible use of Large Language Models in social science. "I do not concur," he wrote, "with the implicit uncritical views offered by other authors, which seem to take for granted that we can do qualitative analysis with LLMs, and therefore focus on building solutions." Instead, de Paoli conducted a small scale experiment showing uneven, and not especially impressive results for applying an LLM to Thematic Analysis. The LLM found 9 of 13 and 3 of 5 themes identified in previously pbulished research, which de Paoli summarized as "The results show that the model can infer most of the main themes from previous research." But de Paoli warned readers that, "This paper has been written also as a **provocation** *\[emphasis original\]*" and advised:
+
+> In the end, it does seem inevitable that qualitative researchers, especially in the social sciences, will have to engage with these models in ways that can help do their work better. For this, however, we would need to establish a set of methodological procedures which can ensure the quality and validity of the analysis. … I agree with Jiang et al. (2021) and Gao et al. (2023) that the likely scenario is not one of the human analysts being replaced by AI analysts, but one of a Human-AI collaboration. However, we also need to establish what can be methodologically valid. We need to address how to keep the ‘Human-in-the-loop’ about the decision made by the model and make room for the Human to intervene to address errors/hallucinations or increase validity.
+
+One can only imagined how suprised de Paoli must be to read citations of his study behind claims like:
+
+> "a growing body of work showing that GPT-based models can match or exceed human annotators in cultural and social-science coding tasks, including value classification, ideological labeling, emotion detection, and narrative analysis." [@dubourg2026]
+>
+> "Recent studies show that LLMs can achieve performance comparable to that of human annotators" [@liang2026]
+
+Both of these published articles list de Paoli alongside several other modest assessments of LLM's usefulness, alongside these:
+
+- Rathje et al. 2024 [@rathje2024] found that ChatGPT 4 models matched human-assigned codings for sentiments in text 63–68% of the time.
+- Gilardi et al. 2023 [@gilardi2023] found that ChatGPT "demonstrates adequate accuracy overall, considering the challenging tasks, number of classes, and zero-shot annotations," achieving accuracy rates of 59–83% depending on the task, for two-outcome ratings. (In such a situation, 50% would be the random chance result.)
+- Wright et al. 2026 [@wright2026] took on the most ambitious task, assessing the Big Five personality traits of a writer based on a short text. This task found a r=0.16–0.55 correlation with self-rating by the subject, which the authors improved to 0.30–0.53 by averaging across all LLMs evaluated.
+
+Liang and colleagues cite just these four. Dubourg and colleagues (2026) add in Pei 2023, which concerns summarizing neural network data, rather than any cultural or social-science task at all.

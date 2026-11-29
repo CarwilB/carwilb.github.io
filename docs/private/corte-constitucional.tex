@@ -1,0 +1,629 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  letterpaper,
+  DIV=11,
+  numbers=noendperiod]{scrartcl}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\KOMAoption{captions}{tableheading}
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Table of contents}
+\else
+  \newcommand\contentsname{Table of contents}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{List of Figures}
+\else
+  \newcommand\listfigurename{List of Figures}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{List of Tables}
+\else
+  \newcommand\listtablename{List of Tables}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Figure}
+\else
+  \newcommand\figurename{Figure}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Table}
+\else
+  \newcommand\tablename{Table}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Derechos territoriales de los sikuani},
+  pdfauthor={Carwil Bjork-James},
+  pdfkeywords={Colombia, indigenous peoples, Sikuani},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Derechos territoriales de los sikuani}
+\author{Carwil Bjork-James}
+\date{2026-11-20}
+\begin{document}
+\maketitle
+
+
+Comparto aquí mi testimonio sobre los derechos territoriales de los
+sikuani a la Corte Constitucional de Colombia, en el marco de un panel
+técnico en el caso de la comunidad sikuani de Barrulia, Auto 1453 del 14
+de octubre de 2026. Acción de tutela instaurada por Ricardo Camilo Niño
+Izquierdo en contra del Ministerio de Agricultura y Desarrollo Rural, la
+Agencia Nacional de Tierras, la Unidad para la Atención y Reparación
+Integral para las Víctimas, la Unidad de Restitución de Tierras, la
+Gobernación del Meta y la Alcaldía e Inspección de Policía de Puerto
+Gaitán.
+
+Hago mis comentarios antes del corte de forma individual. Mis
+conclusiones son mías y no pertenecen a mi institución.
+
+\section{Testimonio dado martes, el 17 de noviembre de 2026, en forma
+virtual}\label{testimonio-dado-martes-el-17-de-noviembre-de-2026-en-forma-virtual}
+
+Mi nombre es Carwil Bjork-James. Soy profesor asociado de antropología y
+de derecho en Vanderbilt University, ubicado en Nashville, Tennessee,
+Estados Unidos. Tengo un doctorado en antropología cultural de la
+Universidad de la Ciudad de Nueva York (CUNY) y un Máster de Políticas
+Públicas de la Universidad de Chicago en materia de políticas
+ambientales y de derechos humanos.
+
+Me han invitado a opinar sobre este caso en mi calidad de antropólogo y
+quiero abordar brevemente por qué el conocimiento antropológico es
+relevante para comprender las reivindicaciones de los sikuani. Los
+antropólogos nos ocupamos de las prácticas, tradiciones, creencias y
+formas de vida de las personas. La antropología, que surgió como una
+forma de sistematizar el conocimiento sobre pueblos considerados muy
+diferentes, presta atención a aquellas personas cuyo valor fue puesto en
+duda por quienes ostentaban el poder, que fueron marginadas por la
+conquista y que conservaron sus tradiciones y creencias cuando otros
+intentaron sustituirlas. Nuestra disciplina recopila pruebas mediante
+una observación prolongada y cercana, así como a través de la
+interacción directa y presencial.
+
+Mi ponencia de hoy se basa en la observación participante realizada
+durante décadas por investigadores que han pasado largas temporadas en
+los Llanos y la Altillanura, así como en mi propio trabajo, llevado a
+cabo entre 2007 y 2013, en el que realicé una investigación archivística
+e histórica sobre la historia de los pueblos sikuani e hiwi y los
+patrones de violencia que han sufrido. Mi propio trabajo de observación
+participante se ha centrado en Bolivia, sobre los movimientos sociales,
+la violencia y el cambio político.
+
+Los antropólogos que trabajaron directamente con los sikuani y los hiwi
+tuvieron que organizar su trabajo de campo en torno a la amenaza
+constante de violencia, así como al comprensible miedo o hostilidad
+hacia los forasteros por parte de comunidades que habían sufrido
+repetidos ataques. A pesar de ello, antropólogos como Robert y Nancy
+Morey, Bernard Arcand, Mary Ellen Conway, y Alejandro Reyes Posada
+documentaron la cultura de los sikuani y los hiwi dentro del marco
+comparativo de nuestra disciplina y también documentaron las formas de
+violencia procedentes del exterior que causaron tantas pérdidas entre
+ellos.
+
+Para muchos pueblos, quizá para todos, la relación con el paisaje está
+ligada a sus creencias más arraigadas sobre el funcionamiento del
+universo y a algunos de sus valores más importantes. Década tras década,
+antropólogos externos han escrito sobre las formas de vida de los
+sikuani, sus interacciones prácticas con la tierra, la forma en que la
+valoran como fuente de supervivencia ---sobre la que las fuerzas divinas
+distribuían los alimentos--- y como refugio para sus antepasados tras la
+muerte. Los registros históricos y etnográficos hablan de las
+comunidades guahibo al menos desde el siglo XVI y documentan que
+combinaban la agricultura con la caza, la pesca y la recolección al
+menos desde el siglo XVIII.
+
+La cosmología sikuani asocia a los distintos clanes sikuanis con
+determinados momowi o animales totémicos. Según su mito del origen,
+estos clanes vivían como animales en la época del árbol de la vida,
+Kaliawirinae, del que brotaba la gran variedad de alimentos que cultivan
+los sikuani. Los animales talaron el árbol, convirtiéndose así en seres
+humanos y mortales, y reafirmando al mismo tiempo los valores de «la
+distribución colectiva de los alimentos (wakena) y el trabajo colectivo
+(unuma)» (Docentes y estudiantes de la comunidad Sikuani de Awariba y
+Domoplanas 2015, 27). En 1974, Alejandro Reyes Posada (Reyes Posada
+1974, 20) documentó una concepción colectiva sikuani según la cual «la
+Tierra no es susceptible de apropiación privada. Es patrimonio
+colectivo». A medida que la titulación colectiva a través de las
+reservas se ha ido integrando en las relaciones entre los sikuani y el
+Estado colombiano, ha surgido como valor una profunda «territorialidad»,
+hasta el punto de que un residente sikuani pudiera afirmar: «El
+territorio es nuestra existencia misma, claro como el agua», en una
+consulta oficial celebrada en 2015 (Colombia and Meta 2010, 106).
+
+Los derechos sobre la tierra deben adaptarse a las necesidades de
+subsistencia y a las estrategias de supervivencia de los pueblos
+indígenas, estrategias que, a su vez, reflejan raíces cosmológicas y
+ecológicas profundamente entrelazadas. Los mapas elaborados por Robert
+Morey en 1970 ilustran cómo las comunidades sikuani combinan los
+asentamientos agrícolas con expediciones de caza y recolección a lo
+largo de rutas habituales hacia los bosques y la sabana circundantes.
+Por lo tanto, los derechos territoriales de los sikuani solo pueden
+ejercerse cuando no se permite que terceros los rodeen y cuando disponen
+de espacio suficiente no solo para la residencia y la agricultura, sino
+también para el acceso a los recursos ecológicos y su protección.
+
+Todos los pueblos se adaptan a su entorno, pero muy pocos se han visto
+obligados a adaptarse a un entorno social tan implacablemente hostil
+para su supervivencia como los sikuani y los hiwi, o como se les conocía
+a mediados de siglo: los guahibo y los cuiva. Los pueblos indígenas de
+la región tuvieron que llevar a cabo sus actividades bajo la amenaza
+generalizada de la violencia, en sus diversas formas: incursiones para
+la captura de esclavos, secuestros con fines de evangelización o
+violencia arbitraria dirigida contra ellos durante siglos. Mi
+investigación examinó estas últimas formas de violencia, denominadas
+«caza de indios», a través de verbos novedosos como «guahibiar» y
+«cuiviar», como si fueran aves o peces. (La falta de respeto que
+reflejan estas palabras es parte de la razón por la que ahora se
+consideran insultantes para ellos estos propios nombres.) Esas «cazas»
+prolongaron una historia de expediciones punitivas con una forma
+inquietante de violencia, a veces de carácter recreativo. Sin embargo,
+también fueron claramente herramientas para separar a los sikuani y los
+hiwi de sus tierras al servicio de una política nacional de colonización
+que aumentó la población del Meta de menos de 12 000 habitantes en 1918
+a más de 165 000 en 1965 (Rausch 2007, 104; Brunnschweiler 1972, 19).
+Los funcionarios estatales y los comisarios participaron en la
+violencia, y los participantes civiles entendían que la violencia contra
+los indios era una política estatal, tal y como documentó
+exhaustivamente Augusto Gómez (Gómez López 1991).
+
+Al revisar los escritos antropológicos recientes sobre los sikuani, me
+encuentro cada vez más directamente con sus propias voces, hasta el
+punto de que ahora puedo leer estudios antropológicos elaborados por los
+propios investigadores sikuani, que utilizan los métodos de pensamiento
+sistemáticos de mi disciplina para trazar sus propias formas de estar en
+el mundo. Destaca el trabajo de Hermes Gaitán Quintero, cuya familia
+fueron sobrevivientes de la violencia de Planas, y que elaboró una tesis
+sobre la evolución cultural sikuani.
+
+Los soldados y los colonos solían decir de los sikuani: «El indio no es
+gente, ni el casabe es pan». La legislación colonial afirmaba asimismo
+que los pueblos indígenas carecían de derechos sobre la tierra y de
+conceptos jurídicos, pero generaciones de estudios y el testimonio de
+los propios pueblos indígenas demuestran que sí los tenían. El derecho
+contemporáneo, incluido el de la Corte Interamericana de Derechos
+Humanos, reconoce que los pueblos indígenas y tradicionales sí tienen
+derechos sobre la tierra, basados en el derecho fundamental a la
+propiedad, e insiste en que los pueblos nómadas y semi-nómados gozan de
+los mismos derechos territoriales que otros pueblos indígenas y
+tradicionales.
+
+Con su decisión, la Corte Constitucional podría decir que ahora, el y la
+indígena sí es gente, y los derechos indígenas son, de verdad, derechos.
+
+\section{El territorio guahibo/sikuani en investigaciones
+antropológicas}\label{el-territorio-guahibosikuani-en-investigaciones-antropoluxf3gicas}
+
+Varias investigaciones antropológicas incluyen mapas del territorio
+guahibo. Esto confirma que la demanda de esta comunidad está ubicada
+dentro del territorio sikuani tradicional.
+
+En una investigación lingüística publicada en 1948, Paul Rivet trató de
+sintetizar informes sobre la ubicación de los grupos de la familia
+lingüística guahibo, mencionando a los sikuani, guahibo, cuiba y
+guayaverun (guayabero). Comparto aquí su mapa, que se publicó en
+segmentos superpuestos en dos páginas contiguas. La he reunido en una
+sola imagen. Rivet remarcó,
+
+\begin{quote}
+Le groupe guahibo le plus important se trouvait au sud du Meta et s'éten
+dait jusqu'à l'Orénoque, au Vichada, et à son affluent le Muco,
+englobant les bassins du Tomo et du Tuparro, affluents de gauche de
+l'Orénoque.
+
+El grupo guahibo más importante se encontraba al sur del {[}Río{]} Meta
+y se extendía hasta el Orinoco, el Vichada y su afluente, el Muco,
+abarcando las cuencas del Tomo y del Tuparro, afluentes por la izquierda
+del Orinoco. (Rivet 1948)
+\end{quote}
+
+\pandocbounded{\includegraphics[keepaspectratio]{images/Rivet1948-Carte2.png}}
+
+Aunque este mapa no reproduce la forma actual de los ríos Muco y Cravo
+Sur, es claro que el territorio demandado por los sikuanis en Barrulia
+aparece dentro del territorio de la familia lingüística guahibo señalado
+aquí.
+
+En su tesis doctoral de 1970, Robert V. Morey Jr.~hizo un censo de los
+guahibos en Meta y Vichada y también elaboró varios mapas de
+asentamientos individuales. Pasó por 49 aldeas sikuanis en los ríos
+Meta, Orinoco y Vichada. Este mapa señala el área ocupada actualmente
+por guahiboparlantes, y también áreas similares registradas por las
+misiones y por Gerardo Reichel-Dolmatoff en 1943--44.
+
+\pandocbounded{\includegraphics[keepaspectratio]{images/Morey1970-Map-p52.png}}
+
+Este trabajo también incluye tres mapas de aldeas sikuanis con rutas
+habituales para cazar y recolectar fuera de sus áreas de habitación y
+agricultura. Señala Robert Morey:
+
+\begin{quote}
+Despite the fact that crops may be of major importance in some sedentary
+villages, among all Guahibo populations hunting is considered the most
+important social and economic activity (1970, 115)
+
+Aunque los cultivos pueden tener una importancia fundamental en algunas
+aldeas sedentarias, entre todas las poblaciones guahibo la caza se
+considera la actividad social y económica más importante (R. V. Morey
+1970, 115).
+
+The average hunter can cover from six to seven and one-half miles per
+day, in total twelve to fifteen miles, as he returns to village by the
+same route on the same day. It is this game zone that extends
+approximately seven miles in all directions from the village that is
+most intensively exploited. (116)
+
+El cazador promedio puede recorrer de seis a siete millas y media por
+día, entre doce y quince millas en total, al regresar a su aldea por la
+misma ruta el mismo día. Es esta zona de caza, la que se extiende
+aproximadamente siete millas en todas direcciones alrededor de la aldea,
+la que se explota de manera más intensiva (R. V. Morey 1970, 116).
+\end{quote}
+
+\pandocbounded{\includegraphics[keepaspectratio]{images/Morey1970-Map-p174.png}}
+\pandocbounded{\includegraphics[keepaspectratio]{images/Morey1970-Map-p220.png}}
+
+\section{Agricultura y asentamiento en la larga historia del pueblo
+sikuani}\label{agricultura-y-asentamiento-en-la-larga-historia-del-pueblo-sikuani}
+
+Los Llanos colombianos formaron parte del colapso demográfico que siguió
+al contacto y a la colonización, lo que dio lugar a una reorganización
+de las identidades. Jonathan Hill señala (Hill 1996, 4): «Aunque los
+pueblos indígenas americanos conservaron muchos elementos de
+organización sociopolítica, adaptaciones ecológicas, rituales y mitos
+que se remontaban a un pasado precolonial lejano, las identidades
+culturales indígenas que surgieron durante y después del colapso
+demográfico divergieron marcadamente de las formaciones sociales
+anteriores al contacto». Al igual que en otras partes de América,
+especialmente en la Amazonía ecuatoriana (Rival 2002) y en el sureste de
+Norteamérica (Ethridge 2006), estos cambios afectaron con mayor dureza a
+las sociedades grandes, sedentarias y altamente organizadas. Tal y como
+resume Laura Rival (Rival 2002, 31) en relación con el valle del
+Napo-Curaray: «Las riberas de los ríos principales se despoblaron,
+{[}\ldots{]} las unidades sociales se hicieron más pequeñas, más
+atomizadas y se dispersaron por áreas más extensas, y {[}\ldots{]} las
+formas sociales, los rituales y las instituciones que requerían la
+existencia de poblaciones numerosas y sedentarias simplemente
+desaparecieron, salvo, quizás, en la memoria de los supervivientes».
+
+La historia de los sikuani desde la llegada de los europeos a los Llanos
+en el siglo XVI fue estudiada por Nancy y Robert Morey (N. C. Morey and
+Morey 1973), quienes llevaron a cabo un trabajo de campo etnográfico con
+los guahibo en la década de 1960 y principios de la de 1970. Los
+primeros relatos mencionados anteriormente recogen que los guahibos
+cohabitaban en una amplia zona de los Llanos colombianos y venezolanos
+con los achagua, un pueblo con una organización más compleja, compuesto
+por agricultores y pescadores que controlaban las principales vías
+fluviales de la región. Los guahibos vivían en bandas de unas 30
+personas cada una, mientras que las aldeas achagua llegaban a albergar
+hasta 700 personas en una época de declive demográfico posterior al
+contacto.~ Los primeros misioneros describieron a ambos grupos como muy
+numerosos.~ Sin embargo, los asentamientos achagua resultaron
+vulnerables a la evangelización, al reclutamiento forzoso de mano de
+obra para las encomiendas y las misiones, a las incursiones españolas en
+busca de esclavos y a las matanzas asociadas a ellas.~ Por el contrario,
+los guahibo «no tenían una identidad marcada como agricultores que
+impidiera sus desplazamientos» y «parecen haber aprendido pronto a
+mantenerse alejados de los invasores extranjeros» (N. C. Morey and Morey
+1973, 238, 241).
+
+Hacia 1785, comenzaron a surgir informes sobre masacres y la esclavitud
+de los guahibo a manos de los blancos. El declive de la población
+indígena se intensificó en los siglos XVIII y XIX, ya que las mujeres
+indígenas, especialmente las achagua, se casaban con colonos varones
+antes que ver cómo sus hijos eran esclavizados (N. C. Morey and Morey
+1973, 238).~ Morey y Morey llegaron a la conclusión de que los achagua,
+en general, se desintegraron como pueblo en el siglo XIX. Los guahibo,
+que sobrevivieron relativamente bien a esta dura prueba histórica,
+sumaban alrededor de 18 000 a finales del siglo XIX (N. C. Morey and
+Morey 1973, 240).
+
+Se tiene constancia de la actividad agrícola de los guahibo al menos
+desde mediados del siglo XVIII (R. V. Morey 1970, 49). «Es muy posible
+que muchos de los informes que describen a los guahibo como nómadas no
+agrícolas reflejen simplemente un conocimiento insuficiente de las
+fluctuaciones estacionales en sus patrones de subsistencia», escribió
+Robert Morey (R. V. Morey 1970, 50). El hecho de que el mito del origen
+de los sikuani, según los Kaliawirinae, describa el cultivo de sus
+diversos productos agrícolas como parte del momento en que los sikuani
+se convirtieron en seres humanos subraya la importancia central de la
+agricultura en su cultura. La estacionalidad de la agricultura, la
+restauración ecológica que se logra dejando las tierras en barbecho, las
+ventajas de la movilidad en la caza y la seguridad frente a las
+depredaciones de forasteros contribuyen a explicar por qué la movilidad,
+como estrategia cultural, es importante para los sikuani, pero esto no
+niega la importancia simultánea de la agricultura en la tierra ni la
+importancia que tiene para ellos el lugar.
+
+\section{Reconocimiento de derechos territoriales de pueblos
+semi-nómadas en
+Bolivia}\label{reconocimiento-de-derechos-territoriales-de-pueblos-semi-nuxf3madas-en-bolivia}
+
+En Bolivia, el mecanismo para proteger los derechos territoriales de
+pueblos semi-nómadas es el otorgamiento de territorios extensos. Podemos
+ver esto también en Ecuador, con el caso de los waorani. Señalo aquí
+tres casos en particular en Bolivia, usando texto del \emph{Atlas
+sociopolítico sobre los territorios indígenas en las tierras bajas de
+Bolivia}, producido por el Centro de Estudios Jurídicos e Investigación
+Social (Tamburini 2019):
+
+\begin{itemize}
+\item
+  «El pueblo Yuqui ha sido, y continúa siendo en gran medida, una
+  sociedad de cazadores y recolectores. Esta condición material, como ha
+  sido históricamente común a todas las otras que la han vivido, la ha
+  llevado a una existencia nómada, materializada y estructurada en sus
+  sistemas de aprovechamiento micromigratorio de los bienes naturales.
+  Estos sistemas, a su vez, han determinado la construcción de una
+  territorialidad dinámica y extendida a la ocupación itinerante de un
+  vasto espacio territorial» (Tamburini 2019, 190). \textbf{Territorio
+  Indígena Yuqui}, 155 924 ha tituladas
+\item
+  «El pueblo Ayoreode es originario del gran Chaco boliviano,
+  caracterizado por ser recolector y cazador. Es un pueblo nómada y sus
+  comunidades continúan ocupando el espacio territorial ancestral. Como
+  estrategia de sobrevivencia al clima inhóspito del Chaco, se
+  organizaban en grupos entre 50 y 100 personas, manteniendo contacto
+  con otros pueblos de áreas cercanas, sobre todo con el pueblo
+  Chiquitano» (Tamburini 2019, 241). \textbf{TIOC Zapocó}, 43 344 ha
+  tituladas
+\item
+  «Los tsimane son un pueblo cazador-recolector de fuerte tradición
+  nómada, aunque bajo la influencia de la Misión Nuevas Tribus, así como
+  del sistema escolar, paulatinamente formaron asentamientos
+  permanentes. La concentración poblacional más importante está a la
+  vera de la carretera que une las poblaciones de San Ignacio de Mojos
+  con San Borja y las márgenes del río Maniqui, incluyendo una parte de
+  la llamada estación Biológica del Beni» (Tamburini 2019, 141).
+  \textbf{Territorio Indígena Chimané}, 402 484 ha tituladas
+\end{itemize}
+
+\section{Comentarios finales}\label{comentarios-finales}
+
+Gracias por la oportunidad de participar en el panel técnico y de
+compartir aquí mis opiniones. Ofrezco también a consideración de la
+Corte mi artículo de 2015, «Hunting Indians» (Bjork-James 2015). Quedo a
+su disposición para cualquier consulta adicional sobre este asunto.
+
+\phantomsection\label{refs}
+\begin{CSLReferences}{1}{0}
+\bibitem[\citeproctext]{ref-bjork-jamesHuntingIndians2015}
+Bjork-James, Carwil. 2015. {``Hunting {Indians}: {Globally Circulating
+Ideas} and {Frontier Practices} in the {Colombian Llanos}.''}
+\emph{Comparative Studies in Society and History} 57 (01): 98--129.
+\url{https://doi.org/10.1017/S0010417514000619}.
+
+\bibitem[\citeproctext]{ref-brunnschweilerLlanosFrontier1972}
+Brunnschweiler, Dieter. 1972. \emph{The {Llanos} Frontier of {Colombia};
+{Environment} and Changing Land Use in {Meta}}. {[}East Lansing, MI{]}:
+Michigan State University, Latin American Studies Center.
+
+\bibitem[\citeproctext]{ref-colombiaCartografiaSocial2010}
+Colombia, Vicepresidente de la República de, and Gobernación del Meta.
+2010. {``{Cartografía social indígena del departamento del Meta},''}
+December.
+\url{https://repositoriocdim.esap.edu.co/handle/20.500.14471/24731}.
+
+\bibitem[\citeproctext]{ref-docentesyestudiaSikuaniPeliwaisianu2015}
+Docentes y estudiantes de la comunidad Sikuani de Awariba y Domoplanas.
+2015. \emph{{Sikuani pe-liwaisianu - Relatos del pueblo Sikuani (edición
+Bilingüe Sikuani-Español)}}. Bogotá, Colombia: Colombia Ministerio de
+Educación Nacional.
+\url{http://archive.org/details/08-sikuani-pe-liwaisianu-relatos-del-pueblo-sikuani-edicion-bilingue-sikuani-espanol}.
+
+\bibitem[\citeproctext]{ref-ethridgeCreatingShatterZone2006}
+Ethridge, Robbie. 2006. {``Creating the Shatter Zone: {Indian} Slave
+Traders and the Collapse of the {Southeastern Chiefdoms}.''} \emph{Light
+on the Path: The Anthropology and History of the Southeastern Indians},
+207--18.
+
+\bibitem[\citeproctext]{ref-gomezlopezIndiosColonos1991}
+Gómez López, Augusto Javier. 1991. \emph{Indios, Colonos y Conflictos:
+{Una} Historia Regional de Los {Llanos Orientales}, 1870-1970}. Bogotá,
+Colombia: Siglo XXI Editores, Pontificia Universidad Javeriana \&
+Instituto Colombiano de Antropología.
+
+\bibitem[\citeproctext]{ref-hillHistoryPower1996}
+Hill, Jonathan. 1996. \emph{History, Power, and Identity Ethnogenesis in
+the {Americas}, 1492-1992}. Iowa City, Iowa: University of Iowa Press.
+
+\bibitem[\citeproctext]{ref-moreyForagersFarmers1973}
+Morey, Nancy C., and Robert V. Morey. 1973. {``Foragers and Farmers:
+{Differential} Consequences of {Spanish} Contact.''} \emph{Ethnohistory}
+20 (3): 229--46.
+\url{http://links.jstor.org/sici?sici=0014-1801\%28197322\%2920\%3A3\%3C229\%3AFAFDCO\%3E2.0.CO\%3B2-2}.
+
+\bibitem[\citeproctext]{ref-moreyEcologyCulture1970}
+Morey, Robert V. 1970. {``Ecology and Culture Change Among the
+{Colombian Guahibo}.''} \emph{Ecology and Culture Change Among the
+Colombian Guahibo}. PhD thesis, Pittsburgh: Thesis--University of
+Pittsburgh.
+
+\bibitem[\citeproctext]{ref-rauschFrontierTown2007}
+Rausch, Jane M. 2007. \emph{From Frontier Town to Metropolis: {A}
+History of {Villavicencio}, {Colombia}, Since 1842}. Lanham: Rowman \&
+Littlefield.
+
+\bibitem[\citeproctext]{ref-reyesposadaSistemaJuridico1974}
+Reyes Posada, Alejandro. 1974. \emph{{El sistema jurídico de los
+indígenas guahibos de Colombia}}. Bogotá: Fundación para la Educación
+Superior y el Desarrollo.
+
+\bibitem[\citeproctext]{ref-rivalTrekkingHistory2002}
+Rival, Laura. 2002. \emph{Trekking Through History: {The Huaorani} of
+{Amazonian Ecuador}}. New York: Columbia University Press.
+
+\bibitem[\citeproctext]{ref-rivetFamilleLinguistique1948}
+Rivet, Paul. 1948. {``La {Famille Linguistique Guahibo}.''}
+\emph{Journal de La Société Des Américanistes} 37: 191--240.
+\url{https://www.jstor.org/stable/24720318}.
+
+\bibitem[\citeproctext]{ref-tamburiniAtlasSociopolitico2019}
+Tamburini, Leonardo. 2019. \emph{Atlas Sociopolítico Sobre Los
+Territorios Indígenas En Las Tierras Bajas de Bolivia}. La Paz: Centro
+de Estudios Jurídicos e Investigación Social (CEJIS) \& IWGIA.
+
+\end{CSLReferences}
+
+
+
+
+\end{document}
