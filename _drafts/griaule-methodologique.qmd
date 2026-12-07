@@ -1,0 +1,246 @@
+---
+title: "Introduction méthodologique"
+description: "The ethnographic methodology of the Mission Dakar-Djibouti as laid out by its leader Marcel Griaule."
+image: /images/france-colonial/Griaule-Method-lr.png
+format:
+  html:
+    theme:
+      light: [cosmo, ../../historical.scss]
+      dark: [slate, ../../historical.scss]
+    page-layout: full
+execute:
+  echo: false
+  message: false
+  warning: false
+bibliography: ../teaching/references.bib
+---
+
+The scans are pages 7–9 and 12 of Marcel Griaule's "Introduction méthodologique" (Minotaure 8, Mission Dakar-Djibouti issue). Before finalizing, let me zoom into the caption on the last scan to verify the height figure.
+
+Here's the full transcription, ordered oldest scan first. These are pages 7–9 and 12 of Marcel Griaule's "Introduction méthodologique" from the *Minotaure* 8 (1936) special issue on the Mission Dakar-Djibouti — note that scans 10–11 are missing, so the text jumps from mid-sentence on p. 9 to p. 12. Image captions are set off as separate italic paragraphs.
+
+------------------------------------------------------------------------
+
+## INTRODUCTION MÉTHODOLOGIQUE
+
+### par MARCEL GRIAULE
+
+*(En haut : Tabýon, des « hommes impurs », l'un des principaux informateurs de la Mission durant son séjour à Sanga.)*
+
+*(En bas : jeune garçon dogon habillé de feuillage pour un rite saisonnier.)*
+
+L'EXPÉDITION française qui vient de parcourir l'Afrique sur la transversale Dakar-Djibouti avait entre autres buts l'étude de certaines populations noires dans leurs diverses activités, et en cela elle n'était pas exclusivement ethnographique, si tant est que l'ethnographie connaisse surtout des manifestations matérielles.
+
+Certes toutes les activités humaines se traduisent par des objets, et l'on peut dire que, théoriquement, il serait possible de parvenir à la connaissance d'une société en fondant l'observation sur tout ce qu'elle crée ou utilise en l'entourant d'un maximum de documentation.
+
+C'est en application de ce principe que la Mission a constitué une collection africaine destinée à combler certaines lacunes du Musée d'Ethnographie.
+
+Mais il serait imprudent de s'en tenir là et de ne pas renverser le problème en voyant aussi dans l'objet le témoin rassurant qu'il faut rencontrer à chaque pas de l'enquête de sociologie descriptive, à mon sens activité principale de l'ethnographe.
+
+C'est ainsi que la Mission s'est livrée lors des trois plus longs séjours qu'elle effectua (falaise de Bandiagara, Nord-Cameroun, Éthiopie septentrionale) à des études où l'acquisition d'objets n'était pas son unique préoccupation.
+
+Il ne saurait être question de donner ici un aperçu, même succinct, des travaux qu'elle a effectués. Au reste les pages qui suivent en montreront divers aspects. Il me paraît plus opportun d'exposer les méthodes qu'elle a suivies et dont les grandes lignes ont été dégagées de l'enseignement donné à l'Institut d'Ethnologie de l'Université de Paris.
+
+Tout d'abord deux voies principales s'offrent à l'ethnographe qui se rend sur le terrain : la méthode *extensive*, consistant à étudier des questions données dans le plus grand nombre de sociétés possible ; la méthode *intensive*, qui consiste, au contraire, en une enquête approfondie d'une seule société.
+
+La méthode extensive est très décrite, apparemment à juste titre : extensif se confond souvent avec superficiel ; extraire de l'imbroglio des faits sociaux une documentation se rapportant uniquement à l'un d'eux, c'est vouloir retirer un élément du jeu de jonchets sans ébranler l'ensemble. Pratiquement, ce tour de force ne s'obtient qu'en mettant des œillères à l'informateur, en le ramenant sans répit sur la question, en sectionnant ses dépositions là où commencent les digressions — ces précieuses digressions qui souvent conduisent droit au fait nouveau — bref, en dirigeant constamment l'enquête. On a bien vite devant soi un indigène fatigué, et dans les mains le contraire d'un document autonome. Par ailleurs la méconnaissance du « contexte » ne contribue pas peu à déformer ce document, à le laisser comme déséquilibré ; peut-être même lui donne-t-elle l'allure équivoque d'une citation tronquée.
+
+Cependant j'ose dire que cette méthode a des avantages, pour peu qu'on l'utilise avec précaution. Elle est même indispensable au travailleur qui constitue des collections : l'ethnographie muséale exige des séries exhaustives dont les éléments doivent être recueillis sur de vastes aires. Il est indéniable aussi que dans une société donnée, l'étude de tout problème devient d'autant plus facile et aboutit à des résultats d'autant plus sûrs qu'on a déjà quelque idée de la question dans les sociétés voisines. Si un observateur unique et ignorant du problème autour de sa base de travail, a la malchance de trouver des informateurs de mauvaise volonté ou de mauvaise foi, il n'obtiendra jamais, dans un délai raisonnable, la révélation des secrets qui sont, comme par hasard, la clé de voûte de sa laborieuse construction.
+
+Condamner la méthode extensive, ce serait aussi rendre impossible l'étude systématique d'énormes institutions qui, sous des noms divers, recouvrent des nations entières pour déborder parfois d'un continent sur l'autre.
+
+La Mission, qui a parcouru vingt mille kilomètres, a employé cette méthode dans chacun de ses déplacements, recueillant ainsi une grande partie de ses collections et menant des enquêtes sur la circoncision et sur diverses techniques. Au contraire, à chacun de ses séjours, elle a employé la méthode intensive, en l'adaptant aux diverses conditions de lieu, de temps, de personnes, qui se posaient à elle.
+
+Quels sont les différents modes de cette adaptation, quels sont les comportements de l'ethnographe sur le terrain ? C'est ce que je voudrais exposer ici.
+
+On dit souvent que de tels abîmes séparent le « primitif » du civilisé, que, pour les combler, ce ne serait pas trop de la vie d'un observateur consciencieux qui se consacrerait exclusivement à cette tâche. Et l'on cite, entre autres, l'exemple de Cushing. Tuberculeux, il décide d'en finir avec la vie ; il s'installe chez les Zuni dans l'Arizona, et s'enfonce entièrement dans la vie indigène. Il espère que ce bouleversement, que le manque d'hygiène l'abrégeront ; il guérit, demeure une grande partie de sa vie dans son pays d'adoption où il fait des observations qui ne sont pas près d'être égalées.
+
+Cushing est-il le cas idéal ? Est-il à souhaiter que l'ethnographe, pour la rigueur de ses observations, pour une meilleure compréhension d'une psychologie, consacre sa vie à l'étude d'un seul peuple et en devienne partie intégrante ? Certes oui. Mais à la condition que les ethnographes soient aussi nombreux que les avocats, les médecins ou les ingénieurs ; à condition aussi que les peuples, objets d'étude, attendent. Or, ces conditions sont loin d'être remplies. Les peuples n'attendent pas. Et l'ethnographie, bien qu'elle ait maintenant sa place parmi les sciences, n'est pas une route officiellement ouverte aux jeunes : elle est encore aujourd'hui plus une vocation gratuite qu'une carrière.
+
+Il s'agit donc de procéder à des observations qui deviennent de jour en jour plus urgentes, avec une méthode sûre et rapide. Cette sûreté comme cette rapidité, on les trouvera dans la division du travail à l'intérieur d'une équipe d'observateurs spécialisés agissant en liaison constante. La quantité de résultats — on pourrait ajouter la qualité — qu'on peut espérer obtenir ainsi est plus que proportionnelle au nombre des travailleurs ; on verra plus loin pourquoi. La nécessité du travail en équipe, je la vois d'abord dans la multiplicité des sujets d'étude comme dans celle des procédés d'observation. L'ethnographe-à-tout-faire est une conception périmée. Qui n'a pas le sens juridique, par exemple, doit s'abstenir d'observer le droit ; qui n'a pas un certain sens pratique aura toutes les difficultés à comprendre une technique ; qui n'a pas d'oreille ne s'obstinera pas à noter des langages. D'autre part, à l'intérieur d'une question (je pense ici à une grande cérémonie publique) il est souvent difficile au même observateur tout ensemble de noter, de photographier, de cinématographier, de dessiner, et en tout cas il lui est impossible de se trouver au même instant en des points divers. Matériellement l'observateur solitaire est vite débordé ; il s'en tire avec le temps qui lui donne l'occasion de revoir des événements analogues.
+
+S'agit-il de sonder une question déterminée ? L'équipe permet à plusieurs travailleurs de se placer à des points de vue différents : ainsi chez les Dogon de Sanga, la confrérie des masques a été étudiée principalement par trois enquêteurs dont les tâches se répartissaient ainsi :
+
+*a)* Structure, fonctionnement, manifestations graphiques de la confrérie ;
+
+*b)* Manifestations orales (langue secrète) ;
+
+*c)* Manifestations musicales et chorégraphiques.
+
+Inversement, si plusieurs enquêteurs étudient des questions différentes, chacun d'eux peut étendre le réseau de ses informations jusqu'à interférence avec les réseaux voisins. Ainsi l'étude sur le totémisme dogon comprenait une information centrale, directe, recouverte à maintes reprises, selon le schéma suivant :
+
+|                          | (vertical) |                               |
+|--------------------------|:----------:|-------------------------------|
+| *Cuisine*                |     T      | *Topographie*                 |
+| (interdits alimentaires) |     O      | (répartition des sanctuaires) |
+| *Chasse*                 |     T      | *Morphologie*                 |
+| (interdictions de tuer)  |     É      | (répartition des familles)    |
+| *Médecine magique*       |     M      | *Religion*                    |
+| (traitement par les      |     I      | (rites de purification)       |
+| objets ancestraux)       |     S      |                               |
+|                          |     M      |                               |
+|                          |     E      |                               |
+
+*(In the original the middle column is the vertical word **TOTÉMISME**.)*
+
+Ces deux formes de travail ont l'immense avantage de constituer une série de contrôles recoupant en tous sens chacune des informations, lui donnant ainsi et instantanément une valeur qui s'augmentera d'autant plus que les procédés d'observation auront été plus nombreux. Ici encore — je m'excuse de ce leit-motiv — l'avantage de l'équipe apparaît. Soit que chacun de ses membres se spécialise dans une branche déterminée, soit que certains d'entre eux assument plusieurs tâches, l'équipe permet l'emploi simultané des procédés d'investigation et de notation suivants : interrogation ethnographique et linguistique d'informateurs, enquêtes sous surveillance confiées à des indigènes, observation directe des faits auxquels l'ethnographe assiste en qualité de spectateur ou d'acteur, exploration du terrain, collecte d'objets, photographie et cinématographie, enregistrement sonore, dessin, topographie.
+
+Le choix de l'informateur à interroger, et encore le jaugeage exact de celui qui souvent est imposé par les circonstances, sont les problèmes délicats entre tous que le travailleur ait à résoudre. On s'imagine volontiers que chaque indigène est au courant de toutes les institutions du milieu où il vit et que son savoir ne fait qu'augmenter avec l'âge. De fait, fréquemment, le vieillard est une carrière de documents, mais on observera que c'est toujours pour « sa partie ». Le vieux forgeron en saura toujours plus que le jeune sur certains rites de circoncision, mais le vieux forgeron en saura moins long sur la retraite des circoncis d'une caste honorable que le plus jeune de ceux qui viennent d'acquérir si chèrement le droit de porter une culotte. Un homme du totem de la grande antilope ne saura rien, ou peu de chose, du totem du margouillat. Un mythe
+
+*\[... pages 10–11 not scanned ...\]*
+
+totémique est une histoire de famille; ce n'est donc pas le voisin
+qui en donne le fin mot. A Sanga l'homme qui gère les sacrifices
+pour la brousse de l'Ouest ignore totalement les faits et gestes de
+ses collègues, voués aux autres points cardinaux. Ce n'est pas de
+n'importe quel lettré abyssin qu'on obtiendra le remède paragrêle, 
+mais bien du maître de la grêle, et de lui seulement. C'est lui
+qui sait les gestes, les tabous permanents ou temporaires, la 
+formule; et souvent il ne sait que cela, si l'on compte pour rien les
+remèdes de bonnes femmes universellement connusp].
+
+En résumé, et pour se mettre sur un plan moins lointain, ce n'est
+pas à un cantonnier qu'on demandera un exposé du fonctionnement 
+de la Cour des Comptes.
+
+Supposé le problème résolu, l'informateur compétent assis à la
+table de travail, commencent les agréables peines de l'enquêteur.
+Il serait fastidieux de les exposer ici. Tour à tour camarade 
+affable pour le personnage mis sur la sellette, ami distant, étranger
+sévère, père compatissant, mécène intéressé, commerçant payant
+une à une les révélations, auditeur apparemment distrait devant
+les portes ouvertes sur les mystères les plus dangereux, ami com-
+plaisant vivement attiré par les récits des ennuis familiaux les
+plus insipides, il fait défiler sur son visage la plus belle collection
+de masques que ne possède aucun musée. Chacun d'eux vaudrait
+d'être décrit. Mais commenter cette maïeutique, suivre les dédales
+de cette enquête, ce serait écrire un traité sur l'ethnographie ac-
+tive ou l'art d'être sage-femme et juge d'instruction.
+
+Le choix de l'indigène est encore plus délicat, si possible, quand
+il s'agit de lui confier une enquête, méthode qui ne se conçoit que
+dans les pays à écriture. A Gondar (Ethiopie septentrionale) où les
+lettrés abondent, la Mission a groupé autour d'elle de véritables
+collaborateurs, employés avec la plus grande circonspection, à
+l'insu les uns des autres, soumis à des recoupements discrets, au-
+tomatiques — ne faut-il pas gagner du temps? - et qui ont livré
+des manuscrits absolument originaux, comme le recensement de
+tel quartier, où figurent, pour chaque foyer, l'interminable liste de
+tous ses biens meubles et immeubles, depuis la paire de bœufs
+jusqu'aux petits balais d'herbe nouée, l'énumération de ses
+membres depuis le chef de famille jusqu'au jeune esclave, avec la
+description de leur activité, souvent même avec la notation mali-
+cieuse de la tare morale ou physique, de la maladie, du génie aux
+influences chroniques dont les voisins parlent sournoisement quand
+ils voient passer dans la ruelle la dame d'à côté. Aucun recenseur
+européen, y consacrerait-il des années, ne pourrait établir un
+pareil document.
+
+L'observation directe des faits, au premier examen, semble être
+le procédé le plus sûr, le plus naturel, le plus simple qui soit. Et
+certes, il en est bien ainsi tant que le nombre des acteurs mis en
+branle ne dépasse pas deux ou trois. Surprendre une technique
+dont l'exécution ne demande qu'un petit nombre de gens est d'une
+grande facilité. Mais dès qu'un certain concours de peuple est 
+nécessaire à la manifestation d'une coutume, celui qui a l'ambition
+d'en coucher un compte rendu honorable dans ses archives 
+n'oubliera pas que le nombre d'observateurs doit tendre vers le nombre
+des personnages présents ou tout au moins le nombre de groupes
+d'acteurs ou d'assistants jouant des rôles différents. Cette règle
+exprime un idéal plus qu'une possibilité; le croquis donné
+page Il en est une illustration timide que, cependant, je n'ai pu
+réaliser faute de personnel. Il s'agit des funérailles d'un chasseur
+dogon, vers la fin du deuxième jour (voir l'article « Le Chasseur
+du 20 octobre »). La scène se passe sur la grande place 
+d'Ogoldognou à 21 h. 30; deux cents personnes sont là, dont les groupes
+ont pris position pour plusieurs heures, ce qui facilite 
+l'observation ; les soudaines arrivées des deuilleurs accourus des autres
+villages alimentent constamment le même groupe, ne mettant ainsi
+aucune perturbation notable dans l'ordonnance générale.
+
+L'observateur 1 domine l'assemblée du haut du rocher Nord-Ouest;
+il sera chargé de photographier les ensembles et de noter
+les grands mouvements de séance. Le 2, caché dans l'ombre des
+femmes en règles, étudiera les réactions de ce groupe, les alées
+et venues individuelles, les visites que viennent faire certaines pa
+rentes du mort. Le 3 sera mêlé au groupe tumultueux des por
+teurs de torches, sans cesse accru par les apports des deuilleurs
+venus de la maison mortuaire. Il tiendra un compte précis des per-
+formances accomplies par les deux combattants silencieux, sans
+cesse renouvelés, conjointement avec son collègue 7, dont l'une
+des tâches sera de reconnaître quelles femmes applaudissent à tel
+porteur de torche, quelle mimique est la plus prisée du public. Le 4
+surveillera l'orchestre; on conçoit qu'il suffira à peine à sa tâche.
+Le 6, tout en se mêlant au groupe obstruant l'entrée Sud-Est de la
+place, observera les ruées irrégulières des deuilleurs étrangers qu'il
+identifiera. Le 5, montant des ruelles aux terrasses, aura la sur-
+veillance des coulisses aux mille indiscrétions et se rendra fréquem-
+ment à la maison du mort, de concert avec le 6, pour y puiser les
+dernières nouvelles. Si cette partie de la cérémonie avait lieu de
+jour, il serait entendu que chacun aurait en mains un appareil phe-
+tographique léger. Que ce soit de nuit ou de jour, des chronomètres
+individuels permettront à chacun de noter l'heure des observations.
+
+Cette position des enquêteurs n'est valable que pour une cer-
+taine phase de la cérémonie. Il leur faudra aviser dès que les groupes
+réaliseront d'autres combinaisons, dès que l'attraction centrale
+aura changé de sens.
+
+Cet exposé succinct montre suffisamment la complexité du
+problème et les multiples chances pour que de nombreux faits
+échappent aux observateurs les mieux exercés. A ces différences
+près qu'ils ne connaissent pas tous les assistants, qu'ils ne peuvent
+se relayer et qu'un remous de foule suffit à bouleverser le cadre,
+leur tâche est comparable à celle des sténographes de séance 
+parlementaire.
+
+Il y aurait beaucoup à dire sur les autres procédés d'enquête,
+mais il est temps de montrer l'intérêt capital du travail en colla-
+boration dans une de ses manifestations types : le rapport.
+
+Il consiste en réunions quotidiennes — plus fréquentes en cas de
+bousculade — des travailleurs qui se communiquent les résultats
+obtenus dans les dernières heures. Comme plusieurs enquêtes
+comportent toujours des constatations communes même lorsqu'elles
+portent sur des questions très éloignées ou étudiées selon des pro-
+cédés différents, il s'ensuit que le dossier de chacun est a tout mo-
+ment traversé de coups de sonde qui en décèlent la teneur en au-
+thenticité. Le moindre doute donne lieu à deux vérifications au
+minimum : celles des deux collaborateurs en contradiction, et il
+est rare que la lumière ne soit pas faite rapidement ; au cas où
+l'obscurité persiste, il suffit de la circonscrire et d'en tenir compte
+comme telle pour en diminuer considérablement les inconvénients.
+
+Ces discussions, ces exposés, ces contre-expertises, tiennent
+constamment en éveil l'attention de l'observateur non seulement
+sur ce qu'il a fait — et qu'il ne doit jamais considérer comme défi-
+nitif — mais aussi sur ce qu'il doit faire. La connaissance de plus
+en plus approfondie des questions adjacentes, et même simplement
+celle qu'il acquiert peu à peu de l'ensemble des collaborateurs 
+indigènes et des contingences de chaque information, lui donne une
+sûreté toujours accrue, un flair de moins en moins facile à sur-
+prendre dans la constitution de ses archives. Et ceci est senti par
+son partenaire — son adversaire - indigène.
+
+L'examen tourne peu à peu à l'auscultation et celle-ci à la confes-
+sion. Surpris d'entendre l'Européen faire allusion à des faits qu'il
+n'a pas décrits, qu'il a peut-être volontairement cachés, ignorant
+les dépositions faites par ses camarades — grâce à Dieu on ne va pas
+au rapport de l'autre côté de la barricade, — inquiet sur les consé-
+quences d'un mensonge inutile, rassuré par ailleurs en conscience
+puisqu'il n'a plus l'impression de révéler mais bien celle de sim-
+plement confirmer, l'informateur donne le ban et l'arrière-ban de
+ses connaissances.
+
+
+*(Animal recouvert de sang coagulé, provenant d'un sanctuaire de « Kono ». Dyabougou (cercle de San, Soudan français). N° 1091. Hauteur maxima : 43 ⁷⁄₁₀.)*
+
+Un exemple montrera le côté non théorique de ce qui précède. Ambibè Babadyi, vieux cordonnier dogon, révèle à l'un de nous les mystères de la société des hommes ; il donne d'innombrables textes en langue secrète qu'il est l'un des rares à posséder à fond dans toute la région de Sanga. Il devient le pivot d'un magnifique système d'information parfaitement cohérent, mais qui semble, dans la suite des rapports, comme expurgé de certains éléments fondamentaux. Les doutes prenant corps, un deuxième enquêteur entreprend sur la même question un autre informateur, Tabýon, « homme impur », qui n'est pas en relation avec Ambibè Babadyi.
+
+Les premiers sondages ne font que transformer les doutes en certitude. Intuition ou hasard, le jour même, le petit Abara, informateur pour les jeux, conduit ce deuxième enquêteur dans la brousse située de l'autre côté du village de Barna. Ce village n'est pas le sien ; il n'en craint donc guère les lieux sacrés ; cyniquement, il va droit au plus sacré de tous : une caverne basse de même volume, ouverte au ras du sol : quatre pièces de bois en forme de masques, dont la plus petite a sept mètres de long, reposent soigneusement alignés sur des pierres. L'enfant sait peu de choses sur ces objets. Le grand Ambara, informateur et interprète, est interrogé et se trouble ; Tabýon intervient. Les deux hommes affirment qu'il s'agit de masques ; or ces pièces pèsent un grand poids, s'étirent à des hauteurs inusitées (celle de Gogoli rapportée par la Mission au Musée d'Ethnographie mesure 10 mètres) et ne comportent pas à la base un évidement suffisant pour qu'y prenne place un visage humain. Il y a mensonge flagrant. Les Européens boudent ; les indigènes s'inquiètent. Ambara, en catimini, se décide à un demi-aveu ; à un troisième enquêteur, il annonce qu'un « bois » semblable sera porté le soir même à la maison d'un mort récent. Tabýon, qui ignore cette indiscrétion, est immédiatement convoqué par le deuxième enquêteur, qui lui fait avouer, par le canal d'un interprète inhabituel et en jouant sur la déposition Ambara, que la pièce de bois n'est pas un masque, mais un « grand masque », une « mère des masques », clé de voûte soigneusement voilée par Ambibè Babadyi, et dont la découverte devait avoir les plus grandes conséquences.
+
+La conclusion est facile à tirer de ces longs commentaires. La Mission Dakar-Djibouti, si tant est qu'elle revienne avec une moisson scientifique de bon aloi acquise dans le minimum de temps et avec le minimum de frais, a démontré que la meilleure formule à retenir dans l'exercice des sciences ethnographiques est celle de la division du travail, de l'étroite collaboration à l'intérieur d'une équipe disciplinée, nombreuse, et dont chaque membre, tout en ayant une haute idée de sa responsabilité, sait qu'il n'est rien, sans les autres, qu'un rouage immobile.
+
+------------------------------------------------------------------------
+
+Transcription notes: the vertical word in the original is **TOTÉMISME** (with the accent). The sentence ending "Un mythe" on p. 9 continues on the unscanned pp. 10–11. The captions were letter-spaced small caps in the original; I've set them in italics.
