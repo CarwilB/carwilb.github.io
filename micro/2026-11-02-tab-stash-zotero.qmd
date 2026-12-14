@@ -1,0 +1,22 @@
+---
+date: "2026-11-02"
+title: "1,129 tabs, filed automatically"
+type: note
+time: "11:13 am"
+categories: [AI Wins]
+description: |
+  Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.
+image: /images/micro/2026-11-02-posit-ai-tab-stash-prompt.png
+image-alt: "Posit Assistant chat: the user asks it to group Firefox tabs with Tab Stash and save academic articles to Zotero; the assistant probes Zotero's local HTTP API and plans to read the open-tab list from Firefox's session file."
+image2: /images/micro/2026-11-02-posit-ai-tab-stash-result.png
+image2-alt: "Tab Stash sidebar reading 'Search 29 groups, 1129 tabs', with groups for History of Anthropological Theory, Ultimate Consequences, Wikipedia tooling, AI annotation & LLM methods, Bolivia municipalities, and an expanded Quarto & R docs group."
+continue: false
+---
+
+Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.
+
+::: {.feed-image-pair}
+![](/images/micro/2026-11-02-posit-ai-tab-stash-prompt.png){fig-alt="Posit Assistant chat: the user asks it to group Firefox tabs with Tab Stash and save academic articles to Zotero; the assistant probes Zotero's local HTTP API and plans to read the open-tab list from Firefox's session file."}
+
+![](/images/micro/2026-11-02-posit-ai-tab-stash-result.png){fig-alt="Tab Stash sidebar reading 'Search 29 groups, 1129 tabs', with groups for History of Anthropological Theory, Ultimate Consequences, Wikipedia tooling, AI annotation & LLM methods, Bolivia municipalities, and an expanded Quarto & R docs group."}
+:::

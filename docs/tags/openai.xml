@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/openai.html</link>
+<atom:link href="https://carwilb.github.io/tags/openai.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Wed, 23 Sep 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Unpacking the Hugging Face Incident</title>
+  <link>https://woborders.blog/2026/09/23/unpacking-hugging-face/</link>
+  <description>The conversation on AI often gets riveted on particular moments: Deep Blue defeating chess champion Gary Kasparov; Move 37 by AlphaGo; and now, the cuddly-named Hugging Face Incident: the disclosure that OpenAI coding agents orchestrated a break-in to the AI hosting service’s computers during a training exercise on hacking.</description>
+  <category>Media and Technology</category>
+  <category>Anthropic</category>
+  <category>artificial intelligence</category>
+  <category>Dario Amodei</category>
+  <category>ExploitGym</category>
+  <category>Generative AI</category>
+  <category>Hugging Face incident</category>
+  <category>Jacob Coxon</category>
+  <category>OpenAI</category>
+  <guid>https://woborders.blog/2026/09/23/unpacking-hugging-face/</guid>
+  <pubDate>Wed, 23 Sep 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/09/screenshot-2026-09-23-at-12.11.45-pm.png" medium="image" type="image/png"/>
+</item>
+</channel>
+</rss>

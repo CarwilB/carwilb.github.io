@@ -1,0 +1,22 @@
+---
+title: "Tag: Lethal Conflict"
+tag-name: "Lethal Conflict"
+listing:
+  - id: tag-listing
+    contents: ["../micro/**/*.qmd", "../feed-pulls/*.yml"]
+    include:
+      categories: Lethal Conflict
+    type: custom
+    template: ../_includes/feed-listing.ejs.md
+    sort: "date desc"
+    feed: true
+    template-params:
+      show-tabs: false
+      thread-base: "/threads/"
+      tag-base: "/tags/"
+format:
+  html:
+    css: ../_includes/feed.css
+---
+
+Feed items tagged **Lethal Conflict**, newest first.

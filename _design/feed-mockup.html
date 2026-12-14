@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Feed page mockup — carwil.net</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --body-bg: #ffffff;
+    --text: #222;
+    --muted: #6c757d;
+    --border: #dee2e6;
+    --primary: #2780e3;
+    --accent-bg: #f8f9fa;
+    --quote-bg: #f5f8fb;
+    --quote-border: #2780e3;
+    --tag-bg: #e9ecef;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--body-bg);
+    color: var(--text);
+    font-family: "Source Sans Pro", "Source Sans 3", -apple-system, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  .layout { display: grid; grid-template-columns: 260px 1fr; max-width: 1200px; margin: 0 auto; }
+  /* ---- stand-in for the existing left sidebar ---- */
+  .sidebar { border-right: 1px solid var(--border); padding: 1.5rem; font-size: 15px; }
+  .sidebar img { width: 90px; display: block; margin: 0 auto 8px; }
+  .sidebar .name { text-align: center; font-weight: 700; font-size: 19px; }
+  .sidebar .subtitle { text-align: center; color: var(--muted); font-size: 13px; margin-bottom: 1rem; }
+  .sidebar ul { list-style: none; padding: 0; margin: 0; }
+  .sidebar li { padding: 4px 0; }
+  .sidebar a { color: var(--text); text-decoration: none; }
+  .sidebar .new { color: var(--primary); font-weight: 700; }
+  .sidebar .new .badge { background: var(--primary); color: #fff; border-radius: 4px; font-size: 11px; padding: 1px 6px; margin-left: 6px; }
+  /* ---- main column ---- */
+  .main { padding: 2rem 3rem; max-width: 900px; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; }
+  .lede { color: var(--muted); margin: 0 0 1rem; }
+  /* filter tabs */
+  .tabs { display: flex; gap: 1.25rem; border-bottom: 1px solid var(--border); padding-bottom: .5rem; margin-bottom: 2rem; align-items: baseline; }
+  .tabs a { text-decoration: none; color: var(--muted); text-transform: uppercase; font-size: 13px; letter-spacing: .05em; }
+  .tabs a.active { color: var(--primary); font-weight: 700; }
+  .tabs .rss { margin-left: auto; }
+  /* month label */
+  .month { text-transform: uppercase; letter-spacing: .08em; font-size: 13px; color: var(--muted); margin: 2rem 0 .5rem; border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+  /* ---- horizontal block: body left, metadata right ---- */
+  .feed-item { display: grid; grid-template-columns: 1fr 180px; gap: 1.5rem; padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
+  .feed-item .body p { margin: 0 0 .6rem; }
+  .feed-item .body p:last-child { margin-bottom: 0; }
+  .meta { font-size: 13px; color: var(--muted); }
+  .meta .label { text-transform: uppercase; letter-spacing: .05em; font-size: 11px; display: block; margin-top: .75rem; }
+  .meta .label:first-child { margin-top: 0; }
+  .meta a { color: var(--muted); text-decoration: none; }
+  .meta a:hover { color: var(--primary); }
+  .tags { margin: 0; padding: 0; list-style: none; }
+  .tags li { display: inline-block; margin: 2px 4px 2px 0; }
+  .tags a { background: var(--tag-bg); border-radius: 4px; padding: 1px 7px; color: #444; }
+  .continue { font-weight: 600; }
+  /* ---- quotation block ---- */
+  .reading-quote { background: var(--quote-bg); border-left: 4px solid var(--quote-border); padding: 1rem 1.25rem; margin: .5rem 0 0; }
+  .reading-quote blockquote { margin: 0 0 .5rem; font-size: 16.5px; }
+  .reading-quote .source { font-size: 14px; color: var(--muted); margin: 0; }
+  .reading-quote .source a { color: var(--text); font-weight: 600; text-decoration: none; }
+  .reading-quote .source a:hover { color: var(--primary); }
+  /* ---- newsletter / larger-post pull ---- */
+  .pull { display: grid; grid-template-columns: 160px 1fr 180px; gap: 1.25rem; padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
+  .pull img { width: 160px; height: 100px; object-fit: cover; border-radius: 4px; border: 1px solid var(--border); }
+  .pull .kicker { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--primary); font-weight: 700; }
+  .pull h2 { font-size: 1.25rem; margin: .15rem 0 .3rem; }
+  .pull h2 a { color: var(--text); text-decoration: none; }
+  .pull h2 a:hover { color: var(--primary); }
+  .pull .dek { margin: 0 0 .6rem; color: #444; }
+  .pull .actions a { font-weight: 600; margin-right: 1rem; }
+  a { color: var(--primary); }
+  .footnote { color: var(--muted); font-size: 13px; margin-top: 1.5rem; }
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <div class="sidebar">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='104'%3E%3Crect width='90' height='104' rx='8' fill='%23e9ecef'/%3E%3Ctext x='45' y='57' font-size='11' text-anchor='middle' fill='%236c757d'%3Elogo%3C/text%3E%3C/svg%3E" alt="hex logo">
+    <div class="name">Carwil Bjork-James</div>
+    <div class="subtitle">Research notes on violence, human rights, social movements, and open data</div>
+    <ul>
+      <li><a href="#">Welcome</a></li>
+      <li><a href="#">Biography</a></li>
+      <li><a href="#">Posts</a></li>
+      <li><a href="#">Teaching Notes</a></li>
+      <li><a href="#">Talks and Presentations</a></li>
+      <li><a href="#">Publications</a></li>
+      <li class="new"><a href="#">Feed <span class="badge">new</span></a></li>
+      <li><a href="#">Tools ▾</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <h1>Feed</h1>
+    <p class="lede">Short comments, reading notes, and links to longer writing. Longer pieces stay on their own pages; this is the stream.</p>
+
+    <div class="tabs">
+      <a href="#" class="active">All</a>
+      <a href="#">Notes</a>
+      <a href="#">Quotes</a>
+      <a href="#">Posts</a>
+      <a href="#" class="rss">RSS ↗</a>
+    </div>
+
+    <div class="month">December 2026</div>
+
+    <!-- Micro note -->
+    <div class="feed-item">
+      <div class="body">
+        <p>The new municipality infoboxes are live for all 339 Bolivian municipalities. The hardest part wasn't the wikitext — it was reconciling three censuses that disagree about municipality boundaries. Data and notebook now on the tools page.</p>
+      </div>
+      <div class="meta">
+        <span class="label">Posted</span>
+        <a href="#">13 Dec 2026, 9:12 am</a>
+        <span class="label">Tags</span>
+        <ul class="tags">
+          <li><a href="#">#bolivia</a></li>
+          <li><a href="#">#opendata</a></li>
+        </ul>
+        <span class="label">Discuss</span>
+        <a href="#">Mastodon</a> · <a href="#">Bluesky</a>
+      </div>
+    </div>
+
+    <!-- Reading quotation -->
+    <div class="feed-item">
+      <div class="body">
+        <p>On how testimony circulates when institutions fail to collect it:</p>
+        <div class="reading-quote">
+          <blockquote>“The archive does not begin at the moment of documentation; it begins at the moment someone decides the event must be remembered at all.”</blockquote>
+          <p class="source">— from <a href="#">The Witness and the File</a>, by A. Rivera, <em>Public Culture</em>. Read Dec 2026.</p>
+        </div>
+      </div>
+      <div class="meta">
+        <span class="label">Posted</span>
+        <a href="#">9 Dec 2026, 4:40 pm</a>
+        <span class="label">Tags</span>
+        <ul class="tags">
+          <li><a href="#">#archives</a></li>
+          <li><a href="#">#testimony</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Pull: larger carwil.net post -->
+    <div class="pull">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='200'%3E%3Crect width='320' height='200' fill='%23dbe9f7'/%3E%3Ctext x='160' y='105' font-size='13' text-anchor='middle' fill='%23557588'%3Efeatured image%3C/text%3E%3C/svg%3E" alt="featured image">
+      <div>
+        <span class="kicker">Longer post · carwil.net</span>
+        <h2><a href="#">Mapping the afterlife of Bolivia's 2019 violence</a></h2>
+        <p class="dek">Prosecutions have stalled, but the cartography of the dead and wounded has kept moving. An update on the Ultimate Consequences dataset two years on.</p>
+        <span class="actions"><a href="#">Read →</a></span>
+      </div>
+      <div class="meta">
+        <span class="label">Published</span>
+        <a href="#">4 Dec 2026</a>
+        <span class="label">Tags</span>
+        <ul class="tags">
+          <li><a href="#">#bolivia</a></li>
+          <li><a href="#">#dataset</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Pull: woborders.blog post -->
+    <div class="pull">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='200'%3E%3Crect width='320' height='200' fill='%23f3e8db'/%3E%3Ctext x='160' y='105' font-size='13' text-anchor='middle' fill='%23887455'%3Efeatured image%3C/text%3E%3C/svg%3E" alt="featured image">
+      <div>
+        <span class="kicker">Carwil without Borders</span>
+        <h2><a href="#">What the ICJ's provisional measures do (and don't) change on the ground</a></h2>
+        <p class="dek">A reading of the order with an eye to the humanitarian-access clauses everyone skipped. Posted at woborders.blog.</p>
+        <span class="actions"><a href="#">Read →</a><a href="#">Subscribe</a></span>
+      </div>
+      <div class="meta">
+        <span class="label">Published</span>
+        <a href="#">1 Dec 2026</a>
+        <span class="label">Tags</span>
+        <ul class="tags">
+          <li><a href="#">#icj</a></li>
+          <li><a href="#">#humanrights</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="month">November 2026</div>
+
+    <!-- Long micro note with continue-reading link -->
+    <div class="feed-item">
+      <div class="body">
+        <p>Three years ago I wrote that crowd-counting methods would move from the margins of social movement scholarship into its center. That has happened faster than expected, and not for the reasons any of us predicted. A thread of observations, adapted from Mastodon, on what the shift got right and what it is quietly erasing…</p>
+        <p><a class="continue" href="#">Continue reading →</a></p>
+      </div>
+      <div class="meta">
+        <span class="label">Posted</span>
+        <a href="#">22 Nov 2026, 7:03 pm</a>
+        <span class="label">Tags</span>
+        <ul class="tags">
+          <li><a href="#">#methods</a></li>
+          <li><a href="#">#protest</a></li>
+        </ul>
+        <span class="label">Discuss</span>
+        <a href="#">Mastodon</a> · <a href="#">Bluesky</a>
+      </div>
+    </div>
+
+    <p class="footnote">Mockup — pagination, month separators, and pull blocks would be generated by the listing template. Item content is placeholder.</p>
+  </div>
+</div>
+</body>
+</html>

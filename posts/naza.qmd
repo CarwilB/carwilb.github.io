@@ -14,7 +14,7 @@ And weeks or months later, they confessed to this knowing, this part they played
 
 NAZA is haunting. Even for those who, like me, already knew codenames like "Daddy's Home." Like "Gospel": a list of targets. Like "Lavender": the rating system for every human being in the Strip, deciding whether to put them on the list. Like "power targets": the name for prominent buildings to be destroyed without further justification.
 
-If you don't know those words, go let the young soldiers who used them explain them to you. If you just saw the videos of what was done by them, go to understand how it happened. Either way, go to try to comprehend how all this can be packaged as a work, as a job, as a duty.
+If you don't know those words, go let the young soldiers who used them explain them to you. If you only saw the videos of what was done by them, go to understand how it happened. Either way, go to try to comprehend how all this can be packaged as a work, as a job, as a duty.
 
 ## Further reading
 
@@ -25,3 +25,8 @@ If you don't know those words, go let the young soldiers who used them explain t
   - [https://www.972mag.com/lavender-ai-israeli-army-gaza/](https://www.972mag.com/lavender-ai-israeli-army-gaza/)
   - [https://www.972mag.com/drones-grenades-gaza-chinese-autel/](https://www.972mag.com/drones-grenades-gaza-chinese-autel/)
   - [https://www.972mag.com/israelis-logic-gaza-genocide/](https://www.972mag.com/israelis-logic-gaza-genocide/)
+
+::: {.column-margin}
+<!-- reserve a blank right (margin) column on this page -->
+:::
+

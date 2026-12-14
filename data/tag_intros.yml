@@ -1,0 +1,11 @@
+# Intro text shown at the top of tag archive pages, keyed by tag slug
+# (the slugified tag name). Applied by tag_page()/sync_feed() in
+# micro_new.R to new and existing tag pages. Markdown allowed.
+ai-failure-modes: >-
+  This tag highlights ways that generative AI systems fail, particularly
+  where the failure is not reported back to the user. See also the
+  corresponding tag for [AI Wins](ai-wins.html).
+ai-wins: >-
+  This tag highlights unexpected successes in working with generative AI
+  systems. See also the corresponding tag for [AI Failure
+  Modes](ai-failure-modes.html).

@@ -1,0 +1,22 @@
+---
+title: "Tag: AI Wins"
+tag-name: "AI Wins"
+listing:
+  - id: tag-listing
+    contents: ["../micro/**/*.qmd", "../feed-pulls/*.yml"]
+    include:
+      categories: AI Wins
+    type: custom
+    template: ../_includes/feed-listing.ejs.md
+    sort: "date desc"
+    feed: true
+    template-params:
+      show-tabs: false
+      thread-base: "/threads/"
+      tag-base: "/tags/"
+format:
+  html:
+    css: ../_includes/feed.css
+---
+
+This tag highlights unexpected successes in working with generative AI systems. See also the corresponding tag for [AI Failure Modes](ai-failure-modes.html).

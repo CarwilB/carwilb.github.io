@@ -1,0 +1,120 @@
+# Directory metadata for micro posts. Micro items carry a generated
+# title for the RSS feed, but the heading itself is noise on the
+# permalink page, so it is hidden; same for explicit descriptions,
+# which exist to give the listing full feed text and would otherwise
+# repeat the body on the standalone page. The browser-tab title is set
+# by micro-chrome.lua: the item title, or the date for title-less
+# items. thread-nav.css styles the navigation injected by thread-nav.lua;
+# feed.css supplies the accent variables and chip/label styles reused
+# by micro-chrome.lua's chrome.
+format:
+  html:
+    css:
+      - ../_includes/thread-nav.css
+      - ../_includes/feed.css
+    include-in-header:
+      - text: |
+          <style>
+          /* The feed description exists to give the listing the full
+             feed text; Quarto renders it in the title block as well,
+             which would duplicate the body on the standalone page.
+             The title block itself (title, date, categories — any
+             header material) is kept, with the top bar placed above
+             it by the script below. */
+          .quarto-title-block .description { display: none; }
+          /* The item title carries the feed accent (raspberry light,
+             terracotta dark) on the standalone page */
+          h1.title { color: var(--feed-accent-strong); }
+          /* Standalone chrome: horizontal top bar and right-hand rail */
+          .micro-topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+            flex-wrap: wrap;
+            border-bottom: 1px solid var(--bs-border-color);
+            padding: 0.5rem 0 0.75rem;
+            margin: 0 0 1.75rem;
+            font-size: 0.95rem;
+          }
+          .micro-topbar-brand {
+            font-weight: 700;
+            color: var(--bs-body-color);
+            text-decoration: none;
+          }
+          .micro-topbar-nav {
+            display: flex;
+            gap: 1.1rem;
+            flex-wrap: wrap;
+          }
+          .micro-topbar-nav a {
+            color: var(--bs-secondary-color);
+            text-decoration: none;
+          }
+          .micro-topbar-nav a:hover { color: var(--feed-accent-strong); }
+          .micro-topbar-nav a.micro-topbar-current {
+            color: var(--feed-accent-strong);
+            font-weight: 700;
+          }
+          .micro-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 11rem;
+            gap: 2rem;
+            align-items: start;
+          }
+          .micro-meta {
+            font-size: 0.85rem;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.15rem;
+          }
+          .micro-meta a {
+            color: var(--feed-accent-strong);
+            text-decoration: none;
+            transition: color 0.15s ease;
+          }
+          .micro-meta a:hover { text-decoration: underline; }
+          .micro-meta .feed-meta-label { margin-top: 0.75rem; }
+          .micro-meta .feed-meta-label:first-child { margin-top: 0; }
+          .micro-meta .micro-posted { color: var(--bs-body-color); }
+          /* Rail tags: uppercase grey, matching the meta labels, not
+             the bold accent pills the feed uses */
+          .micro-meta .feed-tags {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.35rem;
+          }
+          .micro-meta a.feed-tag {
+            background: none;
+            border: none;
+            padding: 0;
+            border-radius: 0;
+            font-size: 0.72rem;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--bs-secondary-color);
+          }
+          .micro-meta a.feed-tag:hover {
+            color: var(--feed-accent-strong);
+            text-decoration: none;
+          }
+          @media (max-width: 767.98px) {
+            .micro-layout { grid-template-columns: 1fr; }
+            .micro-meta {
+              border-top: 1px solid var(--bs-border-color);
+              padding-top: 0.75rem;
+            }
+          }
+          </style>
+          <script>
+          // Quarto appends the title block (title, date, categories) to
+          // the HTML after the body, where pandoc filters can't get ahead
+          // of it — so move the top bar above it in the DOM instead.
+          document.addEventListener("DOMContentLoaded", function() {
+            var main = document.getElementById("quarto-document-content");
+            var bar = main && main.querySelector(".micro-topbar");
+            if (bar) main.insertBefore(bar, main.firstChild);
+          });
+          </script>

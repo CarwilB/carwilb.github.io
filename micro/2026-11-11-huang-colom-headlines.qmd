@@ -1,0 +1,45 @@
+---
+date: "2026-11-11"
+title: "Huang Colom Headlines"
+type: note
+time: "09:54 pm"
+categories: [Media and Technology, artificial intelligence]
+blog-url: https://woborders.blog/2025/02/01/prom-tech-oligarchy/
+blog-title: Prom for the US tech oligarchy
+blog-kicker: Carwil without Borders
+blog-image: "https://woborders.blog/wp-content/uploads/2025/02/tech-oligarchs-at-inauguration.jpg?w=810"
+blog-dek: Zuckerberg, Bezos, Pichai, Musk, Cook, and Altman appear together at the 2025 presidential inauguration.
+description: |
+  [The relative placement of the Jensen Huang and Scott Colom headlines]{.lead-accent} speaks volume about the concentration of power in massive corporations.
+  
+  - Nvidia's market cap of $5.1T is one-15th of all United States stocks.
+  - Nvidia's 2026 revenue, $216B, is 1.32x Mississippi's GDP
+  
+  A US senator has far less control over who becomes their successor than a Magnificent 7 CEO, most of whom (but not Huang at Nvidia) can outvote their own shareholders.
+  
+  The remarkable centralization of decision-making at the big tech companies — Jensen has 60 direct reports and no successor; Meta, Google, Tesla, and soon Anthropic have founder-dominated shareholder systems — means individuals rather than even the market set investment directions.
+  
+  And the stock market assigns outsized share valuations in the belief that, as concentrated as these companies are now, they will have more monopolistic power in the imagined future.
+  
+  This collective bet on dystopia—it's hard to think of a better word for centralized control of knowledge infrastructure extracting rent from the public forever—is literally financing the tools to build it.
+image: /images/micro/2026-11-11-huang-colom-headlines-1.jpg
+image-alt: "New York Times online front pages has two banner headlines."
+image-side: right
+continue: false
+discuss: "https://bsky.app/profile/carwil.bsky.social/post/3n23l4ymeys2c"
+---
+
+[The relative placement of the Jensen Huang and Scott Colom headlines]{.lead-accent} speaks volume about the concentration of power in massive corporations.
+
+![](/images/micro/2026-11-11-huang-colom-headlines-1.jpg){fig-alt="New York Times online front pages has two banner headlines."}
+
+-Nvidia's market cap of $5.1T is one-15th of all United States stocks.
+-Nvidia's 2026 revenue, $216B, is 1.32x Mississippi's GDP
+
+A US senator has far less control over who becomes their successor than a Magnificent 7 CEO, most of whom (but not Huang at Nvidia) can outvote their own shareholders.
+
+The remarkable centralization of decision-making at the big tech companies — Jensen has 60 direct reports and no successor; Meta, Google, Tesla, and soon Anthropic have founder-dominated shareholder systems — means individuals rather than even the market set investment directions.
+
+And the stock market assigns outsized share valuations in the belief that, as concentrated as these companies are now, they will have more monopolistic power in the imagined future.
+
+This collective bet on dystopia—it's hard to think of a better word for centralized control of knowledge infrastructure extracting rent from the public forever—is literally financing the tools to build it.

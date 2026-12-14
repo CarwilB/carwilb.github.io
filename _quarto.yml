@@ -5,15 +5,22 @@ project:
     - images/*
     - private/*
     - CNAME
+  pre-render:
+    - fetch-woborders.R
+  post-render:
+    - move-cite-links.py
+    - fix-feed-rss.py
     
-pagetitle: "{{< meta title >}} | Carwil Bjork-James"
+# The <title> suffix (with an en-dash) comes from website: title:;
+# pagetitle only supplies the page part.
+pagetitle: "{{< meta title >}}"
     
 execute:
   freeze: auto    
 
 website: 
   page-navigation: true
-  title: "Carwil Bjork-James"
+  title: "carwil.net"
   site-url: https://carwilb.github.io/ 
   favicon: favicon.ico
   
@@ -73,6 +80,8 @@ website:
         text: Publications
         sort: "date desc" # Ensure this is aligned with 'contents' or under the section
         contents: pubs/*
+      - href: feed.qmd
+        text: Feed
       - text: "---"
       - section: "Tools"
         collapsed: false
@@ -96,6 +105,7 @@ format:
     theme: 
       light: cosmo
       dark: slate
+    css: site-palette.css
     mainfont: "Source Sans Pro"
     code-copy: true
     code-overflow: wrap
@@ -109,5 +119,7 @@ format:
 
 filters:
   - include-files.lua
- 
-  
+  - thread-nav.lua
+  - micro-chrome.lua
+
+

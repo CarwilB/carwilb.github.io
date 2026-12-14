@@ -1,0 +1,22 @@
+---
+title: "Tag: AI 2027"
+tag-name: "AI 2027"
+listing:
+  - id: tag-listing
+    contents: ["../micro/**/*.qmd", "../feed-pulls/*.yml"]
+    include:
+      categories: AI 2027
+    type: custom
+    template: ../_includes/feed-listing.ejs.md
+    sort: "date desc"
+    feed: true
+    template-params:
+      show-tabs: false
+      thread-base: "/threads/"
+      tag-base: "/tags/"
+format:
+  html:
+    css: ../_includes/feed.css
+---
+
+Feed items tagged **AI 2027**, newest first.

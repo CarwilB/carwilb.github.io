@@ -1,6 +1,9 @@
 ---
 title: "Index of the Author’s Anthropological Materials"
 subtitle: "Transcribed from *The Anthropological Treatises of Johann Friedrich Blumenbach* (1865)"
+author: Johann Friedrich Blumenbach
+date: "1795"
+date-format: "YYYY"
 format:
   html:
     theme:
@@ -25,13 +28,9 @@ The data table built from the skull list (Nos. 1–82) is on the [main post page
 
 There are three special reasons why I have thought it worth while to insert here this index.
 
-First, that my learned and candid readers may know the quantity and the quality of the
-assistance taken from nature itself, with which I have succeeded at last in publishing
-this book.
+First, that my learned and candid readers may know the quantity and the quality of the assistance taken from nature itself, with which I have succeeded at last in publishing this book.
 
-Secondly, that a testimony of my gratitude may remain for the noble munificence which my
-patrons and friends have thus far shown in enriching my materials for the extension of
-anthropological studies.
+Secondly, that a testimony of my gratitude may remain for the noble munificence which my patrons and friends have thus far shown in enriching my materials for the extension of anthropological studies.
 
 Lastly, that what I am still in want of may be known, which those same friends may further
 enrich me with, if they have a good opportunity and are still so disposed.
@@ -56,18 +55,15 @@ doubtful or ambiguous, I put in a separate place.
 
 Then the two extreme, or (b) Mongolian and (c) Ethiopic varieties.
 
-2. A Reindeer Tungus, Pl. III. Fig. 1, Pl. IV. Fig. 2 (Dec. II. Tab. XVI.), a gift of
-   de Asch.
+2. A Reindeer Tungus, Pl. III. Fig. 1, Pl. IV. Fig. 2 (Dec. II. Tab. XVI.), a gift of de Asch.
 
-3. A female African of Guinea, Pl. III. Fig. 3, Pl. IV. Fig. 5 (Dec. II. Tab. XIX.), a
-   gift of Steph. Jo. Van Geuns, Professor at Utrecht.
+3. A female African of Guinea, Pl. III. Fig. 3, Pl. IV. Fig. 5 (Dec. II. Tab. XIX.), a gift of Steph. Jo. Van Geuns, Professor at Utrecht.
 
 Lastly, the two intermediate varieties.
 
 (d) The American. (e) The Malay.
 
-4. A Carib chief from the Isle of St Vincent, Pl. IV. Fig. 2 (Dec. I. Tab. x.), a gift
-   of Sir Joseph Banks, Bart.
+4. A Carib chief from the Isle of St Vincent, Pl. IV. Fig. 2 (Dec. I. Tab. x.), a gift of Sir Joseph Banks, Bart.
 
 5. An Otaheitan, Pl. IV. Fig. 4 (Dec. III. Tab. XXVI.), from the same.
 

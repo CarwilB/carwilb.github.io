@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/transit.html</link>
+<atom:link href="https://carwilb.github.io/tags/transit.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Thu, 26 Nov 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Waymo: Sabotaging public transit by design</title>
+  <link>https://carwilb.github.io/months/2026-11.html#feed-2026-11-26-waymo-transit-lane</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout page-columns page-full">
+<div class="micro-main">
+<p>A Waymo wandering into the transit lane <a href="https://lemmy.world/post/54507873">temporarily shut down light rail travel in both directions in San Francisco.</a></p>
+<p>But there’s a more constant Waymo interruption in San Francisco…</p>
+<p><img src="https://carwilb.github.io/images/micro/2026-11-26-waymo-transit-lane-1.png" class="img-fluid" alt="Instagram photo of the Waymo on the tracks alongside a SF Mini light rail train."></p>
+<p>Waymo vehicles routinely use the right hand traffic lane as their pickup/dropoff lane, just lighting a boarding signal stop their vehicle. This spares them the navigational difficulty of finding a parking spot. …</p>
+<p>And they do this even when there is just one travel lane, stopping traffic behind them. I’ve waited on a Muni bus trapped in such a situation, thirty of us waiting on a robot to find it’s passenger.</p>
+<p>A bus driver can rely on their horn and social awareness of human drivers to clear the way in such a scenario, but the Waymo was entirely indifferent.</p>
+<p>In this case, Waymo’s design choice shifted a complex programming challenge (finding curb space for a pickup) into a public inconvenience, actively making public transportation worse.</p>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+</div>
+<aside class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">26 Nov 2026, 11:59 am</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/transit.html">transit</a><a class="feed-tag micro-tag" href="../tags/san-francisco.html">San Francisco</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-11.html">November 2026</a>
+</aside>
+</div>
+
+ ]]></description>
+  <category>transit</category>
+  <category>San Francisco</category>
+  <guid>https://carwilb.github.io/months/2026-11.html#feed-2026-11-26-waymo-transit-lane</guid>
+  <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
+  <media:content url="https://carwilb.github.io/images/micro/2026-11-26-waymo-transit-lane-1.png" medium="image" type="image/png" height="194" width="144"/>
+</item>
+</channel>
+</rss>

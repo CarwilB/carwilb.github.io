@@ -1,0 +1,14 @@
+# Auto-generated from the woborders.blog RSS feed by fetch-woborders.R.
+# Hand edits are preserved: the fetcher matches on rss-guid and path,
+# so it never overwrites an existing stub.
+rss-guid: http://woborders.blog/?p=5261
+title: "Is superintelligence a myth? Some alternate hypotheses"
+date: "2026-10-18"
+type: post
+kicker: Carwil.net
+description: "Since August and the Hugging Face Incident, we’ve seen a massive new level of conversation about the implications of current AI rapidly evolving into superintelligence."
+image: /images/gemini-recursiverobot.jpeg
+path: ../posts/superintelligence-alternate-hypotheses.qmd
+url: /posts/superintelligence-alternate-hypotheses.html
+subscribe: https://woborders.blog/2026/05/22/following-my-work-in-2026/
+categories: [Media and Technology, the future, ai, AI 2027, artificial intelligence, ChatGPT, Dario Amodei, science, superintelligence]

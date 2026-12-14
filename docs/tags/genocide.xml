@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/genocide.html</link>
+<atom:link href="https://carwilb.github.io/tags/genocide.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Thu, 17 Sep 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Deaths in the Israeli-Palestinian conflict through 2025: Staggeringly large and unbalanced</title>
+  <link>https://woborders.blog/2026/09/17/deaths-israel-palestine-2025/</link>
+  <description>Gaza’s death toll remains the most staggering data point about theIsraeli war that brought it about. Month after month, the Gaza healthministry continued to compile both total numbers of those violentlykilled and lists of the names of the dead.</description>
+  <category>Foreign Policy</category>
+  <category>Palestine</category>
+  <category>Print and post</category>
+  <category>Visualizations</category>
+  <category>Gaza</category>
+  <category>genocide</category>
+  <category>Israel</category>
+  <category>politics</category>
+  <guid>https://woborders.blog/2026/09/17/deaths-israel-palestine-2025/</guid>
+  <pubDate>Thu, 17 Sep 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/09/ip-fatalities-closeup.png" medium="image" type="image/png"/>
+</item>
+<item>
+  <title>Israel 2025: Some acknowledge “Our Genocide,” while most endorse escalation</title>
+  <link>https://woborders.blog/2025/12/27/israel-2025-video/</link>
+  <description>If you’ve taken a step back from the endless stream of video-documented destruction in Gaza, something even Israel-aligned political voices have been compelled to describe as “a wall of carnage,” perhaps it is time to re-engage with the political realities of the society that has waged war (at high and lower intensity) on the occupied territories of the Gaza Strip and West Bank for the last twenty</description>
+  <category>Israel</category>
+  <category>Gaza</category>
+  <category>genocide</category>
+  <guid>https://woborders.blog/2025/12/27/israel-2025-video/</guid>
+  <pubDate>Sat, 27 Dec 2025 06:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2025/12/btselem-genocide-report.png" medium="image" type="image/png"/>
+</item>
+</channel>
+</rss>

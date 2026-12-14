@@ -1,6 +1,9 @@
 ---
 title: "On the Anthropological Collection of the Physiological Institute of Göttingen"
 subtitle: "Rudolph Wagner’s re-survey of Blumenbach’s collection, from *The Anthropological Treatises of Johann Friedrich Blumenbach* (1865)"
+author: Rudolph Wagner
+date: "1856"
+date-format: "YYYY"
 format:
   html:
     theme:

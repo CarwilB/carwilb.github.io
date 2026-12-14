@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/paul-rivet.html</link>
+<atom:link href="https://carwilb.github.io/tags/paul-rivet.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Sun, 06 Sep 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>“The fumes of sacrilege”: Retracing colonial theft in the Dakar–Djibouti Mission</title>
+  <link>https://woborders.blog/2026/09/06/sacrilege-retracing-dakar/</link>
+  <description>1933: It was celebrated as a great achievement in the practice of anthropology. It was organized alongside the other organizational cornerstones of Paris’ Museum of Man (Musée de l’Homme) and under the sponsorship of the museum’s leading figures.</description>
+  <category>Bolivia</category>
+  <category>anthropology</category>
+  <category>colonialism</category>
+  <category>France</category>
+  <category>Michel Leiris</category>
+  <category>Mission Dakar–Djibouti</category>
+  <category>Musée du quai Branly</category>
+  <category>Paul Rivet</category>
+  <guid>https://woborders.blog/2026/09/06/sacrilege-retracing-dakar/</guid>
+  <pubDate>Sun, 06 Sep 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/09/mission-dakar-djibouti-map-minotaure-no2.png" medium="image" type="image/png"/>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,23 @@
+---
+title: "Thread: Bolivia municipal data"
+thread-name: "Bolivia municipal data"
+listing:
+  - id: thread-listing
+    contents: ["../micro/**/*.qmd", "../feed-pulls/*.yml"]
+    include:
+      thread: "Bolivia municipal data"
+    type: custom
+    template: ../_includes/feed-listing.ejs.md
+    sort: "date asc"
+    feed: true
+    template-params:
+      show-tabs: false
+      thread-page: true
+      thread-base: "/threads/"
+      tag-base: "/tags/"
+format:
+  html:
+    css: ../_includes/feed.css
+---
+
+Items in the thread **Bolivia municipal data**, oldest first.

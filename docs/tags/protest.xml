@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/protest.html</link>
+<atom:link href="https://carwilb.github.io/tags/protest.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Sun, 15 Jun 2025 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>No Kings protests were extraordinary. How exactly?</title>
+  <link>https://woborders.blog/2025/06/15/no-kings-protests-were-extraordinary-how-exactly/</link>
+  <description>Americans, citizens and immigrants alike, protested on Saturday, June 14, in exceptional numbers as a wave of No Kings protests became the most widespread public repudiation of the second Donald Trump administration. These protests, which were undoubtedly energized by the standoff between Los Angeles-area communities and Federal troops, could mark a turning point from isolated protests to mass res</description>
+  <category>politics</category>
+  <category>protest</category>
+  <guid>https://woborders.blog/2025/06/15/no-kings-protests-were-extraordinary-how-exactly/</guid>
+  <pubDate>Sun, 15 Jun 2025 05:00:00 GMT</pubDate>
+  <media:content url="https://i0.wp.com/woborders.blog/wp-content/uploads/2025/06/screenshot-2025-06-15-at-8.51.01e280afam.png?fit=1200%2C656&amp;ssl=1" medium="image"/>
+</item>
+<item>
+  <title>Resistance to Trump reaches its first turning point</title>
+  <link>https://woborders.blog/2025/06/13/resistance-to-trump-reaches-its-first-turning-point/</link>
+  <description>“The Whole World Is Watching.” It’s been decades since American protesters chanted this sentence at American police in an effort to deter violence and brutality. But it has perhaps never been more true than right now. The political drama of the USA in 2025 has the world riveted, and I as I walked through the modern train station in Potsdammer Platz, built where the Berlin Wall once stood, the face</description>
+  <category>politics</category>
+  <category>protest</category>
+  <guid>https://woborders.blog/2025/06/13/resistance-to-trump-reaches-its-first-turning-point/</guid>
+  <pubDate>Fri, 13 Jun 2025 05:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2025/06/humanite-frontline-11juin2025h.png" medium="image" type="image/png"/>
+</item>
+</channel>
+</rss>

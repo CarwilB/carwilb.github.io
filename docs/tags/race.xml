@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/race.html</link>
+<atom:link href="https://carwilb.github.io/tags/race.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Wed, 02 Dec 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Quick thoughts on The Altruists</title>
+  <link>https://carwilb.github.io/months/2026-12.html#feed-2026-12-02-altruists-race-poly-money</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout page-columns page-full">
+<div class="micro-main">
+<p>The recent Netflix series <em>The Altruists</em> on the rise and collapse of FTX makes the “cheat code” that gave Alameda Research access to unlimited borrowing into a quasi-romantic gift to Caroline Ellison, but the financial reality is that she was only an employee.</p>
+<p>FTX CEO Sam Bankman-Fried owned 90% of Alameda Research and Gary Wang owned the rest; Sam owned half of FTX. Sources differ as to whether Ellison owned 0.5% or zero. He awarded himself $2.2B in executive compensation and her a total of $22M, including a one-time bonus of $20M.</p>
+<p>I’m not comfortable with the whole “poly girl learns what love really is” story arc in The Altruists, but especially not in the context of these power dynamics.</p>
+<p>Multiple observers and principals in the story have <a href="https://cointelegraph.com/news/ftx-coo-netflix-portrayal-binance-founder-racist">called the portrayal racist</a>. It turns out that the early VC drought that this story arc was premised on <a href="https://x.com/ConstanceWaing/status/2124902806922617346">never existed</a>.</p>
+<p>See also:</p>
+<ul>
+<li><p><a href="https://bloggersminds.com/post/constance-wang-slams-netflix-s-the-altruists-as-racist-and-stereotypical-14372">Constance Wang Slams Netflix’s ‘The Altruists’ as Racist and Stereotypical</a></p></li>
+<li><p><a href="https://podcasts.apple.com/gb/podcast/why-the-altruists-is-bad-and-racist-according-to/id1123922160?i=1000804405547">Unchained Podcast on FTX employees’ reactions</a></p></li>
+</ul>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+</div>
+<aside class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">2 Dec 2026, 08:56 am</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/ftx.html">FTX</a><a class="feed-tag micro-tag" href="../tags/race.html">race</a><a class="feed-tag micro-tag" href="../tags/polyamory.html">polyamory</a><a class="feed-tag micro-tag" href="../tags/gender.html">gender</a><a class="feed-tag micro-tag" href="../tags/cryptocurrency.html">cryptocurrency</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-12.html">December 2026</a>
+</aside>
+</div>
+
+ ]]></description>
+  <category>FTX</category>
+  <category>race</category>
+  <category>polyamory</category>
+  <category>gender</category>
+  <category>cryptocurrency</category>
+  <guid>https://carwilb.github.io/months/2026-12.html#feed-2026-12-02-altruists-race-poly-money</guid>
+  <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/solidarity.html</link>
+<atom:link href="https://carwilb.github.io/tags/solidarity.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Mon, 24 Aug 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>On deep solidarity with Iranians, and the symmetry of violence</title>
+  <link>https://woborders.blog/2026/08/24/deep-solidarity-iran-violence/</link>
+  <description>Dissident writers, activists, and former and current political prisoners in the West have released a compelling and humane open letter to Iran’s imprisoned activists.</description>
+  <category>Bolivia</category>
+  <category>anti-imperialism</category>
+  <category>Iran</category>
+  <category>solidarity</category>
+  <category>Vijay Prashad</category>
+  <category>violence</category>
+  <guid>https://woborders.blog/2026/08/24/deep-solidarity-iran-violence/</guid>
+  <pubDate>Mon, 24 Aug 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/08/iran-graves-2026.png" medium="image" type="image/png"/>
+</item>
+</channel>
+</rss>

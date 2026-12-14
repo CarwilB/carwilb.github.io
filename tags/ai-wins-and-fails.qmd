@@ -1,0 +1,24 @@
+---
+title: "Tag: AI Wins and Fails"
+tag-name: "AI Wins and Fails"
+listing:
+  - id: tag-listing
+    contents: ["../micro/**/*.qmd", "../feed-pulls/*.yml"]
+    include:
+      categories: [AI Failure Modes, AI Wins]
+    type: custom
+    template: ../_includes/feed-listing.ejs.md
+    sort: "date desc"
+    feed: true
+    template-params:
+      show-tabs: false
+      thread-base: "/threads/"
+      tag-base: "/tags/"
+format:
+  html:
+    css: ../_includes/feed.css
+---
+
+Feed items tagged **AI Failure Modes** or **AI Wins**, newest first. See
+the dedicated pages for [AI Failure Modes](ai-failure-modes.html) and
+[AI Wins](ai-wins.html).

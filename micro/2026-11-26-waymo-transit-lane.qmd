@@ -1,0 +1,37 @@
+---
+date: "2026-11-26"
+title: "Waymo: Sabotaging public transit by design"
+type: note
+time: "11:59 am"
+categories: [transit, San Francisco]
+description: |
+  ## Waymo: Sabotaging public transit by design
+
+  A Waymo wandering into the transit lane [temporarily shut down light rail travel in both directions in San Francisco.](https://lemmy.world/post/54507873) But there's a more constant Waymo interruption in San Francisco...
+  
+  Waymo vehicles routinely use the right hand traffic lane as their pickup/dropoff lane, just lighting a boarding signal stop their vehicle. This spares them the navigational difficulty of finding a parking spot. 
+  
+  And they do this even when there is just one travel lane, stopping traffic behind them. I've waited on a Muni bus trapped in such a situation, thirty of us waiting on a robot to find it's passenger.
+  
+  A bus driver can rely on their horn and social awareness of human drivers to clear the way in such a scenario, but the Waymo was entirely indifferent.
+  
+  In this case, Waymo's design choice shifted a complex programming challenge (finding curb space for a pickup) into a public inconvenience, actively making public transportation worse.
+image: /images/micro/2026-11-26-waymo-transit-lane-1.png
+image-alt: "Instagram photo of the Waymo on the tracks alongside a SF Mini light rail train."
+continue: false
+discuss: "https://mastodon.online/@Carwil/117684041643391233"
+---
+
+A Waymo wandering into the transit lane [temporarily shut down light rail travel in both directions in San Francisco.](https://lemmy.world/post/54507873)
+
+But there's a more constant Waymo interruption in San Francisco...
+
+![](/images/micro/2026-11-26-waymo-transit-lane-1.png){fig-alt="Instagram photo of the Waymo on the tracks alongside a SF Mini light rail train."}
+
+Waymo vehicles routinely use the right hand traffic lane as their pickup/dropoff lane, just lighting a boarding signal stop their vehicle. This spares them the navigational difficulty of finding a parking spot. …
+
+And they do this even when there is just one travel lane, stopping traffic behind them. I've waited on a Muni bus trapped in such a situation, thirty of us waiting on a robot to find it's passenger.
+
+A bus driver can rely on their horn and social awareness of human drivers to clear the way in such a scenario, but the Waymo was entirely indifferent.
+
+In this case, Waymo's design choice shifted a complex programming challenge (finding curb space for a pickup) into a public inconvenience, actively making public transportation worse.

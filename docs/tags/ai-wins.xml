@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/ai-wins.html</link>
+<atom:link href="https://carwilb.github.io/tags/ai-wins.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Mon, 02 Nov 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>1,129 tabs, filed automatically</title>
+  <link>https://carwilb.github.io/months/2026-11.html#feed-2026-11-02-tab-stash-zotero</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout page-columns page-full">
+<div class="micro-main">
+<p>Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.</p>
+<div class="feed-image-pair">
+<p><img src="https://carwilb.github.io/images/micro/2026-11-02-posit-ai-tab-stash-prompt.png" class="img-fluid" alt="Posit Assistant chat: the user asks it to group Firefox tabs with Tab Stash and save academic articles to Zotero; the assistant probes Zotero's local HTTP API and plans to read the open-tab list from Firefox's session file."></p>
+<p><img src="https://carwilb.github.io/images/micro/2026-11-02-posit-ai-tab-stash-result.png" class="img-fluid" alt="Tab Stash sidebar reading 'Search 29 groups, 1129 tabs', with groups for History of Anthropological Theory, Ultimate Consequences, Wikipedia tooling, AI annotation &amp; LLM methods, Bolivia municipalities, and an expanded Quarto &amp; R docs group."></p>
+</div>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+</div>
+<aside class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">2 Nov 2026, 11:13 am</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/ai-wins.html">AI Wins</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-11.html">November 2026</a>
+</aside>
+</div>
+
+ ]]></description>
+  <category>AI Wins</category>
+  <guid>https://carwilb.github.io/months/2026-11.html#feed-2026-11-02-tab-stash-zotero</guid>
+  <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
+  <media:content url="https://carwilb.github.io/images/micro/2026-11-02-posit-ai-tab-stash-prompt.png" medium="image" type="image/png" height="221" width="144"/>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/artificial-intelligence.html</link>
+<atom:link href="https://carwilb.github.io/tags/artificial-intelligence.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Wed, 11 Nov 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Huang Colom Headlines</title>
+  <link>https://carwilb.github.io/months/2026-11.html#feed-2026-11-11-huang-colom-headlines</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout page-columns page-full">
+<div class="micro-main">
+<p><span class="lead-accent">The relative placement of the Jensen Huang and Scott Colom headlines</span> speaks volume about the concentration of power in massive corporations.</p>
+<p><img src="https://carwilb.github.io/images/micro/2026-11-11-huang-colom-headlines-1.jpg" class="img-fluid" alt="New York Times online front pages has two banner headlines."></p>
+<p>-Nvidia’s market cap of $5.1T is one-15th of all United States stocks. -Nvidia’s 2026 revenue, $216B, is 1.32x Mississippi’s GDP</p>
+<p>A US senator has far less control over who becomes their successor than a Magnificent 7 CEO, most of whom (but not Huang at Nvidia) can outvote their own shareholders.</p>
+<p>The remarkable centralization of decision-making at the big tech companies — Jensen has 60 direct reports and no successor; Meta, Google, Tesla, and soon Anthropic have founder-dominated shareholder systems — means individuals rather than even the market set investment directions.</p>
+<p>And the stock market assigns outsized share valuations in the belief that, as concentrated as these companies are now, they will have more monopolistic power in the imagined future.</p>
+<p>This collective bet on dystopia—it’s hard to think of a better word for centralized control of knowledge infrastructure extracting rent from the public forever—is literally financing the tools to build it.</p>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+<div class="feed-bloglink">
+<a class="feed-bloglink-thumb" href="https://woborders.blog/2025/02/01/prom-tech-oligarchy/"><img src="https://woborders.blog/wp-content/uploads/2025/02/tech-oligarchs-at-inauguration.jpg?w=810" alt="" loading="lazy"></a>
+<div class="feed-bloglink-main">
+<div class="feed-kicker">Carwil without Borders</div>
+<div class="feed-bloglink-title"><a href="https://woborders.blog/2025/02/01/prom-tech-oligarchy/">Prom for the US tech oligarchy</a></div>
+<div class="feed-bloglink-dek">Zuckerberg, Bezos, Pichai, Musk, Cook, and Altman appear together at the 2025 presidential inauguration.</div>
+</div></div>
+</div>
+<aside class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">11 Nov 2026, 09:54 pm</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/media-and-technology.html">Media and Technology</a><a class="feed-tag micro-tag" href="../tags/artificial-intelligence.html">artificial intelligence</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-11.html">November 2026</a>
+</aside>
+</div>
+
+ ]]></description>
+  <category>Media and Technology</category>
+  <category>artificial intelligence</category>
+  <guid>https://carwilb.github.io/months/2026-11.html#feed-2026-11-11-huang-colom-headlines</guid>
+  <pubDate>Wed, 11 Nov 2026 06:00:00 GMT</pubDate>
+  <media:content url="https://carwilb.github.io/images/micro/2026-11-11-huang-colom-headlines-1.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Is superintelligence a myth? Some alternate hypotheses</title>
+  <link>https://woborders.blog/2026/10/18/superintelligence-alternate-hypotheses/</link>
+  <description>Since August and the Hugging Face Incident, we’ve seen a massive new level of conversation about the implications of current AI rapidly evolving into superintelligence.</description>
+  <category>Media and Technology</category>
+  <category>the future</category>
+  <category>ai</category>
+  <category>AI 2027</category>
+  <category>artificial intelligence</category>
+  <category>ChatGPT</category>
+  <category>Dario Amodei</category>
+  <category>science</category>
+  <category>superintelligence</category>
+  <guid>https://woborders.blog/2026/10/18/superintelligence-alternate-hypotheses/</guid>
+  <pubDate>Sun, 18 Oct 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/10/gemini-recursiverobot.jpeg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Unpacking the Hugging Face Incident</title>
+  <link>https://woborders.blog/2026/09/23/unpacking-hugging-face/</link>
+  <description>The conversation on AI often gets riveted on particular moments: Deep Blue defeating chess champion Gary Kasparov; Move 37 by AlphaGo; and now, the cuddly-named Hugging Face Incident: the disclosure that OpenAI coding agents orchestrated a break-in to the AI hosting service’s computers during a training exercise on hacking.</description>
+  <category>Media and Technology</category>
+  <category>Anthropic</category>
+  <category>artificial intelligence</category>
+  <category>Dario Amodei</category>
+  <category>ExploitGym</category>
+  <category>Generative AI</category>
+  <category>Hugging Face incident</category>
+  <category>Jacob Coxon</category>
+  <category>OpenAI</category>
+  <guid>https://woborders.blog/2026/09/23/unpacking-hugging-face/</guid>
+  <pubDate>Wed, 23 Sep 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/09/screenshot-2026-09-23-at-12.11.45-pm.png" medium="image" type="image/png"/>
+</item>
+</channel>
+</rss>

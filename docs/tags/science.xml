@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/science.html</link>
+<atom:link href="https://carwilb.github.io/tags/science.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Sun, 18 Oct 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Is superintelligence a myth? Some alternate hypotheses</title>
+  <link>https://woborders.blog/2026/10/18/superintelligence-alternate-hypotheses/</link>
+  <description>Since August and the Hugging Face Incident, we’ve seen a massive new level of conversation about the implications of current AI rapidly evolving into superintelligence.</description>
+  <category>Media and Technology</category>
+  <category>the future</category>
+  <category>ai</category>
+  <category>AI 2027</category>
+  <category>artificial intelligence</category>
+  <category>ChatGPT</category>
+  <category>Dario Amodei</category>
+  <category>science</category>
+  <category>superintelligence</category>
+  <guid>https://woborders.blog/2026/10/18/superintelligence-alternate-hypotheses/</guid>
+  <pubDate>Sun, 18 Oct 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/10/gemini-recursiverobot.jpeg" medium="image" type="image/jpeg"/>
+</item>
+</channel>
+</rss>

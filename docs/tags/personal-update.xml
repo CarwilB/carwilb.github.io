@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/personal-update.html</link>
+<atom:link href="https://carwilb.github.io/tags/personal-update.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Mon, 01 Jun 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Where Wikipedia fits in my research life</title>
+  <link>https://carwilb.github.io/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout page-columns page-full">
+<div class="micro-main">
+<p>… is the subject of this short interview segment I did at WikiConference North America 2025. The interview was with the team creating <a href="https://rabbitholedoc.substack.com/">Rabbbit Hole</a>, a documentary on Wikipedia currently in the final stages of production.</p>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/mEzqHIF-sjo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p>Twenty-six other Wikipedians who were interviewed at WCNA are <a href="https://www.youtube.com/playlist?list=PLS4oCBOWlPa29q2YC5tej8TqFBloo-Itx">featured here</a>.</p>
+<p>x</p>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+</div>
+<aside class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">1 Jun 2026</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/personal-update.html">Personal update</a><a class="feed-tag micro-tag" href="../tags/wikipedia.html">Wikipedia</a><a class="feed-tag micro-tag" href="../tags/academia.html">academia</a><a class="feed-tag micro-tag" href="../tags/rabbit-hole-documentary.html">Rabbit Hole documentary</a><a class="feed-tag micro-tag" href="../tags/research.html">research</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-06.html">June 2026</a>
+</aside>
+</div>
+
+ ]]></description>
+  <category>Personal update</category>
+  <category>Wikipedia</category>
+  <category>academia</category>
+  <category>Rabbit Hole documentary</category>
+  <category>research</category>
+  <guid>https://carwilb.github.io/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</guid>
+  <pubDate>Mon, 01 Jun 2026 05:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

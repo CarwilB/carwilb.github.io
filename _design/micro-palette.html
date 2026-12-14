@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feed palette options — Carwil.net</title>
+<style>
+  :root {
+    --ink: #24292f;
+    --secondary: #57606a;
+    --border: #d7dde3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 16px/1.6 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: #fff;
+    padding: 2.5rem 1.5rem 5rem;
+  }
+  .wrap { max-width: 62rem; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: 0 0 0.25rem; }
+  .lede { color: var(--secondary); max-width: 46rem; margin: 0 0 3rem; }
+  h2 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.06em;
+       color: var(--secondary); margin: 3rem 0 0.25rem; }
+  .sub { color: var(--secondary); font-size: 0.9rem; margin: 0 0 1.25rem; max-width: 46rem; }
+  .rec { display: inline-block; font-size: 0.7rem; letter-spacing: 0.06em;
+         text-transform: uppercase; background: #24292f; color: #fff;
+         border-radius: 3px; padding: 0.15rem 0.5rem; vertical-align: 2px; margin-left: 0.4rem; }
+
+  /* ---- option rows ---- */
+  .option {
+    border: 1px solid var(--border); border-radius: 8px;
+    padding: 1.1rem 1.25rem; margin-bottom: 1.25rem;
+  }
+  .opt-head { display: flex; align-items: baseline; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+  .opt-name { font-weight: 650; }
+  .swatches { display: flex; gap: 0.35rem; }
+  .swatch { width: 1.15rem; height: 1.15rem; border-radius: 4px; border: 1px solid rgba(0,0,0,0.12); }
+  .opt-note { color: var(--secondary); font-size: 0.88rem; }
+
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 640px) { .pair { grid-template-columns: 1fr; } }
+
+  /* ---- mini mockups: shared markup, per-option vars ---- */
+  .mock {
+    border-radius: 6px; padding: 1rem 1.1rem; font-size: 0.88rem; line-height: 1.55;
+  }
+  .mock.light { background: #fff; color: #24292f; border: 1px solid var(--border);
+    --a: var(--la); --a-strong: var(--las); --a-bg: var(--labg);
+    --body: #24292f; --secondary: #57606a; }
+  .mock.dark { background: #16191d; color: #dee2e6;
+    --a: var(--da); --a-strong: var(--das); --a-bg: var(--dabg);
+    --body: var(--dbody, #e9ecef); --secondary: rgba(233,236,239,0.78); }
+  .mock .nav { display: flex; justify-content: space-between; font-size: 0.8rem;
+    border-bottom: 1px solid var(--mock-border, rgba(128,128,128,0.3));
+    padding-bottom: 0.4rem; margin-bottom: 0.75rem; }
+  .mock .nav .brand { font-weight: 700; color: var(--body); }
+  .mock .nav a { color: var(--secondary); text-decoration: none; margin-left: 0.7rem; }
+  .mock .nav a.current { color: var(--a-strong); font-weight: 700; }
+  .mock p { margin: 0 0 0.5rem; }
+  .mock a.lnk { color: var(--a-strong); text-decoration: none; }
+  .mock .rail { display: flex; flex-direction: column; gap: 0.15rem; font-size: 0.78rem; }
+  .mock .rail .lbl { text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.68rem; color: var(--secondary); margin-top: 0.5rem; }
+  .mock .rail a { color: var(--a-strong); text-decoration: none; }
+  .mock .tag { text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.68rem; color: var(--secondary); }
+  .mock .quote { border-left: 3px solid var(--a); background: var(--a-bg);
+    padding: 0.6rem 0.8rem; margin: 0.5rem 0; }
+  .mock .who { text-align: right; color: var(--secondary); font-size: 0.78rem; }
+
+  /* ---- background casts ---- */
+  .casts { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; }
+  .cast { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .cast .page { padding: 1rem 1.1rem; font-size: 0.88rem; }
+  .cast .page .quote { border-left: 3px solid #c2255c; background: #fbeaf0; padding: 0.55rem 0.75rem; margin: 0.5rem 0; }
+  .cast figcaption { font-size: 0.8rem; color: var(--secondary); padding: 0.5rem 1.1rem;
+    border-top: 1px solid var(--border); background: #fff; }
+  .cast figcaption code { font-size: 0.75rem; }
+
+  /* ---- dark text demo ---- */
+  .darktext { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 640px) { .darktext { grid-template-columns: 1fr; } }
+  .darktext .mock p { margin: 0 0 0.4rem; }
+  .before { color: #dee2e6; }
+  .after { color: #e9ecef; }
+  .badge { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--secondary); margin-bottom: 0.35rem; display: block; }
+
+  .howto { border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.25rem;
+    margin-top: 3rem; font-size: 0.9rem; }
+  .howto code { background: rgba(0,0,0,0.05); padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.82em; }
+  .howto pre { background: rgba(0,0,0,0.05); padding: 0.7rem 0.9rem; border-radius: 6px; overflow-x: auto; font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Feed palette options</h1>
+<p class="lede">Three decisions in one page: dark-mode text brightness, the accent color
+  used for links / chips / quote boxes (in light and dark mode), and a barely-there cast
+  for the white background in light mode. Each mockup shows the same micro item — top bar,
+  body link, quote box, right rail — so you can compare like for like.</p>
+
+<h2>1 · Dark-mode text</h2>
+<p class="sub">Bootstrap's dark-mode body text is <code>#dee2e6</code>; the fix lifts it to
+  <code>#e9ecef</code> (and the secondary text to match). This is now applied to micro pages;
+  the swatches below show both so you can judge whether to go lighter still.</p>
+<div class="darktext">
+  <div class="mock dark">
+    <span class="badge">Current · #dee2e6</span>
+    <p class="before">Since August, I've been following the threads of a time when the Art
+      world in Paris intertwined with both ethnography and anticolonialism.</p>
+    <p class="before" style="opacity:0.78">Secondary text — dates, tags, labels.</p>
+  </div>
+  <div class="mock dark">
+    <span class="badge">Proposed · #e9ecef</span>
+    <p class="after">Since August, I've been following the threads of a time when the Art
+      world in Paris intertwined with both ethnography and anticolonialism.</p>
+    <p class="after" style="opacity:0.78">Secondary text — dates, tags, labels.</p>
+  </div>
+</div>
+
+<h2>2 · Accent options</h2>
+<p class="sub">The accent drives link color, the "Feed" menu highlight, quote-box borders and
+  backgrounds, and hover states. White reads as an accent only against dark surfaces, so its
+  light-mode counterpart is a warm ink; the others work in both modes. <em>Raspberry is the
+  current live option, shown for comparison.</em></p>
+
+<div class="option" style="--la:#c2255c; --las:#9b1b48; --labg:#fbeaf0; --da:#f06595; --das:#f783ac; --dabg:#2c1a23;">
+  <div class="opt-head"><span class="opt-name">Raspberry</span><span class="opt-note">current</span>
+    <span class="swatches"><span class="swatch" style="background:#c2255c"></span><span class="swatch" style="background:#f06595"></span></span></div>
+  <div class="pair">
+    <div class="mock light">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+    <div class="mock dark">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="option" style="--la:#3d3a35; --las:#24211d; --labg:#f2f0ec; --da:#f5f3ee; --das:#ffffff; --dabg:#232220;">
+  <div class="opt-head"><span class="opt-name">Bone / Ink</span>
+    <span class="swatches"><span class="swatch" style="background:#3d3a35"></span><span class="swatch" style="background:#f5f3ee"></span></span></div>
+  <div class="pair">
+    <div class="mock light">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+    <div class="mock dark">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="option" style="--la:#5c6670; --las:#3f474f; --labg:#eef1f3; --da:#a9b4bd; --das:#c6cfd6; --dabg:#1e2226;">
+  <div class="opt-head"><span class="opt-name">Graphite</span>
+    <span class="swatches"><span class="swatch" style="background:#5c6670"></span><span class="swatch" style="background:#a9b4bd"></span></span></div>
+  <div class="pair">
+    <div class="mock light">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+    <div class="mock dark">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="option" style="--la:#b08b4f; --las:#8a6a35; --labg:#f7f1e4; --da:#d9b877; --das:#e8cd97; --dabg:#282115;">
+  <div class="opt-head"><span class="opt-name">Camel beige</span>
+    <span class="swatches"><span class="swatch" style="background:#b08b4f"></span><span class="swatch" style="background:#d9b877"></span></span></div>
+  <div class="pair">
+    <div class="mock light">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+    <div class="mock dark">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="option" style="--la:#b25b3f; --las:#8f4329; --labg:#f9ece6; --da:#e08a67; --das:#eba07f; --dabg:#2a1d17;">
+  <div class="opt-head"><span class="opt-name">Terracotta</span><span class="rec">suggested</span>
+    <span class="swatches"><span class="swatch" style="background:#b25b3f"></span><span class="swatch" style="background:#e08a67"></span></span></div>
+  <p class="opt-note">Keeps the warmth of the raspberry but reads archival rather than
+    fashionable; pairs naturally with a beige or paper background cast (section 3).</p>
+  <div class="pair">
+    <div class="mock light">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+    <div class="mock dark">
+      <div class="nav"><span class="brand">Carwil.net</span><span><a class="current" href="#">Feed</a><a href="#">Posts</a><a href="#">Pubs</a></span></div>
+      <p>Read the <a class="lnk" href="#">full preface</a> in the 1951 edition.</p>
+      <div class="quote"><p>"…no ethnography or exoticism that can be sustained…"</p>
+        <p class="who">— Michel Leiris</p></div>
+      <div class="rail"><span class="lbl">Tags</span><span class="tag">anthropology · colonialism</span>
+        <span class="lbl">Browse</span><a href="#">The whole feed</a></div>
+    </div>
+  </div>
+</div>
+
+<h2>3 · Light-mode background casts</h2>
+<p class="sub">Very subtle tints for the white page background — all within a few percent of
+  white, so photos and charts are unaffected. Each card shows body text and a quote box
+  (current raspberry) against the cast.</p>
+<div class="casts">
+  <figure class="cast">
+    <div class="page" style="background:#faf9f6">
+      <p>Body text sits directly on the cast; there is no separate panel.</p>
+      <div class="quote"><p>"…no ethnography or exoticism…"</p></div>
+    </div>
+    <figcaption>Warm paper · <code>#faf9f6</code> — softest warm option</figcaption>
+  </figure>
+  <figure class="cast">
+    <div class="page" style="background:#faf7f0">
+      <p>Body text sits directly on the cast; there is no separate panel.</p>
+      <div class="quote"><p>"…no ethnography or exoticism…"</p></div>
+    </div>
+    <figcaption>Linen · <code>#faf7f0</code> — visibly beige up close</figcaption>
+  </figure>
+  <figure class="cast">
+    <div class="page" style="background:#f9fafb">
+      <p>Body text sits directly on the cast; there is no separate panel.</p>
+      <div class="quote"><p>"…no ethnography or exoticism…"</p></div>
+    </div>
+    <figcaption>Porcelain · <code>#f9fafb</code> — barely cool grey</figcaption>
+  </figure>
+  <figure class="cast">
+    <div class="page" style="background:#fbf8f7">
+      <p>Body text sits directly on the cast; there is no separate panel.</p>
+      <div class="quote"><p>"…no ethnography or exoticism…"</p></div>
+    </div>
+    <figcaption>Blush trace · <code>#fbf8f7</code> — echoes the raspberry</figcaption>
+  </figure>
+  <figure class="cast">
+    <div class="page" style="background:#f8faf6">
+      <p>Body text sits directly on the cast; there is no separate panel.</p>
+      <div class="quote"><p>"…no ethnography or exoticism…"</p></div>
+    </div>
+    <figcaption>Sage trace · <code>#f8faf6</code> — faintest green</figcaption>
+  </figure>
+</div>
+
+<div class="howto">
+  <strong>How to apply a choice</strong>
+  <p>Accent colors live in two places, both plain CSS variable lists:</p>
+  <pre>_includes/feed.css  (lines ~1–20)
+
+:root {
+  --feed-accent:        #c2255c;  /* links, chips, quote border */
+  --feed-accent-strong: #9b1b48;  /* hover + "Feed" menu highlight */
+  --feed-quote-bg:      #fbeaf0;  /* quote box background */
+}
+body.quarto-dark { … same three variables, dark values … }</pre>
+  <p>…and the same three variables are re-declared for dark mode in the
+    <code>body.quarto-dark</code> block at the bottom of <code>_includes/feed.css</code>.
+    Change the six hex values and every page picks it up on the next render
+    (<code>quarto render feed.qmd</code>, plus one micro page, is enough to check).</p>
+  <p>The light-mode background cast is one line, added to the same
+    <code>:root</code> block (or to your site-wide stylesheet if you want it site-wide
+    rather than feed-only):</p>
+  <pre>--bs-body-bg: #faf9f6;</pre>
+  <p>Dark-mode text brightness for micro pages is the <code>body.quarto-dark</code> block in
+    <code>micro/_metadata.yml</code> (the <code>--bs-body-color</code> hex).</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Auto-generated from the woborders.blog RSS feed by fetch-woborders.R.
+# Hand edits are preserved: the fetcher matches on rss-guid and path,
+# so it never overwrites an existing stub.
+rss-guid: http://woborders.blog/?p=5293
+title: "Deadly political violence in Bolivia hits rural, Indigenous places hardest"
+date: "2026-11-02"
+type: post
+kicker: Carwil.net
+description: "Rural, majority-Indigenous Bolivian municipalities have experienced deadly political violence at nearly four times the rate of urban, minority-Indigenous municipalities."
+image: /images/posts/municipios-por-carga-de-muertes-cr2.png
+path: ../posts/deadly-rural-indigenous.qmd
+url: /posts/deadly-rural-indigenous.html
+subscribe: https://woborders.blog/2026/05/22/following-my-work-in-2026/
+categories: [Bolivia, Lethal Conflict, indigenous, racial geography, repression, violence]

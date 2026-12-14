@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/repression.html</link>
+<atom:link href="https://carwilb.github.io/tags/repression.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Mon, 02 Nov 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Deadly political violence in Bolivia hits rural, Indigenous places hardest</title>
+  <link>https://woborders.blog/2026/11/02/deadly-rural-indigenous/</link>
+  <description>Rural, majority-Indigenous Bolivian municipalities have experienced deadly political violence at nearly four times the rate of urban, minority-Indigenous municipalities.</description>
+  <category>Bolivia</category>
+  <category>Lethal Conflict</category>
+  <category>indigenous</category>
+  <category>racial geography</category>
+  <category>repression</category>
+  <category>violence</category>
+  <guid>https://woborders.blog/2026/11/02/deadly-rural-indigenous/</guid>
+  <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/11/municipios-por-carga-de-muertes-cr2.png" medium="image" type="image/png"/>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,13 @@
+# Hand-created pull: this post predates the RSS window, so
+# fetch-woborders.R will not pick it up. Same schema as fetched stubs;
+# rss-guid is the post URL.
+rss-guid: https://woborders.blog/2026/03/01/gemini-fanfic-iran/
+title: "Worse than useless: Google Gemini synthesizes pro-military fan fiction about school attack in Iran"
+date: "2026-03-01"
+type: post
+kicker: Carwil without Borders
+description: "The author asked Google Gemini to research the air strike on a girls' primary school in Minab, Iran, and its possible motivation; the model responded with fabricated sources and lurid details that justified the attack."
+image: "https://woborders.blog/wp-content/uploads/2026/03/bbc-minab-installation-map.jpg?w=800"
+path: https://woborders.blog/2026/03/01/gemini-fanfic-iran/
+subscribe: https://woborders.blog/2026/05/22/following-my-work-in-2026/
+categories: [AI Failure Modes]

@@ -1,0 +1,22 @@
+---
+title: "Tag: Print and post"
+tag-name: "Print and post"
+listing:
+  - id: tag-listing
+    contents: ["../micro/**/*.qmd", "../feed-pulls/*.yml"]
+    include:
+      categories: Print and post
+    type: custom
+    template: ../_includes/feed-listing.ejs.md
+    sort: "date desc"
+    feed: true
+    template-params:
+      show-tabs: false
+      thread-base: "/threads/"
+      tag-base: "/tags/"
+format:
+  html:
+    css: ../_includes/feed.css
+---
+
+Feed items tagged **Print and post**, newest first.

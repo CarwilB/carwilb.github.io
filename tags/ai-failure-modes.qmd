@@ -1,0 +1,22 @@
+---
+title: "Tag: AI Failure Modes"
+tag-name: "AI Failure Modes"
+listing:
+  - id: tag-listing
+    contents: ["../micro/**/*.qmd", "../feed-pulls/*.yml"]
+    include:
+      categories: AI Failure Modes
+    type: custom
+    template: ../_includes/feed-listing.ejs.md
+    sort: "date desc"
+    feed: true
+    template-params:
+      show-tabs: false
+      thread-base: "/threads/"
+      tag-base: "/tags/"
+format:
+  html:
+    css: ../_includes/feed.css
+---
+
+This tag highlights ways that generative AI systems fail, particularly where the failure is not reported back to the user. See also the corresponding tag for [AI Wins](ai-wins.html).

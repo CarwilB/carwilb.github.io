@@ -1,0 +1,10 @@
+# A pull of a page on carwil.net (created by local_pull()).
+title: "Making Open Data into Public Knowledge"
+date: "2026-07-24"
+type: post
+kicker: Talk
+description: "Wikimania 2026 workshop on turning open datasets into public knowledge: R scripts that expand Wikipedia lists, build Wikidata items and QuickStatements, and produce regularly updating maps and images for Commons."
+image: /talks/wikimania-2026-cr.png
+path: ../talks/2026-wikimania-automating.qmd
+url: /talks/2026-wikimania-automating.html
+categories: [Wikipedia, research]

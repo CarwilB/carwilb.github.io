@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/violence.html</link>
+<atom:link href="https://carwilb.github.io/tags/violence.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Mon, 02 Nov 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Deadly political violence in Bolivia hits rural, Indigenous places hardest</title>
+  <dc:creator>Carwil Bjork-James</dc:creator>
+  <link>https://carwilb.github.io/posts/deadly-rural-indigenous.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/posts/municipios-por-carga-de-muertes-cr2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="The ten municipalities with the highest death burden, in deaths per 100,000 residents"><img src="https://carwilb.github.io/images/posts/municipios-por-carga-de-muertes-cr2.png" class="img-fluid figure-img" alt="Table ranking the ten municipalities with the highest conflict deaths per 100,000 residents, led by Porvenir at 296.3, followed by Villa Tunari, Shinahota, Chayanta, Huatajata, Challapata, Huanuni, Chimoré, Coripata, and Huachacalla, with each municipality's CEL and rural groups color-coded"></a></p>
+<figcaption>The ten municipalities with the highest death burden, in deaths per 100,000 residents</figcaption>
+</figure>
+</div>
+<p>Rural, majority-Indigenous Bolivian municipalities have experienced deadly political violence at nearly four times the rate of urban, minority-Indigenous municipalities. Cities with an Indigenous majority experience such violence at 2.7 times the rate of their minority-Indigenous counterparts. These disparities were strongest during the neoliberal governments of 1985–2003, but persisted under the left governments of the Movement Towards Socialism (2005–19, 2020–25). Violence during the interim governments of 2019–2020 was largely in Indigenous-plurality cities and rural areas, as well.</p>
+<p>The overall pattern is far too dramatic to have occurred by chance even if the clustering of around 700 deaths into around 250 localized events is simulated, making the overall disparity statistically significant. The analysis here covers the period from the October 1982 return of democracy to the end of the Luis Arce administration in November 2025.</p>
+<section id="mapping-deaths-in-bolivias-racial-geography" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="mapping-deaths-in-bolivias-racial-geography">Mapping deaths in Bolivia’s racial geography</h2>
+<p>As long as I’ve been tracking protest-related deaths in Bolivia through the <a href="https://ultimateconsequences.github.io/">Ultimate Consequences</a> digital archive, I’ve been interested in how the burden of violence falls unevenly across the country, especially on the country’s large Indigenous population. However, Bolivia’s peculiar way of handling race means that individual identities as Indigenous may be fluid and are rarely recorded in journalistic coverage. Recently, I’ve been working, with the help of student research assistants, on various ways of tackling the uneven burden of political violence in Bolivia. In this work, we use the municipality where violence occurred as a tool for understanding who was most directly affected. The clearest result is this new way of visualizing the uneven pattern of violence: situating each municipality in two dimensions: how urban or rural the municipality is, and how many Indigenous people are a part of it.</p>
+<p>We’ve mapped out these dimensions using Census data. For indigeneity, we were following in the footsteps of prominent anthropologist Xavier Albó and researcher (and later administrator) Carlos Romero. With calls for Indigenous political autonomy rising in the early 2000s, Albó and Romero argued that existing municipalities might be the easiest venue for many Indigenous communities to exercise autonomy, and they devised a quantitative scale for measuring Indigenous presence given the different ways Bolivians state their identity. Their nine-level scale, lettered A to I, goes from overwhelmingly Indigenous communities where at least 90% of people both call themselves Indigenous and speak a Native language (A) to a two-thirds majority identifying and a majority speaking (D) down to at least 10% defining themselves as belonging to an Indigenous people (H).</p>
+<p>For urban-versus-rural, we used the Census division of all land into urban and rural areas, and calculated population share for each municipality. We called the 12 municipalities with 10% or less rural population “urban” (R0), designated the over 200 almost entirely (&gt;90%) rural municipalities level R4 and named three levels in between. (While Bolivia is becoming more urban and less Indigenous over time, at least in terms of citizens’ answers to census questions, we stuck with the 2001 Census values since the deaths from political violence clustered tightly around that year with half of all deaths occurring between 1996 and 2006.)</p>
+<p>You can see how Bolivia’s population is spread out among these categories, with a much wider range in Indigenous presence among rural areas than urban ones. The most populous positions are the moderately Indigenous cities (four municipalities including La Paz and Cochabamba), the less Indigenous lowland cities like Santa Cruz, the more Indigenous cities (El Alto and Sucre), and then the vast number of highly Indigenous and fully rural municipalities (68 and 64 of which together contain nearly a sixth of all Bolivians).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/posts/cel-rural-pop-heatmap-en-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Share of Bolivia’s 2001 population by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)"><img src="https://carwilb.github.io/images/posts/cel-rural-pop-heatmap-en-1.png" class="img-fluid figure-img" alt="Heatmap grid showing the share of Bolivia's 2001 population by CEL Indigenous-presence group (columns A–I) and rural classification (rows R0 Urban to R4 Fully Rural), with the most populous municipalities named in each cell"></a></p>
+<figcaption>Share of Bolivia’s 2001 population by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)</figcaption>
+</figure>
+</div>
+<p>Picturing social-movement-related deaths on the same grid shows us a different pattern. In the second grid, red shading represents the number of deaths per hundred thousand residents, which reaches its maximum in highly but not fully rural municipalities like Challapata and Coripata, Shinahota and Chimoré, epicenters of inter-ayllu violence and the coca war, respectively. 17 of the 24 municipalities in these two blocks experienced deaths. Peri-urban Sacaba and mining town Huanuni were part of the smaller C/R1 block that experienced deaths at nearly the same rate.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/posts/cel-rural-heatmap-en-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Conflict deaths per 100,000 residents by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)"><img src="https://carwilb.github.io/images/posts/cel-rural-heatmap-en-1.png" class="img-fluid figure-img" alt="Heatmap grid showing conflict deaths per 100,000 residents by CEL Indigenous-presence group (columns A–I) and rural classification (rows R0 Urban to R4 Fully Rural); the darkest cells are B/R3, containing Challapata and Shinahota, and C/R3, containing Chimoré and Coripata"></a></p>
+<figcaption>Conflict deaths per 100,000 residents by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)</figcaption>
+</figure>
+</div>
+<p>All of the twenty-five municipalities that suffered the greatest death burden (shown here as deaths per 100,000 residents) were rural, all but three were in the Indigenous-majority categories (A–D). If we look instead at the twenty-five municipalities that suffered the greatest number of deaths (seven or more over four decades), six urban municipalities join the list, led by El Alto (D) and La Paz (F). Still, 20 of those 25 have an Indigenous majority. The single greatest death burden was in Porvenir (Beni department, I/R4), a low-population municipality that was the scene of the 2008 massacre of 11 non-resident Indigenous protesters marching to Cobija.</p>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/posts/Municipios-por-carga-de-muertes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="The 25 highest death burdens per 100,000 residents"><img src="https://carwilb.github.io/images/posts/Municipios-por-carga-de-muertes.png" class="img-fluid figure-img" alt="Table ranking the twenty-five municipalities with the highest conflict deaths per 100,000 residents, led by Porvenir at 296.3, followed by Villa Tunari at 119.1 and Shinahota at 115.6, with each municipality's department, population, death count, CEL group, and rural group shown"></a></p>
+<figcaption>The 25 highest death burdens per 100,000 residents</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/posts/Municipios-por-numero-de-muertes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="The 25 with the greatest number of deaths"><img src="https://carwilb.github.io/images/posts/Municipios-por-numero-de-muertes.png" class="img-fluid figure-img" alt="Table ranking the twenty-five municipalities with the most conflict deaths, led by El Alto with 87 and La Paz with 68, with each row also showing the municipality's rank in deaths per 100,000 residents, department, population, death count, CEL group, and rural group"></a></p>
+<figcaption>The 25 with the greatest number of deaths</figcaption>
+</figure>
+</div>
+</div></div></section>
+<section id="a-pattern-far-too-skewed-to-have-occurred-by-chance" class="level2">
+<h2 class="anchored" data-anchor-id="a-pattern-far-too-skewed-to-have-occurred-by-chance">A pattern far too skewed to have occurred by chance</h2>
+<p>So, both living in an Indigenous-majority municipality and living in a rural area seem to increase one’s likelihood of dying in political conflict in Bolivia, but how sure are we that this pattern is significant rather than a random effect? After all, only one in 12,000 Bolivians died in these events.</p>
+<p>To test this, we simulated what would happen if every Bolivian citizen were equally likely to be killed. And we set up a second simulation where deaths were just as clustered as they were in the actual dataset (the largest such clusters are in the table below), but the locations were still random. We also divided Bolivia’s municipalities into quadrants, grouping CEL groups A–E and F–I together and separating urban from rural municipalities, each being a 48%/52% split.</p>
+<p>The result: under the more realistic of the two simulations, the chance of the observed urban/rural difference happening by chance was p=0.0016 and the chance of the Indigenous-majority/minority difference was p=0.0001.</p>
+<p><em>Our analysis is summarized in this graphic in both English and Spanish</em> (<a href="../images/posts/Monte-Carlo-summary-graphic.pdf">PDF</a>).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../images/posts/Monte-Carlo-Summary-graphic.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Monte Carlo test summary: population and conflict-death grids across Bolivia’s racial geography, with key findings in English and Spanish"><img src="https://carwilb.github.io/images/posts/Monte-Carlo-Summary-graphic.png" class="img-fluid figure-img" alt="Summary graphic pairing the population-share and conflict-death grids by CEL group and rural classification with text noting that rural municipalities saw an excess 16.5% of deaths, more Indigenous municipalities an excess 28.1%, and that both differences were significant at p < .0002 in Monte Carlo simulations"></a></p>
+<figcaption>Monte Carlo test summary: population and conflict-death grids across Bolivia’s racial geography, with key findings in English and Spanish</figcaption>
+</figure>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>Bolivia</category>
+  <category>Lethal Conflict</category>
+  <category>indigenous</category>
+  <category>racial geography</category>
+  <category>repression</category>
+  <category>violence</category>
+  <guid>https://carwilb.github.io/posts/deadly-rural-indigenous.html</guid>
+  <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
+  <media:content url="https://carwilb.github.io/images/posts/municipios-por-carga-de-muertes-cr2.png" medium="image" type="image/png" height="58" width="144"/>
+</item>
+<item>
+  <title>On deep solidarity with Iranians, and the symmetry of violence</title>
+  <link>https://woborders.blog/2026/08/24/deep-solidarity-iran-violence/</link>
+  <description>Dissident writers, activists, and former and current political prisoners in the West have released a compelling and humane open letter to Iran’s imprisoned activists.</description>
+  <category>Bolivia</category>
+  <category>anti-imperialism</category>
+  <category>Iran</category>
+  <category>solidarity</category>
+  <category>Vijay Prashad</category>
+  <category>violence</category>
+  <guid>https://woborders.blog/2026/08/24/deep-solidarity-iran-violence/</guid>
+  <pubDate>Mon, 24 Aug 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/08/iran-graves-2026.png" medium="image" type="image/png"/>
+</item>
+<item>
+  <title>On Charles McMillian, outstanding witness in the murder of George Floyd</title>
+  <link>https://woborders.blog/2025/07/26/on-charles-mcmillian-outstanding-witness-in-the-murder-of-george-floyd/</link>
+  <description>This is Charles McMillian, who begged George Floyd to do anything to survive, and who begged Officer Chauvin to stop killing him. I love this man’s courage, his caring, his ability to put on a suit and hope that his words will matter in the trial of Floyd’s killer in the way they didn’t matter in the moment Floyd’s life hung in the balance, and I love him in his grieving for the helplessness of th</description>
+  <category>politics</category>
+  <category>violence</category>
+  <guid>https://woborders.blog/2025/07/26/on-charles-mcmillian-outstanding-witness-in-the-murder-of-george-floyd/</guid>
+  <pubDate>Sat, 26 Jul 2025 05:00:00 GMT</pubDate>
+  <media:content url="https://i0.wp.com/woborders.blog/wp-content/uploads/2025/07/charles-mcmillian.jpg?fit=1200%2C900&amp;ssl=1" medium="image"/>
+</item>
+</channel>
+</rss>

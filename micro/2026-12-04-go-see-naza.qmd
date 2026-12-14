@@ -1,0 +1,29 @@
+---
+date: "2026-12-08"
+title: "Go see NAZA"
+type: note
+categories: [film, Palestine, Gaza]
+continue: false
+description: |
+  ## NAZA is streaming now. Go see it.
+ 
+  *NAZA: A Window into Systems of Mass Killing*, the documentary by Israeli filmmakers Yuval Abraham and Rachel Szor has been released for online viewing by The Guardian. You can [watch it here](https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary).
+
+  NAZA is haunting. Even for those who, like me, already knew codenames like “Daddy’s Home.” Like “Gospel”: a list of targets. Like “Lavender”: the rating system for every human being in the Strip, deciding whether to put them on the list. Like “power targets”: the name for prominent buildings to be destroyed without further justification.
+
+  If you don’t know those words, go let the young soldiers who used them explain them to you. If you just saw the videos of what was done by them, go to understand how it happened. Either way, go to try to comprehend how all this can be packaged as a work, as a job, as a duty.
+blog-url: /posts/naza.html
+blog-title: "Go see NAZA"
+blog-image: /images/naza-still-credit-naza-the-guardian-scaled-1.jpeg
+blog-kicker: Longer post
+---
+*NAZA: A Window into Systems of Mass Killing*, the documentary by Israeli filmmakers Yuval Abraham and Rachel Szor has been released for online viewing by The Guardian. You can [watch it here](https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary).
+
+*NAZA* is haunting. Even for those who, like me, already knew codenames like “Daddy’s Home.” Like “Gospel”: a list of targets. Like “Lavender”: the rating system for every human being in the Strip, deciding whether to put them on the list. Like “power targets”: the name for prominent buildings to be destroyed without further justification.
+
+If you don’t know those words, go let the young soldiers who used them explain them to you. If you just saw the videos of what was done by them, go to understand how it happened. Either way, go to try to comprehend how all this can be packaged as a work, as a job, as a duty.
+
+{{< video https://www.youtube.com/watch?v=YIBRLEEaueo >}}
+
+
+

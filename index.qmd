@@ -11,6 +11,7 @@ listing:
     contents: teaching
     sort: "date desc"
     type: grid
+    max-items: 24
 ---
 
 ### Posts

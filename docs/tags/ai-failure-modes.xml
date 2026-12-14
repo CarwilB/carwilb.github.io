@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/ai-failure-modes.html</link>
+<atom:link href="https://carwilb.github.io/tags/ai-failure-modes.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Sun, 01 Mar 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Worse than useless: Google Gemini synthesizes pro-military fan fiction about school attack in Iran</title>
+  <link>https://woborders.blog/2026/03/01/gemini-fanfic-iran/</link>
+  <description>The author asked Google Gemini to research the air strike on a girls&#39; primary school in Minab, Iran, and its possible motivation; the model responded with fabricated sources and lurid details that justified the attack.</description>
+  <category>AI Failure Modes</category>
+  <guid>https://woborders.blog/2026/03/01/gemini-fanfic-iran/</guid>
+  <pubDate>Sun, 01 Mar 2026 06:00:00 GMT</pubDate>
+  <media:content url="https://woborders.blog/wp-content/uploads/2026/03/bbc-minab-installation-map.jpg?w=800" medium="image"/>
+</item>
+</channel>
+</rss>

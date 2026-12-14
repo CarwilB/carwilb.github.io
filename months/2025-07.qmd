@@ -1,0 +1,19 @@
+---
+title: "Feed — July 2025"
+listing:
+  - id: month-listing
+    contents: ["../micro/**/*.qmd", "../feed-pulls/*.yml"]
+    type: custom
+    template: ../_includes/feed-listing.ejs.md
+    sort: "date desc"
+    template-params:
+      show-tabs: false
+      month-filter: "2025-07"
+      thread-base: "/threads/"
+      tag-base: "/tags/"
+format:
+  html:
+    css: ../_includes/feed.css
+---
+
+Feed items from **July 2025**, newest first. The latest items are on the [Feed page](/feed.html).

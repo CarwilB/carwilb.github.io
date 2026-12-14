@@ -1,0 +1,267 @@
+/* Feed page styles: horizontal blocks with a right-hand metadata column.
+   Colors use Bootstrap CSS variables so light (cosmo) and dark (slate) both work. */
+
+/* ---- Accent palette ----
+   The --feed-accent / --feed-accent-strong / --feed-quote-bg variables
+   are defined site-wide in site-palette.css (raspberry in light,
+   terracotta in dark) so posts and pages can use them too. */
+
+.feed-tabs {
+  display: flex;
+  gap: 1.25rem;
+  align-items: baseline;
+  border-bottom: 1px solid var(--bs-border-color);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.5rem;
+}
+.feed-tab {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  color: var(--bs-secondary-color);
+}
+.feed-tab.active { color: var(--feed-accent); font-weight: 700; }
+.feed-tab-rss { margin-left: auto; }
+
+/* Accent-coordinated hyperlinks inside the listing. Defined before the
+   component rules below, which override where they need to. */
+.feed-content a { color: var(--feed-accent); }
+.feed-content a:hover { color: var(--feed-accent-strong); }
+
+.feed-month {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  color: var(--bs-secondary-color);
+  border-bottom: 1px solid var(--bs-border-color);
+  padding-bottom: 0.25rem;
+  margin: 1.75rem 0 0.25rem;
+}
+
+.feed-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 170px;
+  gap: 1.5rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+.feed-item-post {
+  grid-template-columns: 150px minmax(0, 1fr) 170px;
+  gap: 1.25rem;
+}
+/* Pulls without a featured image use the standard two-column grid */
+.feed-item-post.feed-item-noimage {
+  grid-template-columns: minmax(0, 1fr) 170px;
+}
+@media (max-width: 767.98px) {
+  .feed-item, .feed-item-post, .feed-item-post.feed-item-noimage {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
+
+.feed-item-body > p:last-of-type { margin-bottom: 0; }
+.feed-continue { margin-bottom: 0; }
+
+.feed-item-meta { font-size: 0.82rem; color: var(--bs-secondary-color); }
+.feed-item-meta a { color: var(--bs-secondary-color); text-decoration: none; }
+.feed-item-meta a:hover { color: var(--feed-accent); }
+.feed-meta-label {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.7rem;
+  color: var(--bs-secondary-color);
+  margin-top: 0.75rem;
+}
+.feed-meta-label:first-child { margin-top: 0; }
+.feed-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.feed-tag {
+  background: var(--bs-tertiary-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.35rem;
+  padding: 0 0.45rem;
+  font-size: 0.78rem;
+  color: var(--bs-body-color);
+  text-decoration: none;
+}
+.feed-tag:hover {
+  border-color: var(--feed-accent);
+  color: var(--feed-accent-strong);
+}
+
+/* Horizontal link card to a related blog post (blog-* front matter on
+   a micro item, or the same markup emitted by micro-chrome.lua) */
+.feed-bloglink {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.8rem;
+  align-items: center;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.35rem;
+  background: var(--bs-tertiary-bg);
+  padding: 0.6rem 0.75rem;
+  margin: 0.6rem 0 0.25rem;
+}
+.feed-bloglink .feed-kicker { margin: 0 0 0.15rem; }
+.feed-bloglink-title { font-weight: 600; font-size: 0.95rem; }
+.feed-bloglink-title a {
+  color: var(--bs-body-color);
+  text-decoration: none;
+}
+.feed-bloglink-title a:hover { color: var(--feed-accent-strong); }
+.feed-bloglink-dek {
+  font-size: 0.82rem;
+  color: var(--bs-secondary-color);
+}
+.feed-bloglink-thumb img {
+  width: 6.5rem;
+  height: auto;
+  border-radius: 0.3rem;
+  display: block;
+}
+/* Dark mode: the card doesn't rely on Bootstrap's tertiary background,
+   which doesn't reliably flip; tint it warm instead */
+body.quarto-dark .feed-bloglink {
+  background: rgba(224, 138, 103, 0.09);
+  border-color: rgba(224, 138, 103, 0.35);
+}
+body.quarto-dark .feed-bloglink-thumb img { opacity: 0.92; }
+
+/* Quotation box */
+.feed-quote {
+  background: var(--feed-quote-bg);
+  border-left: 4px solid var(--feed-accent);
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0 0;
+}
+.feed-quote blockquote {
+  margin: 0 0 0.4rem;
+  border-left: none;
+  padding-left: 0;
+  font-size: 0.97em;
+  color: var(--bs-body-color);
+}
+.feed-quote p { margin-bottom: 0; }
+/* Attribution line (and the context link under it) sit right-aligned */
+.feed-quote blockquote + p,
+.feed-quote-context { text-align: right; }
+.feed-quote-context { margin: 0.35rem 0 0; font-size: 0.85rem; }
+
+/* Pulls of longer posts */
+.feed-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+  color: var(--feed-accent-strong);
+  font-weight: 700;
+}
+.feed-post-title {
+  font-size: 1.2rem;
+  margin: 0.15rem 0 0.3rem;
+  font-weight: 600;
+}
+.feed-post-title a { color: var(--bs-body-color); text-decoration: none; }
+.feed-post-title a:hover { color: var(--feed-accent-strong); }
+.feed-post-image img {
+  width: 100%;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--bs-border-color);
+}
+.feed-actions a { font-weight: 600; margin-right: 0.75rem; }
+
+/* Thread marker on feed items */
+.feed-thread-link { font-weight: 600; }
+
+/* Image notes: media floats at one-third of the item width and the text
+   runs alongside (imported image posts carry their full text as the
+   listing description). */
+.feed-inline-media {
+  float: left;
+  width: 33%;
+  margin: 0.2rem 1rem 0.4rem 0;
+}
+/* image-side: right front matter floats the image on the right instead */
+.feed-inline-media.feed-inline-media-right {
+  float: right;
+  margin: 0.2rem 0 0.4rem 1rem;
+}
+.feed-inline-media img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid var(--bs-border-color);
+}
+.feed-inline-media a.lightbox {
+  display: block;
+  text-decoration: none;
+}
+
+/* Two-image note: image + image2 front matter render side by side below
+   the item text (not floated). One lightbox gallery per item. */
+.feed-image-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin: 0.4rem 0 0.6rem;
+}
+.feed-image-pair a.lightbox {
+  display: block;
+  text-decoration: none;
+}
+.feed-image-pair img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid var(--bs-border-color);
+}
+
+/* [text]{.lead-accent} in item markdown: accent-colored emphasis */
+.feed-item-body .lead-accent,
+.micro-main .lead-accent {
+  color: var(--feed-accent-strong);
+  font-weight: 600;
+}
+.feed-item-body::after { content: ""; display: table; clear: both; }
+
+/* Headings inside feed items: the Bootswatch theme draws a rule under
+   h2s (which reads like an h1 divider); drop it and carry the accent
+   instead. .micro-main covers the standalone page body. */
+.feed-item-body :is(h1, h2, h3, h4, h5, h6),
+.micro-main :is(h1, h2, h3, h4, h5, h6) {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.feed-item-body :is(h1, h2),
+.micro-main :is(h1, h2) {
+  color: var(--feed-accent-strong);
+}
+
+/* Embedded video in feed items. The height override is skipped inside
+   Bootstrap's .ratio wrappers (the {{< video >}} shortcode), which size
+   their children themselves. */
+.feed-item-body iframe,
+.feed-item-body video {
+  width: 100%;
+  height: auto;
+  border: 0;
+  border-radius: 4px;
+}
+.feed-item-body .ratio iframe,
+.feed-item-body .ratio video {
+  height: 100%;
+}
+
+/* Discuss links (Mastodon/Bluesky permalinks) */
+.feed-discuss { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.feed-discuss a {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--feed-accent-strong);
+  text-decoration: none;
+}
+.feed-discuss a:hover { text-decoration: underline; }
+
+.feed-empty { color: var(--bs-secondary-color); margin: 1.5rem 0; }

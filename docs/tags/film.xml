@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwilb.github.io/tags/film.html</link>
+<atom:link href="https://carwilb.github.io/tags/film.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Tue, 08 Dec 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Go see NAZA</title>
+  <link>https://carwilb.github.io/months/2026-12.html#feed-2026-12-04-go-see-naza</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout page-columns page-full">
+<div class="micro-main">
+<p><em>NAZA: A Window into Systems of Mass Killing</em>, the documentary by Israeli filmmakers Yuval Abraham and Rachel Szor has been released for online viewing by The Guardian. You can <a href="https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary">watch it here</a>.</p>
+<p><em>NAZA</em> is haunting. Even for those who, like me, already knew codenames like “Daddy’s Home.” Like “Gospel”: a list of targets. Like “Lavender”: the rating system for every human being in the Strip, deciding whether to put them on the list. Like “power targets”: the name for prominent buildings to be destroyed without further justification.</p>
+<p>If you don’t know those words, go let the young soldiers who used them explain them to you. If you just saw the videos of what was done by them, go to understand how it happened. Either way, go to try to comprehend how all this can be packaged as a work, as a job, as a duty.</p>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/YIBRLEEaueo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+<div class="feed-bloglink">
+<a class="feed-bloglink-thumb" href="../posts/naza.html"><img src="https://carwilb.github.io/images/naza-still-credit-naza-the-guardian-scaled-1.jpeg" alt="" loading="lazy"></a>
+<div class="feed-bloglink-main">
+<div class="feed-kicker">Longer post</div>
+<div class="feed-bloglink-title"><a href="../posts/naza.html">Go see NAZA</a></div>
+</div></div>
+</div>
+<aside class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">8 Dec 2026</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/film.html">film</a><a class="feed-tag micro-tag" href="../tags/palestine.html">Palestine</a><a class="feed-tag micro-tag" href="../tags/gaza.html">Gaza</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-12.html">December 2026</a>
+</aside>
+</div>
+
+ ]]></description>
+  <category>film</category>
+  <category>Palestine</category>
+  <category>Gaza</category>
+  <guid>https://carwilb.github.io/months/2026-12.html#feed-2026-12-04-go-see-naza</guid>
+  <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

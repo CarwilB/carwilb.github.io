@@ -1,0 +1,30 @@
+---
+date: "2026-06-01"
+title: "Where Wikipedia fits in my research life"
+type: note
+categories: [Personal update, Wikipedia, academia, Rabbit Hole documentary, research]
+continue: false
+description: |
+  # Where Wikipedia fits in my research life
+  
+  … is the subject of this short interview segment I did at WikiConference
+  North America 2025. The interview was with the team creating
+  [Rabbbit Hole](https://rabbitholedoc.substack.com/), a documentary on
+  Wikipedia currently in the final stages of production.
+
+  {{< video https://www.youtube.com/watch?v=mEzqHIF-sjo >}}
+
+  Twenty-six other Wikipedians who were interviewed at WCNA are
+  [featured here](https://www.youtube.com/playlist?list=PLS4oCBOWlPa29q2YC5tej8TqFBloo-Itx).
+---
+… is the subject of this short interview segment I did at WikiConference
+North America 2025. The interview was with the team creating
+[Rabbbit Hole](https://rabbitholedoc.substack.com/), a documentary on
+Wikipedia currently in the final stages of production.
+
+{{< video https://www.youtube.com/watch?v=mEzqHIF-sjo >}}
+
+Twenty-six other Wikipedians who were interviewed at WCNA are
+[featured here](https://www.youtube.com/playlist?list=PLS4oCBOWlPa29q2YC5tej8TqFBloo-Itx).
+
+x

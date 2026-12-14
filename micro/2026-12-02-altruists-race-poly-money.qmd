@@ -1,0 +1,31 @@
+---
+date: "2026-12-02"
+title: "Quick thoughts on The Altruists"
+type: note
+time: "08:56 am"
+categories: [FTX, race, polyamory, gender, cryptocurrency]
+description: |
+  **The recent Netflix series** ***The Altruists*** on the rise and collapse of FTX makes the "cheat code" that gave Alameda Research access to unlimited borrowing into a quasi-romantic gift to Caroline Ellison, but the financial reality is that she was only an employee.
+  
+  FTX CEO Sam Bankman-Fried owned 90% of Alameda Research and Gary Wang owned the rest; Sam owned half of FTX. Sources differ as to whether Ellison owned 0.5% or zero.  He awarded himself $2.2B in executive compensation and her a total of $22M, including a one-time bonus of $20M.
+  
+  I'm not comfortable with the whole "poly girl learns what love really is" story arc in The Altruists, but especially not in the context of these power dynamics.
+  
+  On the race front, there's a really stunning amount of Asian men demanding SBF do more crime in *The Altruists*, sometimes with pseudo-gangster theatrics. Multiple observers and principals in the story have [called the portrayal racist](https://cointelegraph.com/news/ftx-coo-netflix-portrayal-binance-founder-racist). It turns out that the early VC drought that this story arc was premised on [never existed](https://x.com/ConstanceWaing/status/2124902806922617346).
+continue: true
+discuss: "https://mastodon.online/@Carwil/117717294398084700"
+---
+
+The recent Netflix series *The Altruists* on the rise and collapse of FTX makes the "cheat code" that gave Alameda Research access to unlimited borrowing into a quasi-romantic gift to Caroline Ellison, but the financial reality is that she was only an employee.
+
+FTX CEO Sam Bankman-Fried owned 90% of Alameda Research and Gary Wang owned the rest; Sam owned half of FTX. Sources differ as to whether Ellison owned 0.5% or zero. He awarded himself \$2.2B in executive compensation and her a total of \$22M, including a one-time bonus of \$20M.
+
+I'm not comfortable with the whole "poly girl learns what love really is" story arc in The Altruists, but especially not in the context of these power dynamics.
+
+Multiple observers and principals in the story have [called the portrayal racist](https://cointelegraph.com/news/ftx-coo-netflix-portrayal-binance-founder-racist). It turns out that the early VC drought that this story arc was premised on [never existed](https://x.com/ConstanceWaing/status/2124902806922617346).
+
+See also:
+
+- [Constance Wang Slams Netflix’s ‘The Altruists’ as Racist and Stereotypical](https://bloggersminds.com/post/constance-wang-slams-netflix-s-the-altruists-as-racist-and-stereotypical-14372)
+
+- [Unchained Podcast on FTX employees' reactions](https://podcasts.apple.com/gb/podcast/why-the-altruists-is-bad-and-racist-according-to/id1123922160?i=1000804405547)

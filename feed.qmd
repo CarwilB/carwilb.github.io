@@ -1,0 +1,62 @@
+---
+title: Feed
+description: "Short comments, reading notes, and links to longer writing across carwil.net and [Carwil without Borders](https://woborders.blog)."
+# Quarto's prev/next footer ("← Full List") is noise here; the monthly
+# archive link below serves that role. Top-level key, not website:.
+page-navigation: false
+# Item images come from the listing template (raw HTML, outside
+# pandoc), so Quarto's lightbox filter never sees them: the template
+# emits a.lightbox links itself and the vendored glightbox assets below
+# supply the viewer. _includes/glightbox is a copy of Quarto's own
+# glightbox files.
+resources:
+  - _includes/glightbox
+listing:
+  - id: feed-listing
+    contents:
+      - "micro/**/*.qmd"
+      - "feed-pulls/*.yml"
+    type: custom
+    template: _includes/feed-listing.ejs.md
+    sort: "date desc"
+    date-format: "iso"
+    max-description-length: 1200
+    max-items: 50
+    feed:
+      # Quarto defaults the RSS feed to 20 items; match max-items.
+      items: 50
+      title: "carwil.net — Feed"
+      # Plain text only: the RSS channel description must not carry markup.
+      description: "Short comments, reading notes, and links to longer writing"
+    template-params:
+      thread-base: "/threads/"
+      tag-base: "/tags/"
+format:
+  html:
+    lightbox: true
+    include-in-header:
+      - text: '<link rel="stylesheet" href="_includes/glightbox/glightbox.min.css">'
+      - text: '<link rel="stylesheet" href="_includes/glightbox/lightbox.css">'
+    include-after-body:
+      - _includes/feed-filter.js
+      - text: |
+          <script src="_includes/glightbox/glightbox.min.js" defer></script>
+          <script>
+          document.addEventListener("DOMContentLoaded", function() {
+            if (typeof GLightbox === "undefined") return;
+            GLightbox({
+              selector: ".lightbox",
+              openEffect: "zoom",
+              closeEffect: "zoom",
+              descPosition: "bottom",
+              loop: false
+            });
+          });
+          </script>
+css: _includes/feed.css
+---
+
+::: {#feed-listing .feed-content}
+:::
+
+Older items are collected in the [monthly archive](/months/index.html).
