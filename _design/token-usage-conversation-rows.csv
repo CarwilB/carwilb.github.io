@@ -1,0 +1,916 @@
+turn,request_in_turn,kind,branch,timestamp,time_since_previous_request,provider_id,provider_name,model_id,model_name,input_tokens,output_tokens,cache_read_tokens,cache_write_tokens,cache_write_5m_tokens,cache_write_1h_tokens,total_tokens,is_estimated,input_cost_usd,output_cost_usd,cache_read_cost_usd,cache_write_cost_usd,cache_write_5m_cost_usd,cache_write_1h_cost_usd,total_cost_usd
+1,1,main,visible,2026-12-14T02:00:49.365Z,,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,48,0,11299,,,11347,false,0,0.00023,0,0.0174,0,0,0.01763
+1,2,main,visible,2026-12-14T02:00:50.797Z,1.432,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,23,11264,1443,,,12730,false,0,0.00011,0.00173,0.00222,0,0,0.00407
+1,3,main,visible,2026-12-14T02:00:51.323Z,0.526,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,231,12672,792,,,13695,false,0,0.00112,0.00195,0.00122,0,0,0.00429
+1,6,classifier,visible,2026-12-14T02:00:53.055Z,,positai,Posit AI Pass,claude-haiku-5-5,,172,126,3084,570,570,0,3952,false,0.00002,0.00007,0.00003,0,0.00008,0,0.0002
+1,7,webfetch,visible,2026-12-14T02:00:54.281Z,1.226,positai,Posit AI Pass,claude-haiku-5-5,,6946,1620,0,0,0,0,8566,false,0.00076,0.00089,0,0,0,0,0.00166
+1,4,main,visible,2026-12-14T02:01:02.574Z,8.293,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,6983,13440,1774,,,22197,false,0,0.0338,0.00207,0.00273,0,0,0.0386
+1,8,classifier,visible,2026-12-14T02:01:40.843Z,,positai,Posit AI Pass,claude-haiku-5-5,,63,107,3654,164,164,0,3988,false,0.00001,0.00006,0.00004,0,0.00002,0,0.00013
+1,9,classifier,visible,2026-12-14T02:01:40.843Z,,positai,Posit AI Pass,claude-haiku-5-5,,535,147,3654,164,164,0,4500,false,0.00006,0.00008,0.00004,0,0.00002,0,0.0002
+1,5,main,visible,2026-12-14T02:01:41.946Z,1.103,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1471,15168,7048,,,23687,false,0,0.00712,0.00234,0.01085,0,0,0.02031
+2,1,main,visible,2026-12-14T02:14:20.218Z,758.272,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,4139,22208,1709,,,28056,false,0,0.02003,0.00342,0.00263,0,0,0.02608
+2,35,classifier,visible,2026-12-14T02:14:48.382Z,,positai,Posit AI Pass,claude-haiku-5-5,,215,148,3084,1269,1269,0,4716,false,0.00002,0.00008,0.00003,0,0.00017,0,0.00031
+2,2,main,visible,2026-12-14T02:14:49.724Z,1.342,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,240,23872,14243,,,38355,false,0,0.00116,0.00368,0.02193,0,0,0.02677
+2,36,classifier,visible,2026-12-14T02:14:55.438Z,,positai,Posit AI Pass,claude-haiku-5-5,,133,118,4353,263,263,0,4867,false,0.00001,0.00006,0.00005,0,0.00004,0,0.00016
+2,3,main,visible,2026-12-14T02:14:56.651Z,1.213,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,2045,38080,8016,,,48141,false,0,0.0099,0.00586,0.01234,0,0,0.02811
+2,37,classifier,visible,2026-12-14T02:15:11.062Z,,positai,Posit AI Pass,claude-haiku-5-5,,221,118,4616,211,211,0,5166,false,0.00002,0.00006,0.00005,0,0.00003,0,0.00017
+2,4,main,visible,2026-12-14T02:15:20.531Z,9.469,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,148,46080,2123,,,48351,false,0,0.00072,0.0071,0.00327,0,0,0.01108
+2,38,classifier,visible,2026-12-14T02:15:21.976Z,,positai,Posit AI Pass,claude-haiku-5-5,,139,128,4827,243,243,0,5337,false,0.00002,0.00007,0.00005,0,0.00003,0,0.00017
+2,5,main,visible,2026-12-14T02:15:23.212Z,1.236,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,641,48192,1416,,,50249,false,0,0.0031,0.00742,0.00218,0,0,0.0127
+2,39,classifier,visible,2026-12-14T02:15:27.877Z,,positai,Posit AI Pass,claude-haiku-5-5,,288,135,5070,104,104,0,5597,false,0.00003,0.00007,0.00006,0,0.00001,0,0.00018
+2,6,main,visible,2026-12-14T02:15:37.402Z,9.525,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,95,49600,976,,,50671,false,0,0.00046,0.00764,0.0015,0,0,0.0096
+2,7,main,visible,2026-12-14T02:15:38.808Z,1.406,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,81,50560,840,,,51481,false,0,0.00039,0.00779,0.00129,0,0,0.00947
+2,8,main,visible,2026-12-14T02:15:39.667Z,0.859,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,4369,51392,1264,,,57025,false,0,0.02115,0.00791,0.00195,0,0,0.03101
+2,9,main,visible,2026-12-14T02:16:10.857Z,31.19,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,10232,52608,5148,,,67988,false,0,0.04952,0.0081,0.00793,0,0,0.06555
+2,40,classifier,visible,2026-12-14T02:17:20.510Z,,positai,Posit AI Pass,claude-haiku-5-5,,408,174,5174,419,419,0,6175,false,0.00004,0.0001,0.00006,0,0.00006,0,0.00026
+2,10,main,visible,2026-12-14T02:17:23.195Z,2.685,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,2702,57728,10325,,,70755,false,0,0.01308,0.00889,0.0159,0,0,0.03787
+2,11,main,visible,2026-12-14T02:17:43.621Z,20.426,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,7378,68032,3370,,,78780,false,0,0.03571,0.01048,0.00519,0,0,0.05138
+2,12,main,visible,2026-12-14T02:18:26.416Z,42.795,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,7907,71360,7466,,,86733,false,0,0.03827,0.01099,0.0115,0,0,0.06076
+2,41,classifier,visible,2026-12-14T02:19:01.863Z,,positai,Posit AI Pass,claude-haiku-5-5,,542,180,5593,360,360,0,6675,false,0.00006,0.0001,0.00006,0,0.00005,0,0.00027
+2,13,main,visible,2026-12-14T02:19:04.344Z,2.481,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1828,78784,7991,,,88603,false,0,0.00885,0.01213,0.01231,0,0,0.03329
+2,42,classifier,visible,2026-12-14T02:19:15.419Z,,positai,Posit AI Pass,claude-haiku-5-5,,235,145,5953,433,433,0,6766,false,0.00003,0.00008,0.00007,0,0.00006,0,0.00023
+2,43,classifier,visible,2026-12-14T02:19:15.419Z,,positai,Posit AI Pass,claude-haiku-5-5,,273,174,5953,433,433,0,6833,false,0.00003,0.0001,0.00007,0,0.00006,0,0.00025
+2,44,classifier,visible,2026-12-14T02:19:15.419Z,,positai,Posit AI Pass,claude-haiku-5-5,,249,130,5953,433,433,0,6765,false,0.00003,0.00007,0.00007,0,0.00006,0,0.00022
+2,14,main,visible,2026-12-14T02:19:17.462Z,2.043,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,44,86720,1994,,,88758,false,0,0.00021,0.01335,0.00307,0,0,0.01664
+2,15,main,visible,2026-12-14T02:19:21.041Z,3.579,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,519,88704,540,,,89763,false,0,0.00251,0.01366,0.00083,0,0,0.017
+2,16,main,visible,2026-12-14T02:19:25.052Z,4.011,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1416,89216,738,,,91370,false,0,0.00685,0.01374,0.00114,0,0,0.02173
+2,45,classifier,visible,2026-12-14T02:19:34.895Z,,positai,Posit AI Pass,claude-haiku-5-5,,105,130,3084,2411,2411,0,5730,false,0.00001,0.00007,0.00003,0,0.00033,0,0.00045
+2,46,classifier,visible,2026-12-14T02:19:34.896Z,,positai,Posit AI Pass,claude-haiku-5-5,,107,117,3084,2411,2411,0,5719,false,0.00001,0.00006,0.00003,0,0.00033,0,0.00044
+2,17,main,visible,2026-12-14T02:19:36.488Z,1.592,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,156,89920,1543,,,91619,false,0,0.00076,0.01385,0.00238,0,0,0.01698
+2,18,main,visible,2026-12-14T02:19:37.961Z,1.473,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,40,91456,171,,,91667,false,0,0.00019,0.01408,0.00026,0,0,0.01454
+2,19,main,visible,2026-12-14T02:19:40.885Z,2.924,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,41,91584,414,,,92039,false,0,0.0002,0.0141,0.00064,0,0,0.01494
+2,20,main,visible,2026-12-14T02:19:43.440Z,2.555,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,168,91968,480,,,92616,false,0,0.00081,0.01416,0.00074,0,0,0.01572
+2,21,main,visible,2026-12-14T02:19:45.648Z,2.208,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,617,92416,554,,,93587,false,0,0.00299,0.01423,0.00085,0,0,0.01807
+2,47,classifier,visible,2026-12-14T02:19:51.329Z,,positai,Posit AI Pass,claude-haiku-5-5,,141,120,5495,774,774,0,6530,false,0.00002,0.00007,0.00006,0,0.00011,0,0.00025
+2,22,main,visible,2026-12-14T02:19:52.366Z,1.037,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,656,92928,664,,,94248,false,0,0.00318,0.01431,0.00102,0,0,0.01851
+2,23,main,visible,2026-12-14T02:19:58.113Z,5.747,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,42,93568,689,,,94299,false,0,0.0002,0.01441,0.00106,0,0,0.01567
+2,24,main,visible,2026-12-14T02:20:07.115Z,9.002,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,532,94208,169,,,94909,false,0,0.00257,0.01451,0.00026,0,0,0.01734
+2,25,main,visible,2026-12-14T02:20:11.659Z,4.544,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,300,94336,859,,,95495,false,0,0.00145,0.01453,0.00132,0,0,0.0173
+2,48,classifier,visible,2026-12-14T02:20:14.247Z,,positai,Posit AI Pass,claude-haiku-5-5,,284,129,6269,367,367,0,7049,false,0.00003,0.00007,0.00007,0,0.00005,0,0.00022
+2,26,main,visible,2026-12-14T02:20:15.326Z,1.079,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,723,95168,631,,,96522,false,0,0.0035,0.01466,0.00097,0,0,0.01913
+2,49,classifier,visible,2026-12-14T02:20:20.874Z,,positai,Posit AI Pass,claude-haiku-5-5,,395,190,3084,1649,1649,0,5318,false,0.00004,0.0001,0.00003,0,0.00023,0,0.00041
+2,27,main,visible,2026-12-14T02:20:22.367Z,1.493,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,413,95744,1439,,,97596,false,0,0.002,0.01474,0.00222,0,0,0.01896
+2,50,classifier,visible,2026-12-14T02:20:25.994Z,,positai,Posit AI Pass,claude-haiku-5-5,,237,122,4733,137,137,0,5229,false,0.00003,0.00007,0.00005,0,0.00002,0,0.00016
+2,28,main,visible,2026-12-14T02:20:26.905Z,0.911,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,656,97152,608,,,98416,false,0,0.00318,0.01496,0.00094,0,0,0.01907
+2,29,main,visible,2026-12-14T02:21:03.056Z,36.151,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,18,97728,849,,,98595,false,0,0.00009,0.01505,0.00131,0,0,0.01644
+2,30,main,visible,2026-12-14T02:21:04.016Z,0.96,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1285,98560,143,,,99988,false,0,0.00622,0.01518,0.00022,0,0,0.02162
+2,31,main,visible,2026-12-14T02:21:10.110Z,6.094,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,975,98688,1319,,,100982,false,0,0.00472,0.0152,0.00203,0,0,0.02195
+2,32,main,visible,2026-12-14T02:21:14.257Z,4.147,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,19,99968,1025,,,101012,false,0,0.00009,0.0154,0.00158,0,0,0.01707
+2,33,main,visible,2026-12-14T02:21:14.958Z,0.701,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,175,100928,191,,,101294,false,0,0.00085,0.01554,0.00029,0,0,0.01668
+2,51,classifier,visible,2026-12-14T02:21:16.550Z,,positai,Posit AI Pass,claude-haiku-5-5,,132,101,4870,476,476,0,5579,false,0.00001,0.00006,0.00005,0,0.00007,0,0.00019
+2,34,main,visible,2026-12-14T02:21:17.498Z,0.948,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,258,101056,321,,,101635,false,0,0.00125,0.01556,0.00049,0,0,0.01731
+3,1,main,visible,2026-12-14T02:21:40.432Z,22.934,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,242,101312,763,,,102317,false,0,0.00117,0.0156,0.00118,0,0,0.01795
+3,28,classifier,visible,2026-12-14T02:21:43.272Z,,positai,Posit AI Pass,claude-haiku-5-5,,410,117,5346,344,344,0,6217,false,0.00005,0.00006,0.00006,0,0.00005,0,0.00022
+3,2,main,visible,2026-12-14T02:21:44.353Z,1.081,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,965,102016,620,,,103601,false,0,0.00467,0.01571,0.00095,0,0,0.02134
+3,29,classifier,visible,2026-12-14T02:21:52.395Z,,positai,Posit AI Pass,claude-haiku-5-5,,403,134,5690,136,136,0,6363,false,0.00004,0.00007,0.00006,0,0.00002,0,0.0002
+3,3,main,visible,2026-12-14T02:21:53.662Z,1.267,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,925,102592,1524,,,105041,false,0,0.00448,0.0158,0.00235,0,0,0.02262
+3,30,classifier,visible,2026-12-14T02:22:00.793Z,,positai,Posit AI Pass,claude-haiku-5-5,,206,129,5826,129,129,0,6290,false,0.00002,0.00007,0.00006,0,0.00002,0,0.00018
+3,4,main,visible,2026-12-14T02:22:02.315Z,1.522,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,826,104064,1720,,,106610,false,0,0.004,0.01603,0.00265,0,0,0.02267
+3,31,classifier,visible,2026-12-14T02:22:08.670Z,,positai,Posit AI Pass,claude-haiku-5-5,,160,118,5955,119,119,0,6352,false,0.00002,0.00006,0.00007,0,0.00002,0,0.00016
+3,5,main,visible,2026-12-14T02:22:09.698Z,1.028,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1212,105728,1205,,,108145,false,0,0.00587,0.01628,0.00186,0,0,0.024
+3,6,main,visible,2026-12-14T02:22:19.077Z,9.379,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,56,106880,1278,,,108214,false,0,0.00027,0.01646,0.00197,0,0,0.0187
+3,7,main,visible,2026-12-14T02:22:25.330Z,6.253,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1872,108096,169,,,110137,false,0,0.00906,0.01665,0.00026,0,0,0.02597
+3,8,main,visible,2026-12-14T02:22:38.773Z,13.443,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,57,108224,1926,,,110207,false,0,0.00028,0.01667,0.00297,0,0,0.01991
+3,9,main,visible,2026-12-14T02:22:43.367Z,4.594,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1650,110144,200,,,111994,false,0,0.00799,0.01696,0.00031,0,0,0.02526
+3,10,main,visible,2026-12-14T02:22:55.067Z,11.7,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,96,110336,1682,,,112114,false,0,0.00046,0.01699,0.00259,0,0,0.02005
+3,11,main,visible,2026-12-14T02:22:56.947Z,1.88,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,39,112000,281,,,112320,false,0,0.00019,0.01725,0.00043,0,0,0.01787
+3,12,main,visible,2026-12-14T02:22:58.592Z,1.645,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1180,112256,506,,,113942,false,0,0.00571,0.01729,0.00078,0,0,0.02378
+3,13,main,visible,2026-12-14T02:23:07.241Z,8.649,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,3002,112704,1678,,,117384,false,0,0.01453,0.01736,0.00258,0,0,0.03447
+3,32,classifier,visible,2026-12-14T02:23:26.896Z,,positai,Posit AI Pass,claude-haiku-5-5,,213,131,3084,2724,2724,0,6152,false,0.00002,0.00007,0.00003,0,0.00037,0,0.0005
+3,33,classifier,visible,2026-12-14T02:23:26.896Z,,positai,Posit AI Pass,claude-haiku-5-5,,116,228,3084,2724,2724,0,6152,false,0.00001,0.00013,0.00003,0,0.00037,0,0.00055
+3,34,classifier,visible,2026-12-14T02:23:26.896Z,,positai,Posit AI Pass,claude-haiku-5-5,,467,311,3084,2724,2724,0,6586,false,0.00005,0.00017,0.00003,0,0.00037,0,0.00063
+3,14,main,visible,2026-12-14T02:23:29.911Z,3.015,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,657,114368,3061,,,118086,false,0,0.00318,0.01761,0.00471,0,0,0.02551
+3,15,main,visible,2026-12-14T02:23:33.283Z,3.372,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,542,117376,718,,,118636,false,0,0.00262,0.01808,0.00111,0,0,0.0218
+3,16,main,visible,2026-12-14T02:23:35.849Z,2.566,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,129,118080,564,,,118773,false,0,0.00062,0.01818,0.00087,0,0,0.01968
+3,35,classifier,visible,2026-12-14T02:23:37.003Z,,positai,Posit AI Pass,claude-haiku-5-5,,248,191,5808,807,807,0,7054,false,0.00003,0.00011,0.00006,0,0.00011,0,0.00031
+3,17,main,visible,2026-12-14T02:23:42.929Z,5.926,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,60,118592,202,,,118854,false,0,0.00029,0.01826,0.00031,0,0,0.01886
+3,36,classifier,visible,2026-12-14T02:23:44.097Z,,positai,Posit AI Pass,claude-haiku-5-5,,129,123,3084,1806,1806,0,5142,false,0.00001,0.00007,0.00003,0,0.00025,0,0.00036
+3,18,main,visible,2026-12-14T02:23:45.292Z,1.195,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,324,118784,557,,,119665,false,0,0.00157,0.01829,0.00086,0,0,0.02072
+3,19,main,visible,2026-12-14T02:23:48.423Z,3.131,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,153,119296,687,,,120136,false,0,0.00074,0.01837,0.00106,0,0,0.02017
+3,37,classifier,visible,2026-12-14T02:23:50.439Z,,positai,Posit AI Pass,claude-haiku-5-5,,108,263,4890,192,192,0,5453,false,0.00001,0.00014,0.00005,0,0.00003,0,0.00024
+3,20,main,visible,2026-12-14T02:23:52.341Z,1.902,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1004,119936,295,,,121235,false,0,0.00486,0.01847,0.00045,0,0,0.02378
+3,38,classifier,visible,2026-12-14T02:23:57.744Z,,positai,Posit AI Pass,claude-haiku-5-5,,452,179,5082,83,83,0,5796,false,0.00005,0.0001,0.00006,0,0.00001,0,0.00022
+3,21,main,visible,2026-12-14T02:23:59.832Z,2.088,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,43,120192,1055,,,121290,false,0,0.00021,0.01851,0.00162,0,0,0.02034
+3,39,classifier,visible,2026-12-14T02:24:00.639Z,,positai,Posit AI Pass,claude-haiku-5-5,,98,134,5165,129,129,0,5526,false,0.00001,0.00007,0.00006,0,0.00002,0,0.00016
+3,22,main,visible,2026-12-14T02:24:01.829Z,1.19,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,113,121216,145,,,121474,false,0,0.00055,0.01867,0.00022,0,0,0.01944
+3,23,main,visible,2026-12-14T02:24:06.112Z,4.283,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,73,121344,270,,,121687,false,0,0.00035,0.01869,0.00042,0,0,0.01946
+3,24,main,visible,2026-12-14T02:24:08.483Z,2.371,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,203,121600,1800,,,123603,false,0,0.00098,0.01873,0.00277,0,0,0.02248
+3,25,main,visible,2026-12-14T02:24:10.971Z,2.488,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,725,123392,287,,,124404,false,0,0.00351,0.019,0.00044,0,0,0.02295
+3,26,main,visible,2026-12-14T02:24:16.853Z,5.882,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,322,123648,782,,,124752,false,0,0.00156,0.01904,0.0012,0,0,0.0218
+3,27,main,visible,2026-12-14T02:24:20.153Z,3.3,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,72,124416,437,,,124925,false,0,0.00035,0.01916,0.00067,0,0,0.02018
+4,1,main,visible,2026-12-14T02:25:09.234Z,49.081,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,360,124800,425,,,125585,false,0,0.00174,0.01922,0.00065,0,0,0.02162
+4,11,classifier,visible,2026-12-14T02:25:11.998Z,,positai,Posit AI Pass,claude-haiku-5-5,,522,131,5294,593,593,0,6540,false,0.00006,0.00007,0.00006,0,0.00008,0,0.00027
+4,2,main,visible,2026-12-14T02:25:13.323Z,1.325,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,148,125184,599,,,125931,false,0,0.00072,0.01928,0.00092,0,0,0.02092
+4,3,main,visible,2026-12-14T02:25:14.694Z,1.371,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,1039,125760,207,,,127006,false,0,0.00503,0.01937,0.00032,0,0,0.02471
+4,12,classifier,visible,2026-12-14T02:25:22.221Z,,positai,Posit AI Pass,claude-haiku-5-5,,294,121,5887,264,264,0,6566,false,0.00003,0.00007,0.00006,0,0.00004,0,0.0002
+4,4,main,visible,2026-12-14T02:25:23.787Z,1.566,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,957,125952,1287,,,128196,false,0,0.00463,0.0194,0.00198,0,0,0.02601
+4,13,classifier,visible,2026-12-14T02:25:31.050Z,,positai,Posit AI Pass,claude-haiku-5-5,,147,129,6151,125,125,0,6552,false,0.00002,0.00007,0.00007,0,0.00002,0,0.00017
+4,5,main,visible,2026-12-14T02:25:32.422Z,1.372,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,81,127232,975,,,128288,false,0,0.00039,0.01959,0.0015,0,0,0.02149
+4,6,main,visible,2026-12-14T02:25:38.750Z,6.328,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,316,128192,147,,,128655,false,0,0.00153,0.01974,0.00023,0,0,0.0215
+4,7,main,visible,2026-12-14T02:25:41.485Z,2.735,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,287,128320,409,,,129016,false,0,0.00139,0.01976,0.00063,0,0,0.02178
+4,14,classifier,visible,2026-12-14T02:25:43.560Z,,positai,Posit AI Pass,claude-haiku-5-5,,158,133,3084,1937,1937,0,5312,false,0.00002,0.00007,0.00003,0,0.00027,0,0.00039
+4,8,main,visible,2026-12-14T02:25:44.615Z,1.055,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,60,128704,323,,,129087,false,0,0.00029,0.01982,0.0005,0,0,0.02061
+4,9,main,visible,2026-12-14T02:25:50.141Z,5.526,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,462,129024,196,,,129682,false,0,0.00224,0.01987,0.0003,0,0,0.02241
+4,15,classifier,visible,2026-12-14T02:25:53.885Z,,positai,Posit AI Pass,claude-haiku-5-5,,254,192,5021,204,204,0,5671,false,0.00003,0.00011,0.00006,0,0.00003,0,0.00022
+4,10,main,visible,2026-12-14T02:25:58.631Z,4.746,positai,Posit AI Pass,zai-org/GLM-5.3,GLM 5.3,0,810,129216,507,,,130533,false,0,0.00392,0.0199,0.00078,0,0,0.0246
+5,1,main,visible,2026-12-14T03:18:14.473Z,3135.842,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,8566,0,73513,,,82079,false,0,0.00471,0,0.01213,0,0,0.01684
+5,19,classifier,visible,2026-12-14T03:19:18.134Z,,positai,Posit AI Pass,claude-haiku-5-5,,169,127,3084,2825,2825,0,6205,false,0.00002,0.00007,0.00003,0,0.00039,0,0.00051
+5,20,classifier,visible,2026-12-14T03:19:18.134Z,,positai,Posit AI Pass,claude-haiku-5-5,,182,112,3084,2825,2825,0,6203,false,0.00002,0.00006,0.00003,0,0.00039,0,0.0005
+5,21,webfetch,visible,2026-12-14T03:19:20.024Z,1.89,positai,Posit AI Pass,claude-haiku-5-5,,5522,740,0,0,0,0,6262,false,0.00061,0.00041,0,0,0,0,0.00101
+5,2,main,visible,2026-12-14T03:19:25.051Z,5.027,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1766,73472,12256,,,87494,false,0,0.00097,0.00242,0.00202,0,0,0.00542
+5,22,classifier,visible,2026-12-14T03:19:36.929Z,,positai,Posit AI Pass,claude-haiku-5-5,,348,143,5909,202,202,0,6602,false,0.00004,0.00008,0.00006,0,0.00003,0,0.00021
+5,23,classifier,visible,2026-12-14T03:19:36.929Z,,positai,Posit AI Pass,claude-haiku-5-5,,161,122,5909,202,202,0,6394,false,0.00002,0.00007,0.00006,0,0.00003,0,0.00018
+5,24,classifier,visible,2026-12-14T03:19:36.929Z,,positai,Posit AI Pass,claude-haiku-5-5,,530,145,5909,202,202,0,6786,false,0.00006,0.00008,0.00006,0,0.00003,0,0.00023
+5,3,main,visible,2026-12-14T03:19:39.315Z,2.386,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,135,80896,6672,,,87703,false,0,0.00007,0.00267,0.0011,0,0,0.00384
+5,4,main,visible,2026-12-14T03:19:41.384Z,2.069,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,184,86784,1145,,,88113,false,0,0.0001,0.00286,0.00019,0,0,0.00315
+5,5,main,visible,2026-12-14T03:19:43.748Z,2.364,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,256,88064,716,,,89036,false,0,0.00014,0.00291,0.00012,0,0,0.00317
+5,6,main,visible,2026-12-14T03:19:46.750Z,3.002,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,105,88832,399,,,89336,false,0,0.00006,0.00293,0.00007,0,0,0.00306
+5,7,main,visible,2026-12-14T03:19:48.688Z,1.938,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,333,89088,3128,,,92549,false,0,0.00018,0.00294,0.00052,0,0,0.00364
+5,25,classifier,visible,2026-12-14T03:19:51.774Z,,positai,Posit AI Pass,claude-haiku-5-5,,202,117,3084,3212,3212,0,6615,false,0.00002,0.00006,0.00003,0,0.00044,0,0.00056
+5,26,classifier,visible,2026-12-14T03:19:51.774Z,,positai,Posit AI Pass,claude-haiku-5-5,,193,121,3084,3212,3212,0,6610,false,0.00002,0.00007,0.00003,0,0.00044,0,0.00056
+5,8,main,visible,2026-12-14T03:19:53.043Z,1.269,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,342,92160,2024,,,94526,false,0,0.00019,0.00304,0.00033,0,0,0.00356
+5,27,classifier,visible,2026-12-14T03:19:56.282Z,,positai,Posit AI Pass,claude-haiku-5-5,,211,127,3084,2734,2734,0,6156,false,0.00002,0.00007,0.00003,0,0.00038,0,0.0005
+5,9,main,visible,2026-12-14T03:19:57.385Z,1.103,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,146,93952,823,,,94921,false,0,0.00008,0.0031,0.00014,0,0,0.00332
+5,28,classifier,visible,2026-12-14T03:19:59.087Z,,positai,Posit AI Pass,claude-haiku-5-5,,192,175,5818,131,131,0,6316,false,0.00002,0.0001,0.00006,0,0.00002,0,0.0002
+5,10,main,visible,2026-12-14T03:20:01.064Z,1.977,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,305,94208,1885,,,96398,false,0,0.00017,0.00311,0.00031,0,0,0.00359
+5,11,main,visible,2026-12-14T03:20:04.867Z,3.803,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,270,96256,220,,,96746,false,0,0.00015,0.00318,0.00004,0,0,0.00336
+5,29,classifier,visible,2026-12-14T03:20:07.341Z,,positai,Posit AI Pass,claude-haiku-5-5,,157,111,5949,249,249,0,6466,false,0.00002,0.00006,0.00007,0,0.00003,0,0.00018
+5,30,classifier,visible,2026-12-14T03:20:07.342Z,,positai,Posit AI Pass,claude-haiku-5-5,,149,111,5949,249,249,0,6458,false,0.00002,0.00006,0.00007,0,0.00003,0,0.00018
+5,12,main,visible,2026-12-14T03:20:08.616Z,1.274,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,295,96512,3114,,,99921,false,0,0.00016,0.00318,0.00051,0,0,0.00386
+5,13,main,visible,2026-12-14T03:20:12.921Z,4.305,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,127,99840,160,,,100127,false,0,0.00007,0.00329,0.00003,0,0,0.00339
+5,14,main,visible,2026-12-14T03:20:14.863Z,1.942,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,78,100096,329,,,100503,false,0,0.00004,0.0033,0.00005,0,0,0.0034
+5,31,classifier,visible,2026-12-14T03:20:16.013Z,,positai,Posit AI Pass,claude-haiku-5-5,,162,126,3084,2863,2863,0,6235,false,0.00002,0.00007,0.00003,0,0.00039,0,0.00051
+5,15,main,visible,2026-12-14T03:20:17.167Z,1.154,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,6147,100352,1155,,,107654,false,0,0.00338,0.00331,0.00019,0,0,0.00688
+5,16,main,visible,2026-12-14T03:20:50.955Z,33.788,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2133,101376,6362,,,109871,false,0,0.00117,0.00335,0.00105,0,0,0.00557
+5,17,main,visible,2026-12-14T03:21:01.190Z,10.235,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,658,105472,4443,,,110573,false,0,0.00036,0.00348,0.00073,0,0,0.00458
+5,18,main,visible,2026-12-14T03:21:05.225Z,4.035,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,4014,107520,3073,,,114607,false,0,0.00221,0.00355,0.00051,0,0,0.00626
+5,32,classifier,visible,2026-12-14T03:21:23.907Z,,positai,Posit AI Pass,claude-haiku-5-5,,531,215,3084,3198,3198,0,7028,false,0.00006,0.00012,0.00003,0,0.00044,0,0.00065
+6,1,main,visible,2026-12-14T03:21:26.024Z,2.117,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2733,109824,5052,,,117609,false,0,0.0015,0.00362,0.00083,0,0,0.00596
+6,2,main,visible,2026-12-14T03:21:47.269Z,21.245,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,55,110592,7041,,,117688,false,0,0.00003,0.00365,0.00116,0,0,0.00484
+6,3,main,visible,2026-12-14T03:22:02.285Z,15.016,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,267,115456,2261,,,117984,false,0,0.00015,0.00381,0.00037,0,0,0.00433
+6,7,classifier,visible,2026-12-14T03:22:04.992Z,,positai,Posit AI Pass,claude-haiku-5-5,,487,188,3084,3131,3131,0,6890,false,0.00005,0.0001,0.00003,0,0.00043,0,0.00062
+6,4,main,visible,2026-12-14T03:22:06.548Z,1.556,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,960,117760,368,,,119088,false,0,0.00053,0.00389,0.00006,0,0,0.00447
+6,5,main,visible,2026-12-14T03:22:13.559Z,7.011,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,68,119040,61,,,119169,false,0,0.00004,0.00393,0.00001,0,0,0.00398
+6,6,main,visible,2026-12-14T03:22:18.719Z,5.16,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,815,119040,228,,,120083,false,0,0.00045,0.00393,0.00004,0,0,0.00441
+7,1,main,visible,2026-12-14T03:34:51.568Z,752.849,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,22488,0,120318,,,142806,false,0,0.01237,0,0.01985,0,0,0.03222
+7,25,classifier,visible,2026-12-14T03:39:03.907Z,,positai,Posit AI Pass,claude-haiku-5-5,,198,144,3084,2989,2989,0,6415,false,0.00002,0.00008,0.00003,0,0.00041,0,0.00055
+7,2,main,visible,2026-12-14T03:39:12.477Z,8.57,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,112,119040,23812,,,142964,false,0,0.00006,0.00393,0.00393,0,0,0.00792
+7,3,main,visible,2026-12-14T03:39:15.056Z,2.579,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,61,142848,210,,,143119,false,0,0.00003,0.00471,0.00003,0,0,0.00478
+7,4,main,visible,2026-12-14T03:39:16.883Z,1.827,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,4217,143104,47,,,147368,false,0,0.00232,0.00472,0.00001,0,0,0.00705
+7,26,classifier,visible,2026-12-14T03:39:49.396Z,,positai,Posit AI Pass,claude-haiku-5-5,,522,210,3084,2725,2725,0,6541,false,0.00006,0.00012,0.00003,0,0.00037,0,0.00058
+7,27,classifier,visible,2026-12-14T03:39:49.397Z,,positai,Posit AI Pass,claude-haiku-5-5,,216,149,3084,2725,2725,0,6174,false,0.00002,0.00008,0.00003,0,0.00037,0,0.00051
+7,28,classifier,visible,2026-12-14T03:39:49.397Z,,positai,Posit AI Pass,claude-haiku-5-5,,328,135,3084,2725,2725,0,6272,false,0.00004,0.00007,0.00003,0,0.00037,0,0.00052
+7,29,classifier,visible,2026-12-14T03:39:49.397Z,,positai,Posit AI Pass,claude-haiku-5-5,,506,206,3084,2725,2725,0,6521,false,0.00006,0.00011,0.00003,0,0.00037,0,0.00058
+7,5,main,visible,2026-12-14T03:39:51.722Z,2.325,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1903,143104,4312,,,149319,false,0,0.00105,0.00472,0.00071,0,0,0.00648
+7,30,classifier,visible,2026-12-14T03:40:05.211Z,,positai,Posit AI Pass,claude-haiku-5-5,,106,138,3084,3070,3070,0,6398,false,0.00001,0.00008,0.00003,0,0.00042,0,0.00054
+7,31,classifier,visible,2026-12-14T03:40:05.212Z,,positai,Posit AI Pass,claude-haiku-5-5,,455,298,3084,3070,3070,0,6907,false,0.00005,0.00016,0.00003,0,0.00042,0,0.00067
+7,6,main,visible,2026-12-14T03:40:08.266Z,3.054,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1370,143360,6055,,,150785,false,0,0.00075,0.00473,0.001,0,0,0.00648
+7,7,main,visible,2026-12-14T03:40:19.078Z,10.812,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,50,147456,3349,,,150855,false,0,0.00003,0.00487,0.00055,0,0,0.00545
+7,32,classifier,visible,2026-12-14T03:40:20.299Z,,positai,Posit AI Pass,claude-haiku-5-5,,115,235,3084,3105,3105,0,6539,false,0.00001,0.00013,0.00003,0,0.00043,0,0.0006
+7,8,main,visible,2026-12-14T03:40:22.853Z,2.554,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,126,149248,1760,,,151134,false,0,0.00007,0.00493,0.00029,0,0,0.00528
+7,9,main,visible,2026-12-14T03:40:44.734Z,21.881,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,433,151040,163,,,151636,false,0,0.00024,0.00498,0.00003,0,0,0.00525
+7,33,classifier,visible,2026-12-14T03:40:49.138Z,,positai,Posit AI Pass,claude-haiku-5-5,,517,207,3084,3174,3174,0,6982,false,0.00006,0.00011,0.00003,0,0.00044,0,0.00064
+7,10,main,visible,2026-12-14T03:40:50.990Z,1.852,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,405,151552,181,,,152138,false,0,0.00022,0.005,0.00003,0,0,0.00525
+7,11,main,visible,2026-12-14T03:40:59.404Z,8.414,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,191,152064,212,,,152467,false,0,0.00011,0.00502,0.00003,0,0,0.00516
+7,34,classifier,visible,2026-12-14T03:41:01.856Z,,positai,Posit AI Pass,claude-haiku-5-5,,175,121,3084,3142,3142,0,6522,false,0.00002,0.00007,0.00003,0,0.00043,0,0.00055
+7,12,main,visible,2026-12-14T03:41:02.964Z,1.108,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,501,152320,155,,,152976,false,0,0.00028,0.00503,0.00003,0,0,0.00533
+7,13,main,visible,2026-12-14T03:41:11.921Z,8.957,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,948,152832,197,,,153977,false,0,0.00052,0.00504,0.00003,0,0,0.0056
+7,35,classifier,visible,2026-12-14T03:41:22.489Z,,positai,Posit AI Pass,claude-haiku-5-5,,511,272,3084,3186,3186,0,7053,false,0.00006,0.00015,0.00003,0,0.00044,0,0.00068
+7,14,main,visible,2026-12-14T03:41:28.398Z,5.909,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,646,153856,218,,,154720,false,0,0.00036,0.00508,0.00004,0,0,0.00547
+7,15,main,visible,2026-12-14T03:41:36.550Z,8.152,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,270,154624,386,,,155280,false,0,0.00015,0.0051,0.00006,0,0,0.00531
+7,16,main,visible,2026-12-14T03:41:39.943Z,3.393,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,299,155136,285,,,155720,false,0,0.00016,0.00512,0.00005,0,0,0.00533
+7,17,main,visible,2026-12-14T03:41:43.765Z,3.822,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,980,155648,120,,,156748,false,0,0.00054,0.00514,0.00002,0,0,0.0057
+7,36,classifier,visible,2026-12-14T03:41:52.806Z,,positai,Posit AI Pass,claude-haiku-5-5,,512,334,3084,3240,3240,0,7170,false,0.00006,0.00018,0.00003,0,0.00045,0,0.00072
+7,18,main,visible,2026-12-14T03:41:55.941Z,3.135,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,56,156672,90,,,156818,false,0,0.00003,0.00517,0.00001,0,0,0.00522
+7,19,main,visible,2026-12-14T03:41:57.163Z,1.222,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1903,156672,193,,,158768,false,0,0.00105,0.00517,0.00003,0,0,0.00625
+7,37,classifier,visible,2026-12-14T03:42:11.537Z,,positai,Posit AI Pass,claude-haiku-5-5,,501,225,3084,3218,3218,0,7028,false,0.00006,0.00012,0.00003,0,0.00044,0,0.00066
+7,20,main,visible,2026-12-14T03:42:13.214Z,1.677,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,183,158720,58,,,158961,false,0,0.0001,0.00524,0.00001,0,0,0.00535
+7,38,classifier,visible,2026-12-14T03:42:15.392Z,,positai,Posit AI Pass,claude-haiku-5-5,,333,252,3084,3202,3202,0,6871,false,0.00004,0.00014,0.00003,0,0.00044,0,0.00065
+7,21,main,visible,2026-12-14T03:42:23.515Z,8.123,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,5343,158720,656,,,164719,false,0,0.00294,0.00524,0.00011,0,0,0.00828
+7,39,classifier,visible,2026-12-14T03:43:15.118Z,,positai,Posit AI Pass,claude-haiku-5-5,,538,214,3084,3200,3200,0,7036,false,0.00006,0.00012,0.00003,0,0.00044,0,0.00065
+7,22,main,visible,2026-12-14T03:43:16.677Z,1.559,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,4433,164608,133,,,169174,false,0,0.00244,0.00543,0.00002,0,0,0.00789
+7,40,classifier,visible,2026-12-14T03:43:50.553Z,,positai,Posit AI Pass,claude-haiku-5-5,,535,213,3084,3209,3209,0,7041,false,0.00006,0.00012,0.00003,0,0.00044,0,0.00065
+7,23,main,visible,2026-12-14T03:43:52.912Z,2.359,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,125,168960,227,,,169312,false,0,0.00007,0.00558,0.00004,0,0,0.00568
+7,24,main,visible,2026-12-14T03:43:58.244Z,5.332,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,852,169216,233,,,170301,false,0,0.00047,0.00558,0.00004,0,0,0.00609
+8,1,main,visible,2026-12-14T03:45:14.920Z,76.676,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,389,170240,389,,,171018,false,0,0.00021,0.00562,0.00006,0,0,0.0059
+8,3,classifier,visible,2026-12-14T03:45:19.758Z,,positai,Posit AI Pass,claude-haiku-5-5,,529,169,3084,2977,2977,0,6759,false,0.00006,0.00009,0.00003,0,0.00041,0,0.00059
+8,2,main,visible,2026-12-14T03:45:20.974Z,1.216,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,244,171008,84,,,171336,false,0,0.00013,0.00564,0.00001,0,0,0.00579
+9,1,main,visible,2026-12-14T03:48:32.643Z,191.669,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2157,0,123081,,,125238,false,0,0.00119,0,0.02031,0,0,0.02149
+9,2,main,visible,2026-12-14T18:34:12.327Z,53139.684,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,0,0,0,0,0,-34751,false,0,0,0,0,0,0,0
+10,1,main,visible,2026-12-14T03:51:39.906Z,,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,363,0,13328,,,13691,false,0,0.0002,0,0.0022,0,0,0.0024
+10,2,main,visible,2026-12-14T03:51:48.067Z,8.161,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,165,13568,365,,,14098,false,0,0.00009,0.00045,0.00006,0,0,0.0006
+10,8,classifier,visible,2026-12-14T03:51:50.617Z,,positai,Posit AI Pass,claude-haiku-5-5,,255,113,3084,2981,2981,0,6433,false,0.00003,0.00006,0.00003,0,0.00041,0,0.00053
+10,3,main,visible,2026-12-14T03:51:51.835Z,1.218,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,233,14080,301,,,14614,false,0,0.00013,0.00046,0.00005,0,0,0.00064
+10,9,classifier,visible,2026-12-14T03:51:54.854Z,,positai,Posit AI Pass,claude-haiku-5-5,,421,218,3084,2883,2883,0,6606,false,0.00005,0.00012,0.00003,0,0.0004,0,0.0006
+10,4,main,visible,2026-12-14T03:51:57.472Z,2.618,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,538,14592,4003,,,19133,false,0,0.0003,0.00048,0.00066,0,0,0.00144
+10,10,classifier,visible,2026-12-14T03:52:15.376Z,,positai,Posit AI Pass,claude-haiku-5-5,,509,260,5967,0,0,0,6736,false,0.00006,0.00014,0.00007,0,0,0,0.00026
+10,5,main,visible,2026-12-14T03:52:17.275Z,1.899,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,153,18944,600,,,19697,false,0,0.00008,0.00063,0.0001,0,0,0.00081
+10,6,main,visible,2026-12-14T03:52:23.327Z,6.052,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,72,19456,471,,,19999,false,0,0.00004,0.00064,0.00008,0,0,0.00076
+10,7,main,visible,2026-12-14T03:52:26.711Z,3.384,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1347,19968,2630,,,23945,false,0,0.00074,0.00066,0.00043,0,0,0.00183
+11,1,main,visible,2026-12-14T03:52:48.217Z,21.506,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,291,23808,3181,,,27280,false,0,0.00016,0.00079,0.00052,0,0,0.00147
+11,2,main,visible,2026-12-14T03:52:53.407Z,5.19,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,3564,27136,5915,,,36615,false,0,0.00196,0.0009,0.00098,0,0,0.00383
+11,3,main,visible,2026-12-14T03:54:06.886Z,73.479,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,433,36608,1548,,,38589,false,0,0.00024,0.00121,0.00026,0,0,0.0017
+11,4,classifier,visible,2026-12-14T03:54:22.731Z,,positai,Posit AI Pass,claude-haiku-5-5,,582,255,3084,2989,2989,0,6910,false,0.00006,0.00014,0.00003,0,0.00041,0,0.00065
+12,1,main,visible,2026-12-14T03:54:24.793Z,2.062,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,6115,38400,1380,,,45895,false,0,0.00336,0.00127,0.00023,0,0,0.00486
+12,2,classifier,visible,2026-12-14T03:56:10.067Z,,positai,Posit AI Pass,claude-haiku-5-5,,222,117,3084,2840,2840,0,6263,false,0.00002,0.00006,0.00003,0,0.00039,0,0.00051
+12,3,classifier,visible,2026-12-14T03:56:10.068Z,,positai,Posit AI Pass,claude-haiku-5-5,,122,114,3084,2840,2840,0,6160,false,0.00001,0.00006,0.00003,0,0.00039,0,0.0005
+13,1,main,visible,2026-12-14T03:56:12.357Z,2.289,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1298,39680,6647,,,47625,false,0,0.00071,0.00131,0.0011,0,0,0.00312
+13,2,main,visible,2026-12-14T03:56:40.399Z,28.042,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,463,47616,263,,,48342,false,0,0.00025,0.00157,0.00004,0,0,0.00187
+13,3,main,visible,2026-12-14T03:56:52.670Z,12.271,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,224,48128,287,,,48639,false,0,0.00012,0.00159,0.00005,0,0,0.00176
+13,4,main,visible,2026-12-14T03:57:00.341Z,7.671,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,179,48384,343,,,48906,false,0,0.0001,0.0016,0.00006,0,0,0.00175
+13,26,classifier,visible,2026-12-14T03:57:04.798Z,,positai,Posit AI Pass,claude-haiku-5-5,,311,433,3084,2967,2967,0,6795,false,0.00003,0.00024,0.00003,0,0.00041,0,0.00071
+13,5,main,visible,2026-12-14T03:57:11.898Z,7.1,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,571,48896,90,,,49557,false,0,0.00031,0.00161,0.00001,0,0,0.00194
+13,27,classifier,visible,2026-12-14T03:57:23.608Z,,positai,Posit AI Pass,claude-haiku-5-5,,208,352,6051,0,0,0,6611,false,0.00002,0.00019,0.00007,0,0,0,0.00028
+13,6,main,visible,2026-12-14T03:57:26.341Z,2.733,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,10512,49408,315,,,60235,false,0,0.00578,0.00163,0.00005,0,0,0.00746
+13,28,classifier,visible,2026-12-14T03:59:55.391Z,,positai,Posit AI Pass,claude-haiku-5-5,,246,106,6051,0,0,0,6403,false,0.00003,0.00006,0.00007,0,0,0,0.00015
+13,7,main,visible,2026-12-14T03:59:56.202Z,0.811,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,11882,60160,931,,,72973,false,0,0.00654,0.00199,0.00015,0,0,0.00867
+13,29,classifier,visible,2026-12-14T04:02:13.346Z,,positai,Posit AI Pass,claude-haiku-5-5,,200,134,6051,0,0,0,6385,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+13,30,classifier,visible,2026-12-14T04:02:13.346Z,,positai,Posit AI Pass,claude-haiku-5-5,,322,199,6051,0,0,0,6572,false,0.00004,0.00011,0.00007,0,0,0,0.00021
+13,31,classifier,visible,2026-12-14T04:02:13.347Z,,positai,Posit AI Pass,claude-haiku-5-5,,177,138,6051,0,0,0,6366,false,0.00002,0.00008,0.00007,0,0,0,0.00016
+13,8,main,visible,2026-12-14T04:02:15.564Z,2.217,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2628,72960,164,,,75752,false,0,0.00145,0.00241,0.00003,0,0,0.00388
+13,32,classifier,visible,2026-12-14T04:02:39.189Z,,positai,Posit AI Pass,claude-haiku-5-5,,328,247,6051,0,0,0,6626,false,0.00004,0.00014,0.00007,0,0,0,0.00024
+13,9,main,visible,2026-12-14T04:02:41.503Z,2.314,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1806,72960,3061,,,77827,false,0,0.00099,0.00241,0.00051,0,0,0.00391
+13,33,classifier,visible,2026-12-14T04:02:57.718Z,,positai,Posit AI Pass,claude-haiku-5-5,,316,124,6051,0,0,0,6491,false,0.00003,0.00007,0.00007,0,0,0,0.00017
+13,10,main,visible,2026-12-14T04:02:59.189Z,1.471,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1469,77568,604,,,79641,false,0,0.00081,0.00256,0.0001,0,0,0.00347
+13,34,classifier,visible,2026-12-14T04:03:13.076Z,,positai,Posit AI Pass,claude-haiku-5-5,,493,223,6051,0,0,0,6767,false,0.00005,0.00012,0.00007,0,0,0,0.00024
+13,11,main,visible,2026-12-14T04:03:14.848Z,1.772,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,414,78080,1589,,,80083,false,0,0.00023,0.00258,0.00026,0,0,0.00307
+13,35,classifier,visible,2026-12-14T04:03:20.086Z,,positai,Posit AI Pass,claude-haiku-5-5,,285,162,6051,0,0,0,6498,false,0.00003,0.00009,0.00007,0,0,0,0.00019
+13,12,main,visible,2026-12-14T04:03:21.224Z,1.138,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,148,79872,237,,,80257,false,0,0.00008,0.00264,0.00004,0,0,0.00276
+13,36,classifier,visible,2026-12-14T04:03:23.602Z,,positai,Posit AI Pass,claude-haiku-5-5,,117,432,6051,0,0,0,6600,false,0.00001,0.00024,0.00007,0,0,0,0.00032
+13,13,main,visible,2026-12-14T04:03:27.045Z,3.443,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,193,80128,210,,,80531,false,0,0.00011,0.00264,0.00003,0,0,0.00279
+13,14,main,visible,2026-12-14T04:03:31.237Z,4.192,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,228,80384,568,,,81180,false,0,0.00013,0.00265,0.00009,0,0,0.00287
+13,15,main,visible,2026-12-14T04:03:35.068Z,3.831,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,277,81152,874,,,82303,false,0,0.00015,0.00268,0.00014,0,0,0.00297
+13,16,main,visible,2026-12-14T04:03:39.553Z,4.485,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,3645,82176,1357,,,87178,false,0,0.002,0.00271,0.00022,0,0,0.00494
+13,17,main,visible,2026-12-14T04:04:10.609Z,31.056,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,3428,83456,3757,,,90641,false,0,0.00189,0.00275,0.00062,0,0,0.00526
+13,18,main,visible,2026-12-14T04:04:39.505Z,28.896,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,107,83712,6956,,,90775,false,0,0.00006,0.00276,0.00115,0,0,0.00397
+13,37,classifier,visible,2026-12-14T04:04:41.371Z,,positai,Posit AI Pass,claude-haiku-5-5,,191,245,6051,0,0,0,6487,false,0.00002,0.00013,0.00007,0,0,0,0.00022
+13,19,main,visible,2026-12-14T04:04:43.617Z,2.246,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,755,87040,8432,,,96227,false,0,0.00042,0.00287,0.00139,0,0,0.00468
+13,38,classifier,visible,2026-12-14T04:04:53.727Z,,positai,Posit AI Pass,claude-haiku-5-5,,154,264,6051,0,0,0,6469,false,0.00002,0.00015,0.00007,0,0,0,0.00023
+13,20,main,visible,2026-12-14T04:04:55.688Z,1.961,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,271,96000,480,,,96751,false,0,0.00015,0.00317,0.00008,0,0,0.0034
+13,39,classifier,visible,2026-12-14T04:04:59.066Z,,positai,Posit AI Pass,claude-haiku-5-5,,200,127,6051,0,0,0,6378,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+13,40,classifier,visible,2026-12-14T04:04:59.066Z,,positai,Posit AI Pass,claude-haiku-5-5,,135,661,6051,0,0,0,6847,false,0.00001,0.00036,0.00007,0,0,0,0.00044
+13,21,main,visible,2026-12-14T04:05:02.764Z,3.698,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,277,96512,359,,,97148,false,0,0.00015,0.00318,0.00006,0,0,0.0034
+13,41,classifier,visible,2026-12-14T04:05:07.455Z,,positai,Posit AI Pass,claude-haiku-5-5,,129,279,6051,0,0,0,6459,false,0.00001,0.00015,0.00007,0,0,0,0.00023
+13,22,main,visible,2026-12-14T04:05:09.690Z,2.235,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,52,97024,131,,,97207,false,0,0.00003,0.0032,0.00002,0,0,0.00325
+13,23,main,visible,2026-12-14T04:05:13.776Z,4.086,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,108,97024,320,,,97452,false,0,0.00006,0.0032,0.00005,0,0,0.00331
+13,24,main,visible,2026-12-14T04:05:15.884Z,2.108,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,418,97280,554,,,98252,false,0,0.00023,0.00321,0.00009,0,0,0.00353
+13,25,main,visible,2026-12-14T04:05:27.512Z,11.628,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,391,97792,484,,,98667,false,0,0.00022,0.00323,0.00008,0,0,0.00352
+14,1,main,visible,2026-12-14T04:07:00.221Z,92.709,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,377,0,99427,,,99804,false,0,0.00021,0,0.01641,0,0,0.01661
+14,2,main,visible,2026-12-14T04:07:06.733Z,6.512,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,475,99584,1374,,,101433,false,0,0.00026,0.00329,0.00023,0,0,0.00377
+14,3,main,visible,2026-12-14T04:07:13.152Z,6.419,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,507,101376,118,,,102001,false,0,0.00028,0.00335,0.00002,0,0,0.00364
+14,34,classifier,visible,2026-12-14T04:07:20.070Z,,positai,Posit AI Pass,claude-haiku-5-5,,242,128,3084,2971,2971,0,6425,false,0.00003,0.00007,0.00003,0,0.00041,0,0.00054
+14,4,main,visible,2026-12-14T04:07:21.171Z,1.101,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,889,101888,721,,,103498,false,0,0.00049,0.00336,0.00012,0,0,0.00397
+14,5,main,visible,2026-12-14T04:07:34.498Z,13.327,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,861,103424,230,,,104515,false,0,0.00047,0.00341,0.00004,0,0,0.00392
+14,6,main,visible,2026-12-14T04:07:46.028Z,11.53,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,53,104448,786,,,105287,false,0,0.00003,0.00345,0.00013,0,0,0.00361
+14,7,main,visible,2026-12-14T04:07:47.215Z,1.187,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1617,105216,771,,,107604,false,0,0.00089,0.00347,0.00013,0,0,0.00449
+14,35,classifier,visible,2026-12-14T04:08:08.477Z,,positai,Posit AI Pass,claude-haiku-5-5,,245,158,3084,2929,2929,0,6416,false,0.00003,0.00009,0.00003,0,0.0004,0,0.00055
+14,8,main,visible,2026-12-14T04:08:09.839Z,1.362,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2617,107520,123,,,110260,false,0,0.00144,0.00355,0.00002,0,0,0.00501
+14,9,main,visible,2026-12-14T04:08:40.821Z,30.982,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,85,107520,2769,,,110374,false,0,0.00005,0.00355,0.00046,0,0,0.00405
+14,10,main,visible,2026-12-14T04:08:42.439Z,1.618,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,85,110336,67,,,110488,false,0,0.00005,0.00364,0.00001,0,0,0.0037
+14,11,main,visible,2026-12-14T04:08:58.218Z,15.779,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,735,110336,176,,,111247,false,0,0.0004,0.00364,0.00003,0,0,0.00407
+14,12,main,visible,2026-12-14T04:09:16.675Z,18.457,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,255,111104,174,,,111533,false,0,0.00014,0.00367,0.00003,0,0,0.00384
+14,36,classifier,visible,2026-12-14T04:09:20.725Z,,positai,Posit AI Pass,claude-haiku-5-5,,153,128,3084,2945,2945,0,6310,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00053
+14,13,main,visible,2026-12-14T04:09:30.432Z,9.707,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,248,111360,183,,,111791,false,0,0.00014,0.00367,0.00003,0,0,0.00384
+14,37,classifier,visible,2026-12-14T04:09:34.904Z,,positai,Posit AI Pass,claude-haiku-5-5,,242,120,5939,130,130,0,6431,false,0.00003,0.00007,0.00007,0,0.00002,0,0.00018
+14,14,main,visible,2026-12-14T04:09:36.039Z,1.135,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1047,111616,599,,,113262,false,0,0.00058,0.00368,0.0001,0,0,0.00436
+14,38,classifier,visible,2026-12-14T04:09:50.675Z,,positai,Posit AI Pass,claude-haiku-5-5,,311,188,5939,138,138,0,6576,false,0.00003,0.0001,0.00007,0,0.00002,0,0.00022
+14,15,main,visible,2026-12-14T04:10:00.051Z,9.376,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1548,113152,203,,,114903,false,0,0.00085,0.00373,0.00003,0,0,0.00462
+14,16,main,visible,2026-12-14T04:10:23.563Z,23.512,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,192,114688,348,,,115228,false,0,0.00011,0.00378,0.00006,0,0,0.00395
+14,17,main,visible,2026-12-14T04:10:26.924Z,3.361,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,606,115200,1449,,,117255,false,0,0.00033,0.0038,0.00024,0,0,0.00437
+14,18,main,visible,2026-12-14T04:10:34.646Z,7.722,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,131,116480,803,,,117414,false,0,0.00007,0.00384,0.00013,0,0,0.00405
+14,19,main,visible,2026-12-14T04:10:36.788Z,2.142,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,212,116992,450,,,117654,false,0,0.00012,0.00386,0.00007,0,0,0.00405
+14,39,classifier,visible,2026-12-14T04:10:39.998Z,,positai,Posit AI Pass,claude-haiku-5-5,,231,120,5939,13,13,0,6303,false,0.00003,0.00007,0.00007,0,0,0,0.00016
+14,20,main,visible,2026-12-14T04:10:41.476Z,1.478,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,379,117504,4481,,,122364,false,0,0.00021,0.00388,0.00074,0,0,0.00483
+14,40,classifier,visible,2026-12-14T04:10:46.598Z,,positai,Posit AI Pass,claude-haiku-5-5,,592,251,5952,127,127,0,6922,false,0.00007,0.00014,0.00007,0,0.00002,0,0.00029
+14,21,main,visible,2026-12-14T04:10:57.222Z,10.624,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1789,122112,834,,,124735,false,0,0.00098,0.00403,0.00014,0,0,0.00515
+14,22,main,visible,2026-12-14T04:11:22.567Z,25.345,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,240,124672,148,,,125060,false,0,0.00013,0.00411,0.00002,0,0,0.00427
+14,41,classifier,visible,2026-12-14T04:11:25.805Z,,positai,Posit AI Pass,claude-haiku-5-5,,427,211,5952,113,113,0,6703,false,0.00005,0.00012,0.00007,0,0.00002,0,0.00024
+14,23,main,visible,2026-12-14T04:11:33.014Z,7.209,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,128,124928,352,,,125408,false,0,0.00007,0.00412,0.00006,0,0,0.00425
+14,42,classifier,visible,2026-12-14T04:11:37.230Z,,positai,Posit AI Pass,claude-haiku-5-5,,135,121,5965,0,0,0,6221,false,0.00001,0.00007,0.00007,0,0,0,0.00015
+14,24,main,visible,2026-12-14T04:11:43.419Z,6.189,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,414,125184,403,,,126001,false,0,0.00023,0.00413,0.00007,0,0,0.00443
+14,25,main,visible,2026-12-14T04:11:50.371Z,6.952,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,86,125952,54,,,126092,false,0,0.00005,0.00416,0.00001,0,0,0.00421
+14,26,main,visible,2026-12-14T04:11:52.847Z,2.476,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,577,125952,169,,,126698,false,0,0.00032,0.00416,0.00003,0,0,0.0045
+14,43,classifier,visible,2026-12-14T04:12:00.905Z,,positai,Posit AI Pass,claude-haiku-5-5,,132,179,5965,130,130,0,6406,false,0.00001,0.0001,0.00007,0,0.00002,0,0.0002
+14,27,main,visible,2026-12-14T04:12:02.328Z,1.423,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1600,126464,581,,,128645,false,0,0.00088,0.00417,0.0001,0,0,0.00515
+14,28,main,visible,2026-12-14T04:12:25.105Z,22.777,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,974,128512,223,,,129709,false,0,0.00054,0.00424,0.00004,0,0,0.00481
+14,44,classifier,visible,2026-12-14T04:12:37.794Z,,positai,Posit AI Pass,claude-haiku-5-5,,494,348,5965,98,98,0,6905,false,0.00005,0.00019,0.00007,0,0.00001,0,0.00032
+14,29,main,visible,2026-12-14T04:12:48.992Z,11.198,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,81,129536,237,,,129854,false,0,0.00004,0.00427,0.00004,0,0,0.00436
+14,30,main,visible,2026-12-14T04:12:57.130Z,8.138,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,225,129792,137,,,130154,false,0,0.00012,0.00428,0.00002,0,0,0.00443
+14,31,main,visible,2026-12-14T04:13:00.788Z,3.658,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,543,130048,323,,,130914,false,0,0.0003,0.00429,0.00005,0,0,0.00464
+14,45,classifier,visible,2026-12-14T04:13:08.592Z,,positai,Posit AI Pass,claude-haiku-5-5,,216,957,5965,13,13,0,7151,false,0.00002,0.00053,0.00007,0,0,0,0.00062
+14,32,main,visible,2026-12-14T04:13:20.823Z,12.231,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,257,130816,122,,,131195,false,0,0.00014,0.00432,0.00002,0,0,0.00448
+14,46,classifier,visible,2026-12-14T04:13:24.446Z,,positai,Posit AI Pass,claude-haiku-5-5,,231,172,5978,0,0,0,6381,false,0.00003,0.00009,0.00007,0,0,0,0.00019
+14,33,main,visible,2026-12-14T04:13:55.938Z,31.492,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,60,131072,279,,,131411,false,0,0.00003,0.00433,0.00005,0,0,0.0044
+15,1,main,visible,2026-12-14T04:48:38.299Z,2082.361,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,750,0,131788,,,132538,false,0,0.00041,0,0.02175,0,0,0.02216
+15,15,classifier,visible,2026-12-14T04:48:50.347Z,,positai,Posit AI Pass,claude-haiku-5-5,,161,202,3084,2972,2972,0,6419,false,0.00002,0.00011,0.00003,0,0.00041,0,0.00057
+15,2,main,visible,2026-12-14T04:48:52.571Z,2.224,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,523,132352,288,,,133163,false,0,0.00029,0.00437,0.00005,0,0,0.0047
+15,16,classifier,visible,2026-12-14T04:48:58.547Z,,positai,Posit AI Pass,claude-haiku-5-5,,532,284,6056,13,13,0,6885,false,0.00006,0.00016,0.00007,0,0,0,0.00028
+15,3,main,visible,2026-12-14T04:49:01.437Z,2.89,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,629,133120,755,,,134504,false,0,0.00035,0.00439,0.00012,0,0,0.00486
+15,17,classifier,visible,2026-12-14T04:49:16.317Z,,positai,Posit AI Pass,claude-haiku-5-5,,617,229,6069,0,0,0,6915,false,0.00007,0.00013,0.00007,0,0,0,0.00026
+15,4,main,visible,2026-12-14T04:49:18.490Z,2.173,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,3027,134400,706,,,138133,false,0,0.00166,0.00444,0.00012,0,0,0.00622
+15,18,classifier,visible,2026-12-14T04:49:55.469Z,,positai,Posit AI Pass,claude-haiku-5-5,,446,189,6069,0,0,0,6704,false,0.00005,0.0001,0.00007,0,0,0,0.00022
+15,5,main,visible,2026-12-14T04:49:57.008Z,1.539,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1811,134912,3549,,,140272,false,0,0.001,0.00445,0.00059,0,0,0.00603
+15,19,classifier,visible,2026-12-14T04:50:22.041Z,,positai,Posit AI Pass,claude-haiku-5-5,,434,240,6069,0,0,0,6743,false,0.00005,0.00013,0.00007,0,0,0,0.00025
+15,6,main,visible,2026-12-14T04:50:24.250Z,2.209,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1389,140032,435,,,141856,false,0,0.00076,0.00462,0.00007,0,0,0.00546
+15,20,classifier,visible,2026-12-14T04:50:42.577Z,,positai,Posit AI Pass,claude-haiku-5-5,,283,267,6069,0,0,0,6619,false,0.00003,0.00015,0.00007,0,0,0,0.00024
+15,7,main,visible,2026-12-14T04:50:44.622Z,2.045,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,7815,141824,198,,,149837,false,0,0.0043,0.00468,0.00003,0,0,0.00901
+15,21,classifier,visible,2026-12-14T04:52:06.768Z,,positai,Posit AI Pass,claude-haiku-5-5,,229,136,6069,0,0,0,6434,false,0.00003,0.00007,0.00007,0,0,0,0.00017
+15,8,main,visible,2026-12-14T04:52:08.649Z,1.881,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,339,141824,8103,,,150266,false,0,0.00019,0.00468,0.00134,0,0,0.0062
+15,9,main,visible,2026-12-14T04:52:15.123Z,6.474,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,80,150016,1035,,,151131,false,0,0.00004,0.00495,0.00017,0,0,0.00517
+15,10,main,visible,2026-12-14T04:52:16.494Z,1.371,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,610,151040,703,,,152353,false,0,0.00034,0.00498,0.00012,0,0,0.00544
+15,11,main,visible,2026-12-14T04:52:24.032Z,7.538,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,107,152320,57,,,152484,false,0,0.00006,0.00503,0.00001,0,0,0.00509
+15,12,main,visible,2026-12-14T04:52:26.411Z,2.379,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,198,152320,958,,,153476,false,0,0.00011,0.00503,0.00016,0,0,0.00529
+15,13,main,visible,2026-12-14T04:52:29.651Z,3.24,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,326,153344,914,,,154584,false,0,0.00018,0.00506,0.00015,0,0,0.00539
+15,22,classifier,visible,2026-12-14T04:52:33.439Z,,positai,Posit AI Pass,claude-haiku-5-5,,191,122,6069,0,0,0,6382,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+15,14,main,visible,2026-12-14T04:53:04.760Z,31.321,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,48,154368,370,,,154786,false,0,0.00003,0.00509,0.00006,0,0,0.00518
+16,1,main,visible,2026-12-14T04:53:11.519Z,6.759,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,560,154624,453,,,155637,false,0,0.00031,0.0051,0.00007,0,0,0.00549
+16,15,classifier,visible,2026-12-14T04:53:17.557Z,,positai,Posit AI Pass,claude-haiku-5-5,,596,120,3084,2916,2916,0,6716,false,0.00007,0.00007,0.00003,0,0.0004,0,0.00057
+16,2,main,visible,2026-12-14T04:53:19.324Z,1.767,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,266,155392,378,,,156036,false,0,0.00015,0.00513,0.00006,0,0,0.00534
+16,3,main,visible,2026-12-14T04:53:22.910Z,3.586,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,798,155904,137,,,156839,false,0,0.00044,0.00514,0.00002,0,0,0.00561
+16,16,classifier,visible,2026-12-14T04:53:33.657Z,,positai,Posit AI Pass,claude-haiku-5-5,,150,114,6000,13,13,0,6277,false,0.00002,0.00006,0.00007,0,0,0,0.00015
+16,4,main,visible,2026-12-14T04:53:34.686Z,1.029,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,716,156672,553,,,157941,false,0,0.00039,0.00517,0.00009,0,0,0.00566
+16,17,classifier,visible,2026-12-14T04:53:44.169Z,,positai,Posit AI Pass,claude-haiku-5-5,,202,118,6013,0,0,0,6333,false,0.00002,0.00006,0.00007,0,0,0,0.00015
+16,5,main,visible,2026-12-14T04:53:45.024Z,0.855,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,465,157696,553,,,158714,false,0,0.00026,0.0052,0.00009,0,0,0.00555
+16,6,main,visible,2026-12-14T04:53:52.519Z,7.495,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,139,158464,1043,,,159646,false,0,0.00008,0.00523,0.00017,0,0,0.00548
+16,7,main,visible,2026-12-14T04:54:01.580Z,9.061,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,284,159488,180,,,159952,false,0,0.00016,0.00526,0.00003,0,0,0.00545
+16,8,main,visible,2026-12-14T04:54:14.170Z,12.59,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,246,159744,264,,,160254,false,0,0.00014,0.00527,0.00004,0,0,0.00545
+16,9,main,visible,2026-12-14T04:54:17.931Z,3.761,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,105,160000,272,,,160377,false,0,0.00006,0.00528,0.00004,0,0,0.00538
+16,18,classifier,visible,2026-12-14T04:54:19.892Z,,positai,Posit AI Pass,claude-haiku-5-5,,172,110,6013,0,0,0,6295,false,0.00002,0.00006,0.00007,0,0,0,0.00015
+16,10,main,visible,2026-12-14T04:54:21.409Z,1.517,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,580,160256,255,,,161091,false,0,0.00032,0.00529,0.00004,0,0,0.00565
+16,11,main,visible,2026-12-14T04:54:28.873Z,7.464,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,85,161024,91,,,161200,false,0,0.00005,0.00531,0.00002,0,0,0.00538
+16,12,main,visible,2026-12-14T04:54:31.930Z,3.057,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,122,161024,969,,,162115,false,0,0.00007,0.00531,0.00016,0,0,0.00554
+16,13,main,visible,2026-12-14T04:54:41.656Z,9.726,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,716,162048,127,,,162891,false,0,0.00039,0.00535,0.00002,0,0,0.00576
+16,14,main,visible,2026-12-14T04:54:50.206Z,8.55,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,953,162816,99,,,163868,false,0,0.00052,0.00537,0.00002,0,0,0.00591
+17,1,main,visible,2026-12-14T05:04:50.097Z,599.891,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1904,0,164277,,,166181,false,0,0.00105,0,0.02711,0,0,0.02815
+17,13,classifier,visible,2026-12-14T05:05:20.545Z,,positai,Posit AI Pass,claude-haiku-5-5,,318,216,3084,2928,2928,0,6546,false,0.00003,0.00012,0.00003,0,0.0004,0,0.00059
+17,2,main,visible,2026-12-14T05:05:22.407Z,1.862,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,5754,166144,253,,,172151,false,0,0.00316,0.00548,0.00004,0,0,0.00869
+17,14,classifier,visible,2026-12-14T05:06:39.826Z,,positai,Posit AI Pass,claude-haiku-5-5,,629,288,6012,13,13,0,6942,false,0.00007,0.00016,0.00007,0,0,0,0.0003
+17,3,main,visible,2026-12-14T05:06:43.367Z,3.541,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,381,172032,263,,,172676,false,0,0.00021,0.00568,0.00004,0,0,0.00593
+17,15,classifier,visible,2026-12-14T05:06:47.739Z,,positai,Posit AI Pass,claude-haiku-5-5,,549,148,6025,0,0,0,6722,false,0.00006,0.00008,0.00007,0,0,0,0.00021
+17,4,main,visible,2026-12-14T05:06:48.968Z,1.229,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,357,172544,257,,,173158,false,0,0.0002,0.00569,0.00004,0,0,0.00593
+17,16,classifier,visible,2026-12-14T05:06:52.963Z,,positai,Posit AI Pass,claude-haiku-5-5,,391,196,6025,0,0,0,6612,false,0.00004,0.00011,0.00007,0,0,0,0.00022
+17,5,main,visible,2026-12-14T05:06:55.377Z,2.414,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,4287,173056,306,,,177649,false,0,0.00236,0.00571,0.00005,0,0,0.00812
+17,17,classifier,visible,2026-12-14T05:07:41.902Z,,positai,Posit AI Pass,claude-haiku-5-5,,441,118,6025,0,0,0,6584,false,0.00005,0.00006,0.00007,0,0,0,0.00018
+17,18,classifier,visible,2026-12-14T05:07:41.903Z,,positai,Posit AI Pass,claude-haiku-5-5,,133,257,6025,0,0,0,6415,false,0.00001,0.00014,0.00007,0,0,0,0.00022
+17,6,main,visible,2026-12-14T05:07:44.017Z,2.114,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,97,177408,451,,,177956,false,0,0.00005,0.00585,0.00007,0,0,0.00598
+17,7,main,visible,2026-12-14T05:07:45.741Z,1.724,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,96,177920,60,,,178076,false,0,0.00005,0.00587,0.00001,0,0,0.00593
+17,19,classifier,visible,2026-12-14T05:07:47.336Z,,positai,Posit AI Pass,claude-haiku-5-5,,171,326,6025,0,0,0,6522,false,0.00002,0.00018,0.00007,0,0,0,0.00026
+17,8,main,visible,2026-12-14T05:07:49.885Z,2.549,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2212,177920,399,,,180531,false,0,0.00122,0.00587,0.00007,0,0,0.00715
+17,9,main,visible,2026-12-14T05:08:10.053Z,20.168,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,371,180480,110,,,180961,false,0,0.0002,0.00596,0.00002,0,0,0.00618
+17,10,main,visible,2026-12-14T05:08:16.498Z,6.445,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,76,180736,1040,,,181852,false,0,0.00004,0.00596,0.00017,0,0,0.00618
+17,20,classifier,visible,2026-12-14T05:08:17.827Z,,positai,Posit AI Pass,claude-haiku-5-5,,127,119,6025,0,0,0,6271,false,0.00001,0.00007,0.00007,0,0,0,0.00015
+17,11,main,visible,2026-12-14T05:08:19.242Z,1.415,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,314,181760,4775,,,186849,false,0,0.00017,0.006,0.00079,0,0,0.00696
+17,21,classifier,visible,2026-12-14T05:08:23.167Z,,positai,Posit AI Pass,claude-haiku-5-5,,241,121,6025,0,0,0,6387,false,0.00003,0.00007,0.00007,0,0,0,0.00016
+17,12,main,visible,2026-12-14T05:08:27.349Z,4.182,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,67,186624,367,,,187058,false,0,0.00004,0.00616,0.00006,0,0,0.00626
+18,1,main,visible,2026-12-14T05:09:24.468Z,57.119,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,445,186880,412,,,187737,false,0,0.00024,0.00617,0.00007,0,0,0.00648
+18,7,classifier,visible,2026-12-14T05:09:30.383Z,,positai,Posit AI Pass,claude-haiku-5-5,,585,131,3084,2874,2874,0,6674,false,0.00006,0.00007,0.00003,0,0.0004,0,0.00057
+18,2,main,visible,2026-12-14T05:09:31.967Z,1.584,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,503,187648,218,,,188369,false,0,0.00028,0.00619,0.00004,0,0,0.00651
+18,8,classifier,visible,2026-12-14T05:09:37.769Z,,positai,Posit AI Pass,claude-haiku-5-5,,511,120,5958,13,13,0,6602,false,0.00006,0.00007,0.00007,0,0,0,0.00019
+18,3,main,visible,2026-12-14T05:09:38.901Z,1.132,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,361,188160,364,,,188885,false,0,0.0002,0.00621,0.00006,0,0,0.00647
+18,9,classifier,visible,2026-12-14T05:09:43.634Z,,positai,Posit AI Pass,claude-haiku-5-5,,242,130,5971,0,0,0,6343,false,0.00003,0.00007,0.00007,0,0,0,0.00016
+18,4,main,visible,2026-12-14T05:09:44.841Z,1.207,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,230,188672,238,,,189140,false,0,0.00013,0.00623,0.00004,0,0,0.00639
+18,10,classifier,visible,2026-12-14T05:09:47.399Z,,positai,Posit AI Pass,claude-haiku-5-5,,393,181,5971,0,0,0,6545,false,0.00004,0.0001,0.00007,0,0,0,0.00021
+18,5,main,visible,2026-12-14T05:10:01.926Z,14.527,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,632,188928,257,,,189817,false,0,0.00035,0.00623,0.00004,0,0,0.00662
+18,6,main,visible,2026-12-14T05:10:08.548Z,6.622,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,471,189696,145,,,190312,false,0,0.00026,0.00626,0.00002,0,0,0.00654
+19,1,main,visible,2026-12-14T14:20:35.798Z,33027.25,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,5007,180224,10668,,,195899,false,0,0.00275,0.00595,0.00176,0,0,0.01046
+19,15,classifier,visible,2026-12-14T14:21:13.293Z,,positai,Posit AI Pass,claude-haiku-5-5,,225,124,3084,2918,2918,0,6351,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00053
+19,2,main,visible,2026-12-14T14:21:14.607Z,1.314,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,669,195840,2664,,,199173,false,0,0.00037,0.00646,0.00044,0,0,0.00727
+19,16,classifier,visible,2026-12-14T14:21:21.831Z,,positai,Posit AI Pass,claude-haiku-5-5,,340,125,6002,13,13,0,6480,false,0.00004,0.00007,0.00007,0,0,0,0.00017
+19,3,main,visible,2026-12-14T14:21:22.820Z,0.989,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2638,199168,130,,,201936,false,0,0.00145,0.00657,0.00002,0,0,0.00804
+19,17,classifier,visible,2026-12-14T14:21:41.894Z,,positai,Posit AI Pass,claude-haiku-5-5,,457,111,6015,0,0,0,6583,false,0.00005,0.00006,0.00007,0,0,0,0.00018
+19,4,main,visible,2026-12-14T14:21:42.796Z,0.902,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,204,201728,342,,,202274,false,0,0.00011,0.00666,0.00006,0,0,0.00683
+19,18,classifier,visible,2026-12-14T14:21:45.891Z,,positai,Posit AI Pass,claude-haiku-5-5,,351,117,6015,0,0,0,6483,false,0.00004,0.00006,0.00007,0,0,0,0.00017
+19,5,main,visible,2026-12-14T14:21:46.842Z,0.951,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,349,202240,67,,,202656,false,0,0.00019,0.00667,0.00001,0,0,0.00688
+19,19,classifier,visible,2026-12-14T14:21:50.443Z,,positai,Posit AI Pass,claude-haiku-5-5,,156,114,6015,0,0,0,6285,false,0.00002,0.00006,0.00007,0,0,0,0.00015
+19,6,main,visible,2026-12-14T14:21:51.511Z,1.068,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2638,202496,223,,,205357,false,0,0.00145,0.00668,0.00004,0,0,0.00817
+19,7,main,visible,2026-12-14T14:22:09.191Z,17.68,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,178,205312,97,,,205587,false,0,0.0001,0.00678,0.00002,0,0,0.00689
+19,20,classifier,visible,2026-12-14T14:22:10.766Z,,positai,Posit AI Pass,claude-haiku-5-5,,192,114,6015,0,0,0,6321,false,0.00002,0.00006,0.00007,0,0,0,0.00015
+19,8,main,visible,2026-12-14T14:22:12.029Z,1.263,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1587,205568,268,,,207423,false,0,0.00087,0.00678,0.00004,0,0,0.0077
+19,21,classifier,visible,2026-12-14T14:22:21.379Z,,positai,Posit AI Pass,claude-haiku-5-5,,546,174,6015,0,0,0,6735,false,0.00006,0.0001,0.00007,0,0,0,0.00022
+19,22,classifier,visible,2026-12-14T14:22:21.380Z,,positai,Posit AI Pass,claude-haiku-5-5,,157,135,6015,0,0,0,6307,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+19,23,classifier,visible,2026-12-14T14:22:21.381Z,,positai,Posit AI Pass,claude-haiku-5-5,,344,124,6015,0,0,0,6483,false,0.00004,0.00007,0.00007,0,0,0,0.00017
+19,9,main,visible,2026-12-14T14:22:22.985Z,1.604,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,155,207360,134,,,207649,false,0,0.00009,0.00684,0.00002,0,0,0.00695
+19,10,main,visible,2026-12-14T14:22:24.501Z,1.516,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1967,207616,62,,,209645,false,0,0.00108,0.00685,0.00001,0,0,0.00794
+19,24,classifier,visible,2026-12-14T14:22:34.824Z,,positai,Posit AI Pass,claude-haiku-5-5,,433,202,6015,0,0,0,6650,false,0.00005,0.00011,0.00007,0,0,0,0.00022
+19,11,main,visible,2026-12-14T14:22:36.551Z,1.727,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,747,209408,300,,,210455,false,0,0.00041,0.00691,0.00005,0,0,0.00737
+19,25,classifier,visible,2026-12-14T14:22:40.871Z,,positai,Posit AI Pass,claude-haiku-5-5,,434,209,6015,0,0,0,6658,false,0.00005,0.00011,0.00007,0,0,0,0.00023
+19,12,main,visible,2026-12-14T14:22:42.392Z,1.521,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,225,210432,50,,,210707,false,0,0.00012,0.00694,0.00001,0,0,0.00708
+19,26,classifier,visible,2026-12-14T14:22:44.227Z,,positai,Posit AI Pass,claude-haiku-5-5,,386,118,6015,0,0,0,6519,false,0.00004,0.00006,0.00007,0,0,0,0.00017
+19,13,main,visible,2026-12-14T14:22:52.906Z,8.679,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1304,210688,142,,,212134,false,0,0.00072,0.00695,0.00002,0,0,0.00769
+19,27,classifier,visible,2026-12-14T14:23:03.371Z,,positai,Posit AI Pass,claude-haiku-5-5,,282,126,6015,0,0,0,6423,false,0.00003,0.00007,0.00007,0,0,0,0.00017
+19,14,main,visible,2026-12-14T14:23:11.345Z,7.974,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,804,211968,195,,,212967,false,0,0.00044,0.00699,0.00003,0,0,0.00747
+19,28,classifier,visible,2026-12-14T14:23:18.311Z,,positai,Posit AI Pass,claude-haiku-5-5,,379,116,6015,0,0,0,6510,false,0.00004,0.00006,0.00007,0,0,0,0.00017
+20,1,main,visible,2026-12-14T14:23:19.623Z,1.312,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2095,212736,527,,,215358,false,0,0.00115,0.00702,0.00009,0,0,0.00826
+20,11,classifier,visible,2026-12-14T14:23:36.023Z,,positai,Posit AI Pass,claude-haiku-5-5,,151,122,3084,2891,2891,0,6248,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00052
+20,2,main,visible,2026-12-14T14:23:37.397Z,1.374,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,957,215296,222,,,216475,false,0,0.00053,0.0071,0.00004,0,0,0.00767
+20,12,classifier,visible,2026-12-14T14:23:44.596Z,,positai,Posit AI Pass,claude-haiku-5-5,,214,129,5975,13,13,0,6331,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+20,13,classifier,visible,2026-12-14T14:23:44.597Z,,positai,Posit AI Pass,claude-haiku-5-5,,322,106,5975,13,13,0,6416,false,0.00004,0.00006,0.00007,0,0,0,0.00016
+20,3,main,visible,2026-12-14T14:23:45.940Z,1.343,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,484,216320,194,,,216998,false,0,0.00027,0.00714,0.00003,0,0,0.00744
+20,4,main,visible,2026-12-14T14:23:49.881Z,3.941,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,960,216832,259,,,218051,false,0,0.00053,0.00716,0.00004,0,0,0.00773
+20,14,classifier,visible,2026-12-14T14:23:58.650Z,,positai,Posit AI Pass,claude-haiku-5-5,,316,139,5988,0,0,0,6443,false,0.00003,0.00008,0.00007,0,0,0,0.00018
+20,5,main,visible,2026-12-14T14:23:59.794Z,1.144,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,104,217856,220,,,218180,false,0,0.00006,0.00719,0.00004,0,0,0.00728
+20,15,classifier,visible,2026-12-14T14:24:00.803Z,,positai,Posit AI Pass,claude-haiku-5-5,,160,273,5988,0,0,0,6421,false,0.00002,0.00015,0.00007,0,0,0,0.00023
+20,6,main,visible,2026-12-14T14:24:05.875Z,5.072,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,182,218112,107,,,218401,false,0,0.0001,0.0072,0.00002,0,0,0.00732
+20,7,main,visible,2026-12-14T14:24:14.344Z,8.469,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1220,218368,221,,,219809,false,0,0.00067,0.00721,0.00004,0,0,0.00791
+20,16,classifier,visible,2026-12-14T14:24:23.071Z,,positai,Posit AI Pass,claude-haiku-5-5,,565,125,5988,0,0,0,6678,false,0.00006,0.00007,0.00007,0,0,0,0.0002
+20,17,classifier,visible,2026-12-14T14:24:23.072Z,,positai,Posit AI Pass,claude-haiku-5-5,,538,180,5988,0,0,0,6706,false,0.00006,0.0001,0.00007,0,0,0,0.00022
+20,8,main,visible,2026-12-14T14:24:24.769Z,1.697,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,222,219648,209,,,220079,false,0,0.00012,0.00725,0.00003,0,0,0.0074
+20,18,classifier,visible,2026-12-14T14:24:26.152Z,,positai,Posit AI Pass,claude-haiku-5-5,,421,127,5988,0,0,0,6536,false,0.00005,0.00007,0.00007,0,0,0,0.00018
+20,9,main,visible,2026-12-14T14:24:34.380Z,8.228,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,202,219904,491,,,220597,false,0,0.00011,0.00726,0.00008,0,0,0.00745
+20,10,main,visible,2026-12-14T14:24:39.971Z,5.591,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,85,220416,319,,,220820,false,0,0.00005,0.00727,0.00005,0,0,0.00737
+21,1,main,visible,2026-12-14T14:24:41.447Z,1.476,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,3457,0,119729,,,123186,false,0,0.0019,0,0.01976,0,0,0.02166
+21,2,main,visible,2026-12-14T18:34:12.327Z,14970.88,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,0,0,0,0,0,-86287,false,0,0,0,0,0,0,0
+22,1,main,visible,2026-12-14T14:25:11.453Z,,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,185,0,15438,,,15623,false,0,0.0001,0,0.00255,0,0,0.00265
+22,2,main,visible,2026-12-14T14:25:16.824Z,5.371,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,79,15616,143,,,15838,false,0,0.00004,0.00052,0.00002,0,0,0.00058
+23,1,main,visible,2026-12-14T14:25:20.851Z,4.027,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,124,15616,451,,,16191,false,0,0.00007,0.00052,0.00007,0,0,0.00066
+23,2,main,visible,2026-12-14T14:25:22.509Z,1.658,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1010,16128,560,,,17698,false,0,0.00056,0.00053,0.00009,0,0,0.00118
+23,3,main,visible,2026-12-14T14:25:31.617Z,9.108,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,460,17664,489,,,18613,false,0,0.00025,0.00058,0.00008,0,0,0.00092
+23,4,main,visible,2026-12-14T14:25:39.430Z,7.813,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,96,18432,319,,,18847,false,0,0.00005,0.00061,0.00005,0,0,0.00071
+24,1,main,visible,2026-12-14T14:27:08.316Z,88.886,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,492,18688,390,,,19570,false,0,0.00027,0.00062,0.00006,0,0,0.00095
+24,10,classifier,visible,2026-12-14T14:27:11.264Z,,positai,Posit AI Pass,claude-haiku-5-5,,348,122,3084,2918,2918,0,6472,false,0.00004,0.00007,0.00003,0,0.0004,0,0.00054
+24,2,main,visible,2026-12-14T14:27:12.756Z,1.492,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,707,19456,502,,,20665,false,0,0.00039,0.00064,0.00008,0,0,0.00111
+24,3,main,visible,2026-12-14T14:27:18.440Z,5.684,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,268,20480,349,,,21097,false,0,0.00015,0.00068,0.00006,0,0,0.00088
+24,4,main,visible,2026-12-14T14:27:21.291Z,2.851,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,232,20992,311,,,21535,false,0,0.00013,0.00069,0.00005,0,0,0.00087
+24,11,classifier,visible,2026-12-14T14:27:22.976Z,,positai,Posit AI Pass,claude-haiku-5-5,,260,124,6002,13,13,0,6399,false,0.00003,0.00007,0.00007,0,0,0,0.00016
+24,5,main,visible,2026-12-14T14:27:23.979Z,1.003,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,407,21504,178,,,22089,false,0,0.00022,0.00071,0.00003,0,0,0.00096
+24,6,main,visible,2026-12-14T14:27:28.129Z,4.15,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,442,22016,1107,,,23565,false,0,0.00024,0.00073,0.00018,0,0,0.00115
+24,7,main,visible,2026-12-14T14:27:30.873Z,2.744,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,313,23552,37,,,23902,false,0,0.00017,0.00078,0.00001,0,0,0.00096
+24,8,main,visible,2026-12-14T14:27:32.773Z,1.9,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,146,23552,374,,,24072,false,0,0.00008,0.00078,0.00006,0,0,0.00092
+24,9,main,visible,2026-12-14T14:27:33.967Z,1.194,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,358,23808,289,,,24455,false,0,0.0002,0.00079,0.00005,0,0,0.00103
+25,1,main,visible,2026-12-14T14:36:18.682Z,524.715,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,764,0,25178,,,25942,false,0,0.00042,0,0.00415,0,0,0.00457
+25,2,main,visible,2026-12-14T14:36:25.949Z,7.267,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1528,25856,2482,,,29866,false,0,0.00084,0.00085,0.00041,0,0,0.0021
+25,18,classifier,visible,2026-12-14T14:36:39.504Z,,positai,Posit AI Pass,claude-haiku-5-5,,196,134,3084,2908,2908,0,6322,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00053
+25,3,main,visible,2026-12-14T14:36:40.721Z,1.217,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1687,29696,1009,,,32392,false,0,0.00093,0.00098,0.00017,0,0,0.00207
+25,4,main,visible,2026-12-14T14:36:56.786Z,16.065,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,8216,32256,1244,,,41716,false,0,0.00452,0.00106,0.00021,0,0,0.00579
+25,19,classifier,visible,2026-12-14T14:38:06.588Z,,positai,Posit AI Pass,claude-haiku-5-5,,198,125,3084,2949,2949,0,6356,false,0.00002,0.00007,0.00003,0,0.00041,0,0.00053
+25,20,classifier,visible,2026-12-14T14:38:06.591Z,,positai,Posit AI Pass,claude-haiku-5-5,,534,177,3084,2949,2949,0,6744,false,0.00006,0.0001,0.00003,0,0.00041,0,0.0006
+25,5,main,visible,2026-12-14T14:38:08.099Z,1.508,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,887,33280,8484,,,42651,false,0,0.00049,0.0011,0.0014,0,0,0.00299
+25,21,classifier,visible,2026-12-14T14:38:13.843Z,,positai,Posit AI Pass,claude-haiku-5-5,,326,138,5946,0,0,0,6410,false,0.00004,0.00008,0.00007,0,0,0,0.00018
+25,22,classifier,visible,2026-12-14T14:38:13.845Z,,positai,Posit AI Pass,claude-haiku-5-5,,454,146,5946,0,0,0,6546,false,0.00005,0.00008,0.00007,0,0,0,0.0002
+25,6,main,visible,2026-12-14T14:38:15.112Z,1.267,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,171,36096,6637,,,42904,false,0,0.00009,0.00119,0.0011,0,0,0.00238
+25,7,main,visible,2026-12-14T14:38:18.045Z,2.933,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,218,42752,1288,,,44258,false,0,0.00012,0.00141,0.00021,0,0,0.00174
+25,8,main,visible,2026-12-14T14:38:21.041Z,2.996,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,398,44032,247,,,44677,false,0,0.00022,0.00145,0.00004,0,0,0.00171
+25,9,main,visible,2026-12-14T14:38:32.406Z,11.365,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,298,44544,207,,,45049,false,0,0.00016,0.00147,0.00003,0,0,0.00167
+25,10,main,visible,2026-12-14T14:38:36.126Z,3.72,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,65,44800,366,,,45231,false,0,0.00004,0.00148,0.00006,0,0,0.00157
+25,11,main,visible,2026-12-14T14:38:37.034Z,0.908,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,135,45056,278,,,45469,false,0,0.00007,0.00149,0.00005,0,0,0.00161
+25,12,main,visible,2026-12-14T14:38:42.199Z,5.165,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,366,45312,164,,,45842,false,0,0.0002,0.0015,0.00003,0,0,0.00172
+25,13,main,visible,2026-12-14T14:38:58.913Z,16.714,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,230,45824,911,,,46965,false,0,0.00013,0.00151,0.00015,0,0,0.00179
+25,23,classifier,visible,2026-12-14T14:39:01.333Z,,positai,Posit AI Pass,claude-haiku-5-5,,187,114,5946,13,13,0,6260,false,0.00002,0.00006,0.00007,0,0,0,0.00015
+25,14,main,visible,2026-12-14T14:39:02.225Z,0.892,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,5928,46848,778,,,53554,false,0,0.00326,0.00155,0.00013,0,0,0.00493
+25,24,classifier,visible,2026-12-14T14:39:46.911Z,,positai,Posit AI Pass,claude-haiku-5-5,,525,121,5959,0,0,0,6605,false,0.00006,0.00007,0.00007,0,0,0,0.00019
+25,15,main,visible,2026-12-14T14:39:47.870Z,0.959,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,117,53504,79,,,53700,false,0,0.00006,0.00177,0.00001,0,0,0.00184
+25,25,classifier,visible,2026-12-14T14:39:49.270Z,,positai,Posit AI Pass,claude-haiku-5-5,,70,114,5959,0,0,0,6143,false,0.00001,0.00006,0.00007,0,0,0,0.00014
+25,16,main,visible,2026-12-14T14:39:50.506Z,1.236,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,273,53504,400,,,54177,false,0,0.00015,0.00177,0.00007,0,0,0.00198
+25,17,main,visible,2026-12-14T14:39:54.883Z,4.377,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,644,53760,441,,,54845,false,0,0.00035,0.00177,0.00007,0,0,0.0022
+26,1,main,visible,2026-12-14T14:41:29.382Z,94.499,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1965,10496,44633,,,57094,false,0,0.00108,0.00035,0.00736,0,0,0.00879
+26,2,main,visible,2026-12-14T14:41:51.123Z,21.741,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,410,57088,360,,,57858,false,0,0.00023,0.00188,0.00006,0,0,0.00217
+26,27,classifier,visible,2026-12-14T14:41:54.417Z,,positai,Posit AI Pass,claude-haiku-5-5,,603,179,3084,2910,2910,0,6776,false,0.00007,0.0001,0.00003,0,0.0004,0,0.0006
+26,3,main,visible,2026-12-14T14:41:55.891Z,1.474,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2441,57600,3130,,,63171,false,0,0.00134,0.0019,0.00052,0,0,0.00376
+26,28,classifier,visible,2026-12-14T14:42:21.904Z,,positai,Posit AI Pass,claude-haiku-5-5,,565,203,5994,0,0,0,6762,false,0.00006,0.00011,0.00007,0,0,0,0.00024
+26,4,main,visible,2026-12-14T14:42:24.122Z,2.218,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,279,62976,474,,,63729,false,0,0.00015,0.00208,0.00008,0,0,0.00231
+26,29,classifier,visible,2026-12-14T14:42:26.802Z,,positai,Posit AI Pass,claude-haiku-5-5,,125,122,5994,0,0,0,6241,false,0.00001,0.00007,0.00007,0,0,0,0.00015
+26,5,main,visible,2026-12-14T14:42:27.739Z,0.937,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,93,63488,248,,,63829,false,0,0.00005,0.0021,0.00004,0,0,0.00219
+26,6,main,visible,2026-12-14T14:42:28.740Z,1.001,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,5825,63744,7467,,,77036,false,0,0.0032,0.0021,0.00123,0,0,0.00654
+26,30,classifier,visible,2026-12-14T14:43:21.596Z,,positai,Posit AI Pass,claude-haiku-5-5,,344,209,5994,0,0,0,6547,false,0.00004,0.00011,0.00007,0,0,0,0.00022
+26,7,main,visible,2026-12-14T14:43:23.277Z,1.681,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,30,76800,262,,,77092,false,0,0.00002,0.00253,0.00004,0,0,0.00259
+26,8,main,visible,2026-12-14T14:43:23.859Z,0.582,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,157,77056,104,,,77317,false,0,0.00009,0.00254,0.00002,0,0,0.00265
+26,31,classifier,visible,2026-12-14T14:43:25.070Z,,positai,Posit AI Pass,claude-haiku-5-5,,294,134,5994,0,0,0,6422,false,0.00003,0.00007,0.00007,0,0,0,0.00017
+26,9,main,visible,2026-12-14T14:43:26.074Z,1.004,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2355,77056,287,,,79698,false,0,0.0013,0.00254,0.00005,0,0,0.00389
+26,10,main,visible,2026-12-14T14:43:40.083Z,14.009,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,132,77312,2411,,,79855,false,0,0.00007,0.00255,0.0004,0,0,0.00302
+26,11,main,visible,2026-12-14T14:43:42.519Z,2.436,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,395,79616,434,,,80445,false,0,0.00022,0.00263,0.00007,0,0,0.00292
+26,32,classifier,visible,2026-12-14T14:43:45.603Z,,positai,Posit AI Pass,claude-haiku-5-5,,312,194,5994,0,0,0,6500,false,0.00003,0.00011,0.00007,0,0,0,0.00021
+26,12,main,visible,2026-12-14T14:43:47.781Z,2.178,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,172,80384,276,,,80832,false,0,0.00009,0.00265,0.00005,0,0,0.00279
+26,13,main,visible,2026-12-14T14:43:49.369Z,1.588,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,83,80640,216,,,80939,false,0,0.00005,0.00266,0.00004,0,0,0.00274
+26,14,main,visible,2026-12-14T14:43:51.113Z,1.744,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,579,80896,876,,,82351,false,0,0.00032,0.00267,0.00014,0,0,0.00313
+26,15,main,visible,2026-12-14T14:43:56.901Z,5.788,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,496,82176,326,,,82998,false,0,0.00027,0.00271,0.00005,0,0,0.00304
+26,16,main,visible,2026-12-14T14:44:01.456Z,4.555,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,86,82432,590,,,83108,false,0,0.00005,0.00272,0.0001,0,0,0.00286
+26,17,main,visible,2026-12-14T14:44:03.345Z,1.889,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,104,82688,1252,,,84044,false,0,0.00006,0.00273,0.00021,0,0,0.00299
+26,18,main,visible,2026-12-14T14:44:04.437Z,1.092,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1257,83968,328,,,85553,false,0,0.00069,0.00277,0.00005,0,0,0.00352
+26,19,main,visible,2026-12-14T14:44:15.778Z,11.341,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,408,85504,239,,,86151,false,0,0.00022,0.00282,0.00004,0,0,0.00309
+26,20,main,visible,2026-12-14T14:44:19.207Z,3.429,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,209,86016,861,,,87086,false,0,0.00011,0.00284,0.00014,0,0,0.0031
+26,21,main,visible,2026-12-14T14:44:39.759Z,20.552,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,277,87040,966,,,88283,false,0,0.00015,0.00287,0.00016,0,0,0.00318
+26,22,main,visible,2026-12-14T14:44:42.341Z,2.582,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,265,88064,276,,,88605,false,0,0.00015,0.00291,0.00005,0,0,0.0031
+26,23,main,visible,2026-12-14T14:44:44.500Z,2.159,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,143,88576,92,,,88811,false,0,0.00008,0.00292,0.00002,0,0,0.00302
+26,24,main,visible,2026-12-14T14:44:45.779Z,1.279,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,178,88576,294,,,89048,false,0,0.0001,0.00292,0.00005,0,0,0.00307
+26,33,classifier,visible,2026-12-14T14:44:47.412Z,,positai,Posit AI Pass,claude-haiku-5-5,,126,131,5994,0,0,0,6251,false,0.00001,0.00007,0.00007,0,0,0,0.00015
+26,25,main,visible,2026-12-14T14:44:54.716Z,7.304,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,810,88832,235,,,89877,false,0,0.00045,0.00293,0.00004,0,0,0.00342
+26,26,main,visible,2026-12-14T14:45:00.305Z,5.589,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,540,89856,68,,,90464,false,0,0.0003,0.00297,0.00001,0,0,0.00327
+27,1,main,visible,2026-12-14T14:54:40.918Z,580.613,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,3060,0,90947,,,94007,false,0,0.00168,0,0.01501,0,0,0.01669
+27,2,main,visible,2026-12-14T14:55:18.173Z,37.255,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1775,93952,1523,,,97250,false,0,0.00098,0.0031,0.00025,0,0,0.00433
+27,13,webfetch,visible,2026-12-14T14:55:39.704Z,21.531,positai,Posit AI Pass,claude-haiku-5-5,,9856,618,0,0,0,0,10474,false,0.00108,0.00034,0,0,0,0,0.00142
+27,3,main,visible,2026-12-14T14:55:42.247Z,2.543,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,167,97024,1687,,,98878,false,0,0.00009,0.0032,0.00028,0,0,0.00357
+27,4,main,visible,2026-12-14T14:55:44.024Z,1.777,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,135,98816,907,,,99858,false,0,0.00007,0.00326,0.00015,0,0,0.00348
+27,5,main,visible,2026-12-14T14:55:45.626Z,1.602,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,187,99840,264,,,100291,false,0,0.0001,0.00329,0.00004,0,0,0.00344
+27,6,main,visible,2026-12-14T14:55:48.464Z,2.838,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,5176,100096,320,,,105592,false,0,0.00285,0.0033,0.00005,0,0,0.0062
+27,14,classifier,visible,2026-12-14T14:56:34.537Z,,positai,Posit AI Pass,claude-haiku-5-5,,462,172,3084,2906,2906,0,6624,false,0.00005,0.00009,0.00003,0,0.0004,0,0.00058
+27,15,classifier,visible,2026-12-14T14:56:34.538Z,,positai,Posit AI Pass,claude-haiku-5-5,,545,135,3084,2906,2906,0,6670,false,0.00006,0.00007,0.00003,0,0.0004,0,0.00057
+27,16,classifier,visible,2026-12-14T14:56:34.539Z,,positai,Posit AI Pass,claude-haiku-5-5,,305,145,3084,2906,2906,0,6440,false,0.00003,0.00008,0.00003,0,0.0004,0,0.00055
+27,17,classifier,visible,2026-12-14T14:56:34.541Z,,positai,Posit AI Pass,claude-haiku-5-5,,147,127,3084,2906,2906,0,6264,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00052
+27,7,main,visible,2026-12-14T14:56:36.460Z,1.919,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,997,100352,5332,,,106681,false,0,0.00055,0.00331,0.00088,0,0,0.00474
+27,18,classifier,visible,2026-12-14T14:56:42.699Z,,positai,Posit AI Pass,claude-haiku-5-5,,608,128,5990,0,0,0,6726,false,0.00007,0.00007,0.00007,0,0,0,0.0002
+27,19,classifier,visible,2026-12-14T14:56:42.701Z,,positai,Posit AI Pass,claude-haiku-5-5,,371,228,5990,0,0,0,6589,false,0.00004,0.00013,0.00007,0,0,0,0.00023
+27,8,main,visible,2026-12-14T14:56:44.450Z,1.749,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,733,106496,259,,,107488,false,0,0.0004,0.00351,0.00004,0,0,0.00396
+27,20,classifier,visible,2026-12-14T14:56:50.427Z,,positai,Posit AI Pass,claude-haiku-5-5,,229,147,5990,0,0,0,6366,false,0.00003,0.00008,0.00007,0,0,0,0.00017
+27,9,main,visible,2026-12-14T14:56:51.761Z,1.334,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,222,107264,354,,,107840,false,0,0.00012,0.00354,0.00006,0,0,0.00372
+27,10,main,visible,2026-12-14T14:56:57.029Z,5.268,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,112,107776,147,,,108035,false,0,0.00006,0.00356,0.00002,0,0,0.00364
+27,11,main,visible,2026-12-14T14:56:58.243Z,1.214,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,193,107776,580,,,108549,false,0,0.00011,0.00356,0.0001,0,0,0.00376
+27,21,classifier,visible,2026-12-14T14:57:00.290Z,,positai,Posit AI Pass,claude-haiku-5-5,,140,123,5990,0,0,0,6253,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+27,12,main,visible,2026-12-14T14:57:04.220Z,3.93,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,34,108544,144,,,108722,false,0,0.00002,0.00358,0.00002,0,0,0.00362
+28,1,main,visible,2026-12-14T14:58:41.216Z,96.996,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,233,108544,451,,,109228,false,0,0.00013,0.00358,0.00007,0,0,0.00378
+28,2,main,visible,2026-12-14T14:58:44.164Z,2.948,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,376,109056,453,,,109885,false,0,0.00021,0.0036,0.00007,0,0,0.00388
+28,3,main,visible,2026-12-14T14:58:47.432Z,3.268,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,556,109824,85,,,110465,false,0,0.00031,0.00362,0.00001,0,0,0.00394
+29,1,main,visible,2026-12-14T15:11:31.374Z,763.942,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2527,0,110938,,,113465,false,0,0.00139,0,0.0183,0,0,0.01969
+29,5,classifier,visible,2026-12-14T15:11:57.641Z,,positai,Posit AI Pass,claude-haiku-5-5,,173,130,3084,2890,2890,0,6277,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00052
+29,2,main,visible,2026-12-14T15:11:58.726Z,1.085,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2212,113408,3322,,,118942,false,0,0.00122,0.00374,0.00055,0,0,0.00551
+29,6,classifier,visible,2026-12-14T15:12:17.472Z,,positai,Posit AI Pass,claude-haiku-5-5,,165,114,5974,13,13,0,6266,false,0.00002,0.00006,0.00007,0,0,0,0.00015
+29,7,classifier,visible,2026-12-14T15:12:17.473Z,,positai,Posit AI Pass,claude-haiku-5-5,,214,182,5974,13,13,0,6383,false,0.00002,0.0001,0.00007,0,0,0,0.00019
+29,3,main,visible,2026-12-14T15:12:19.314Z,1.841,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1234,118784,1321,,,121339,false,0,0.00068,0.00392,0.00022,0,0,0.00482
+29,4,main,visible,2026-12-14T15:12:35.439Z,16.125,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,771,121088,1567,,,123426,false,0,0.00042,0.004,0.00026,0,0,0.00468
+30,1,main,visible,2026-12-14T15:12:42.971Z,7.532,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,3282,123392,150,,,126824,false,0,0.00181,0.00407,0.00002,0,0,0.0059
+30,2,main,visible,2026-12-14T15:13:09.301Z,26.33,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1631,126720,180,,,128531,false,0,0.0009,0.00418,0.00003,0,0,0.00511
+30,15,classifier,visible,2026-12-14T15:13:27.324Z,,positai,Posit AI Pass,claude-haiku-5-5,,382,118,3084,2903,2903,0,6487,false,0.00004,0.00006,0.00003,0,0.0004,0,0.00054
+30,3,main,visible,2026-12-14T15:13:28.455Z,1.131,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,565,128512,76,,,129153,false,0,0.00031,0.00424,0.00001,0,0,0.00456
+30,16,classifier,visible,2026-12-14T15:13:35.426Z,,positai,Posit AI Pass,claude-haiku-5-5,,231,126,5987,0,0,0,6344,false,0.00003,0.00007,0.00007,0,0,0,0.00016
+30,4,main,visible,2026-12-14T15:13:36.486Z,1.06,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,839,129024,829,,,130692,false,0,0.00046,0.00426,0.00014,0,0,0.00486
+30,17,classifier,visible,2026-12-14T15:13:44.472Z,,positai,Posit AI Pass,claude-haiku-5-5,,341,123,5987,0,0,0,6451,false,0.00004,0.00007,0.00007,0,0,0,0.00017
+30,5,main,visible,2026-12-14T15:13:45.490Z,1.018,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1069,130560,547,,,132176,false,0,0.00059,0.00431,0.00009,0,0,0.00499
+30,18,classifier,visible,2026-12-14T15:13:57.042Z,,positai,Posit AI Pass,claude-haiku-5-5,,442,120,5987,0,0,0,6549,false,0.00005,0.00007,0.00007,0,0,0,0.00018
+30,6,main,visible,2026-12-14T15:13:58.002Z,0.96,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1080,132096,394,,,133570,false,0,0.00059,0.00436,0.00007,0,0,0.00502
+30,19,classifier,visible,2026-12-14T15:14:08.308Z,,positai,Posit AI Pass,claude-haiku-5-5,,329,119,5987,0,0,0,6435,false,0.00004,0.00007,0.00007,0,0,0,0.00017
+30,7,main,visible,2026-12-14T15:14:09.490Z,1.182,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1089,133376,261,,,134726,false,0,0.0006,0.0044,0.00004,0,0,0.00504
+30,20,classifier,visible,2026-12-14T15:14:20.520Z,,positai,Posit AI Pass,claude-haiku-5-5,,215,122,5987,0,0,0,6324,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+30,8,main,visible,2026-12-14T15:14:21.577Z,1.057,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1745,134656,416,,,136817,false,0,0.00096,0.00444,0.00007,0,0,0.00547
+30,21,classifier,visible,2026-12-14T15:14:37.812Z,,positai,Posit AI Pass,claude-haiku-5-5,,391,155,5987,0,0,0,6533,false,0.00004,0.00009,0.00007,0,0,0,0.00019
+30,9,main,visible,2026-12-14T15:14:39.216Z,1.404,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,3254,136704,473,,,140431,false,0,0.00179,0.00451,0.00008,0,0,0.00638
+30,22,classifier,visible,2026-12-14T15:15:02.366Z,,positai,Posit AI Pass,claude-haiku-5-5,,524,115,5987,0,0,0,6626,false,0.00006,0.00006,0.00007,0,0,0,0.00019
+30,23,classifier,visible,2026-12-14T15:15:02.368Z,,positai,Posit AI Pass,claude-haiku-5-5,,374,179,5987,0,0,0,6540,false,0.00004,0.0001,0.00007,0,0,0,0.00021
+30,24,classifier,visible,2026-12-14T15:15:02.369Z,,positai,Posit AI Pass,claude-haiku-5-5,,369,134,5987,0,0,0,6490,false,0.00004,0.00007,0.00007,0,0,0,0.00018
+30,10,main,visible,2026-12-14T15:15:03.898Z,1.529,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,615,136960,3573,,,141148,false,0,0.00034,0.00452,0.00059,0,0,0.00545
+30,25,classifier,visible,2026-12-14T15:15:08.745Z,,positai,Posit AI Pass,claude-haiku-5-5,,522,198,5987,0,0,0,6707,false,0.00006,0.00011,0.00007,0,0,0,0.00023
+30,11,main,visible,2026-12-14T15:15:10.237Z,1.492,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,156,139264,1910,,,141330,false,0,0.00009,0.0046,0.00032,0,0,0.005
+30,12,main,visible,2026-12-14T15:15:14.693Z,4.456,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,108,141312,101,,,141521,false,0,0.00006,0.00466,0.00002,0,0,0.00474
+30,13,main,visible,2026-12-14T15:15:15.854Z,1.161,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,119,141312,364,,,141795,false,0,0.00007,0.00466,0.00006,0,0,0.00479
+30,26,classifier,visible,2026-12-14T15:15:17.059Z,,positai,Posit AI Pass,claude-haiku-5-5,,147,119,5987,0,0,0,6253,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+30,14,main,visible,2026-12-14T15:15:21.046Z,3.987,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,38,141568,371,,,141977,false,0,0.00002,0.00467,0.00006,0,0,0.00475
+31,1,main,visible,2026-12-14T15:17:20.082Z,119.036,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,239,141824,435,,,142498,false,0,0.00013,0.00468,0.00007,0,0,0.00488
+31,2,main,visible,2026-12-14T15:17:23.325Z,3.243,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,133,142336,277,,,142746,false,0,0.00007,0.0047,0.00005,0,0,0.00482
+31,3,main,visible,2026-12-14T15:17:24.995Z,1.67,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,391,142592,173,,,143156,false,0,0.00022,0.00471,0.00003,0,0,0.00495
+31,4,main,visible,2026-12-14T15:17:28.761Z,3.766,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,338,143104,925,,,144367,false,0,0.00019,0.00472,0.00015,0,0,0.00506
+31,5,main,visible,2026-12-14T15:17:32.073Z,3.312,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,475,144128,263,,,144866,false,0,0.00026,0.00476,0.00004,0,0,0.00506
+32,1,main,visible,2026-12-14T15:34:31.999Z,1019.926,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2096,0,145207,,,147303,false,0,0.00115,0,0.02396,0,0,0.02511
+32,2,main,visible,2026-12-14T15:34:54.990Z,22.991,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,938,147200,286,,,148424,false,0,0.00052,0.00486,0.00005,0,0,0.00542
+32,7,classifier,visible,2026-12-14T15:35:01.508Z,,positai,Posit AI Pass,claude-haiku-5-5,,515,132,3084,2908,2908,0,6639,false,0.00006,0.00007,0.00003,0,0.0004,0,0.00056
+32,8,classifier,visible,2026-12-14T15:35:01.510Z,,positai,Posit AI Pass,claude-haiku-5-5,,277,118,3084,2908,2908,0,6387,false,0.00003,0.00006,0.00003,0,0.0004,0,0.00053
+32,3,main,visible,2026-12-14T15:35:02.948Z,1.438,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,182,148224,307,,,148713,false,0,0.0001,0.00489,0.00005,0,0,0.00504
+32,4,main,visible,2026-12-14T15:35:05.317Z,2.369,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,99,148480,262,,,148841,false,0,0.00005,0.0049,0.00004,0,0,0.005
+32,9,classifier,visible,2026-12-14T15:35:06.581Z,,positai,Posit AI Pass,claude-haiku-5-5,,175,131,5992,0,0,0,6298,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+32,5,main,visible,2026-12-14T15:35:08.156Z,1.575,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,86,148736,129,,,148951,false,0,0.00005,0.00491,0.00002,0,0,0.00498
+32,10,classifier,visible,2026-12-14T15:35:09.353Z,,positai,Posit AI Pass,claude-haiku-5-5,,149,119,5992,0,0,0,6260,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+32,6,main,visible,2026-12-14T15:35:13.359Z,4.006,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,256,148736,357,,,149349,false,0,0.00014,0.00491,0.00006,0,0,0.00511
+33,1,main,visible,2026-12-14T15:36:19.834Z,66.475,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,710,149248,230,,,150188,false,0,0.00039,0.00493,0.00004,0,0,0.00535
+33,3,classifier,visible,2026-12-14T15:36:26.952Z,,positai,Posit AI Pass,claude-haiku-5-5,,193,136,3084,2909,2909,0,6322,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00053
+33,2,main,visible,2026-12-14T15:36:27.997Z,1.045,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,404,150016,226,,,150646,false,0,0.00022,0.00495,0.00004,0,0,0.00521
+34,1,main,visible,2026-12-14T15:37:06.315Z,38.318,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,155,150528,357,,,151040,false,0,0.00009,0.00497,0.00006,0,0,0.00511
+34,2,main,visible,2026-12-14T15:37:14.814Z,8.499,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,134,150784,297,,,151215,false,0,0.00007,0.00498,0.00005,0,0,0.0051
+34,3,main,visible,2026-12-14T15:37:17.515Z,2.701,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,223,151040,299,,,151562,false,0,0.00012,0.00498,0.00005,0,0,0.00516
+34,4,main,visible,2026-12-14T15:37:26.016Z,8.501,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,219,151552,74,,,151845,false,0,0.00012,0.005,0.00001,0,0,0.00513
+34,8,classifier,visible,2026-12-14T15:37:28.692Z,,positai,Posit AI Pass,claude-haiku-5-5,,132,127,3084,2957,2957,0,6300,false,0.00001,0.00007,0.00003,0,0.00041,0,0.00052
+34,5,main,visible,2026-12-14T15:37:55.610Z,26.918,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,212,151808,41,,,152061,false,0,0.00012,0.00501,0.00001,0,0,0.00513
+34,6,main,visible,2026-12-14T15:37:58.063Z,2.453,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,213,151808,358,,,152379,false,0,0.00012,0.00501,0.00006,0,0,0.00519
+34,7,main,visible,2026-12-14T15:38:00.623Z,2.56,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,169,152320,98,,,152587,false,0,0.00009,0.00503,0.00002,0,0,0.00514
+35,1,main,visible,2026-12-14T15:45:55.015Z,474.392,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1663,0,152882,,,154545,false,0,0.00091,0,0.02523,0,0,0.02614
+35,18,webfetch,visible,2026-12-14T15:46:12.467Z,17.452,positai,Posit AI Pass,claude-haiku-5-5,,12820,669,0,0,0,0,13489,false,0.00141,0.00037,0,0,0,0,0.00178
+35,2,main,visible,2026-12-14T15:46:15.507Z,3.04,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2021,154368,792,,,157181,false,0,0.00111,0.00509,0.00013,0,0,0.00634
+35,19,webfetch,visible,2026-12-14T15:46:31.815Z,16.308,positai,Posit AI Pass,claude-haiku-5-5,,12818,596,0,0,0,0,13414,false,0.00141,0.00033,0,0,0,0,0.00174
+35,3,main,visible,2026-12-14T15:46:35.607Z,3.792,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1684,155136,3682,,,160502,false,0,0.00093,0.00512,0.00061,0,0,0.00665
+35,4,main,visible,2026-12-14T15:46:47.369Z,11.762,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2933,160256,1082,,,164271,false,0,0.00161,0.00529,0.00018,0,0,0.00708
+35,20,classifier,visible,2026-12-14T15:47:02.490Z,,positai,Posit AI Pass,claude-haiku-5-5,,323,147,3084,2894,2894,0,6448,false,0.00004,0.00008,0.00003,0,0.0004,0,0.00055
+35,21,classifier,visible,2026-12-14T15:47:02.491Z,,positai,Posit AI Pass,claude-haiku-5-5,,494,344,3084,2894,2894,0,6816,false,0.00005,0.00019,0.00003,0,0.0004,0,0.00068
+35,5,main,visible,2026-12-14T15:47:05.596Z,3.105,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,53,161280,3131,,,164464,false,0,0.00003,0.00532,0.00052,0,0,0.00587
+35,6,main,visible,2026-12-14T15:47:07.247Z,1.651,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,237,163584,1722,,,165543,false,0,0.00013,0.0054,0.00028,0,0,0.00581
+35,22,classifier,visible,2026-12-14T15:47:09.112Z,,positai,Posit AI Pass,claude-haiku-5-5,,187,132,3084,2974,2974,0,6377,false,0.00002,0.00007,0.00003,0,0.00041,0,0.00054
+35,7,main,visible,2026-12-14T15:47:40.157Z,31.045,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,162,165376,412,,,165950,false,0,0.00009,0.00546,0.00007,0,0,0.00561
+35,8,main,visible,2026-12-14T15:47:42.098Z,1.941,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,218,165888,146,,,166252,false,0,0.00012,0.00547,0.00002,0,0,0.00562
+35,9,main,visible,2026-12-14T15:47:44.644Z,2.546,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,440,166144,205,,,166789,false,0,0.00024,0.00548,0.00003,0,0,0.00576
+35,10,main,visible,2026-12-14T15:47:48.374Z,3.73,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,136,166656,223,,,167015,false,0,0.00007,0.0055,0.00004,0,0,0.00561
+35,23,classifier,visible,2026-12-14T15:47:50.476Z,,positai,Posit AI Pass,claude-haiku-5-5,,79,120,3084,2957,2957,0,6240,false,0.00001,0.00007,0.00003,0,0.00041,0,0.00052
+35,24,subagent,visible,2026-12-14T15:47:51.456Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,6,1222,2967,2967,2967,0,7162,false,0,0.00067,0.00003,0,0.00041,0,0.00111
+35,11,main,visible,2026-12-14T15:47:58.260Z,6.804,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,208,166912,1026,,,168146,false,0,0.00011,0.00551,0.00017,0,0,0.00579
+35,12,main,visible,2026-12-14T15:48:00.145Z,1.885,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,53,167936,233,,,168222,false,0,0.00003,0.00554,0.00004,0,0,0.00561
+35,13,main,visible,2026-12-14T15:48:08.482Z,8.337,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,29,168192,42,,,168263,false,0,0.00002,0.00555,0.00001,0,0,0.00557
+35,14,main,visible,2026-12-14T15:48:09.667Z,1.185,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,270,168192,149,,,168611,false,0,0.00015,0.00555,0.00002,0,0,0.00572
+35,15,main,visible,2026-12-14T15:48:12.209Z,2.542,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,330,168448,205,,,168983,false,0,0.00018,0.00556,0.00003,0,0,0.00577
+35,16,main,visible,2026-12-14T15:48:14.977Z,2.768,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,369,168960,62,,,169391,false,0,0.0002,0.00558,0.00001,0,0,0.00579
+35,17,main,visible,2026-12-14T15:48:18.851Z,3.874,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,506,169216,199,,,169921,false,0,0.00028,0.00558,0.00003,0,0,0.0059
+36,1,main,visible,2026-12-14T15:48:23.503Z,4.652,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,281,0,170503,,,170784,false,0,0.00015,0,0.02813,0,0,0.02829
+37,1,main,visible,2026-12-14T16:06:01.447Z,1057.944,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,384,0,170930,,,171314,false,0,0.00021,0,0.0282,0,0,0.02841
+38,1,main,visible,2026-12-14T16:08:57.232Z,175.785,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2233,171264,225,,,173722,false,0,0.00123,0.00565,0.00004,0,0,0.00692
+38,2,main,visible,2026-12-14T16:09:24.093Z,26.861,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1338,173568,686,,,175592,false,0,0.00074,0.00573,0.00011,0,0,0.00658
+38,3,main,visible,2026-12-14T16:09:37.184Z,13.091,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,3841,175360,535,,,179736,false,0,0.00211,0.00579,0.00009,0,0,0.00799
+38,4,main,visible,2026-12-14T16:10:05.048Z,27.864,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,46,175872,3888,,,179806,false,0,0.00003,0.0058,0.00064,0,0,0.00647
+38,5,main,visible,2026-12-14T16:10:06.358Z,1.31,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1318,178176,2447,,,181941,false,0,0.00072,0.00588,0.0004,0,0,0.00701
+38,15,classifier,visible,2026-12-14T16:10:16.210Z,,positai,Posit AI Pass,claude-haiku-5-5,,171,433,3084,2897,2897,0,6585,false,0.00002,0.00024,0.00003,0,0.0004,0,0.00069
+38,6,main,visible,2026-12-14T16:10:19.417Z,3.207,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,179,181760,285,,,182224,false,0,0.0001,0.006,0.00005,0,0,0.00614
+38,7,main,visible,2026-12-14T16:10:21.771Z,2.354,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,209,182016,218,,,182443,false,0,0.00011,0.00601,0.00004,0,0,0.00616
+38,16,classifier,visible,2026-12-14T16:10:24.239Z,,positai,Posit AI Pass,claude-haiku-5-5,,233,135,5981,0,0,0,6349,false,0.00003,0.00007,0.00007,0,0,0,0.00017
+38,8,main,visible,2026-12-14T16:10:25.511Z,1.272,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,44,182272,209,,,182525,false,0,0.00002,0.00601,0.00003,0,0,0.00607
+38,9,main,visible,2026-12-14T16:10:26.771Z,1.26,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,41,182272,1073,,,183386,false,0,0.00002,0.00601,0.00018,0,0,0.00621
+38,10,main,visible,2026-12-14T16:10:27.494Z,0.723,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,227,183296,249,,,183772,false,0,0.00012,0.00605,0.00004,0,0,0.00621
+38,11,main,visible,2026-12-14T16:10:36.962Z,9.468,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,156,183552,269,,,183977,false,0,0.00009,0.00606,0.00004,0,0,0.00619
+38,12,main,visible,2026-12-14T16:10:39.784Z,2.822,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,69,183808,180,,,184057,false,0,0.00004,0.00607,0.00003,0,0,0.00613
+38,17,classifier,visible,2026-12-14T16:10:40.669Z,,positai,Posit AI Pass,claude-haiku-5-5,,134,119,5981,0,0,0,6234,false,0.00001,0.00007,0.00007,0,0,0,0.00015
+38,13,main,visible,2026-12-14T16:10:41.597Z,0.928,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,341,183808,386,,,184535,false,0,0.00019,0.00607,0.00006,0,0,0.00632
+38,14,main,visible,2026-12-14T16:10:44.317Z,2.72,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,539,184320,239,,,185098,false,0,0.0003,0.00608,0.00004,0,0,0.00642
+39,1,main,visible,2026-12-14T16:23:05.509Z,741.192,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1908,0,185398,,,187306,false,0,0.00105,0,0.03059,0,0,0.03164
+39,2,main,visible,2026-12-14T16:23:27.940Z,22.431,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,594,187136,370,,,188100,false,0,0.00033,0.00618,0.00006,0,0,0.00656
+39,5,classifier,visible,2026-12-14T16:23:31.639Z,,positai,Posit AI Pass,claude-haiku-5-5,,419,126,3084,2913,2913,0,6542,false,0.00005,0.00007,0.00003,0,0.0004,0,0.00055
+39,6,classifier,visible,2026-12-14T16:23:31.641Z,,positai,Posit AI Pass,claude-haiku-5-5,,354,134,3084,2913,2913,0,6485,false,0.00004,0.00007,0.00003,0,0.0004,0,0.00055
+39,7,classifier,visible,2026-12-14T16:23:31.643Z,,positai,Posit AI Pass,claude-haiku-5-5,,148,119,3084,2913,2913,0,6264,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00052
+39,3,main,visible,2026-12-14T16:23:33.116Z,1.473,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,86,187904,266,,,188256,false,0,0.00005,0.0062,0.00004,0,0,0.00629
+39,8,classifier,visible,2026-12-14T16:23:34.076Z,,positai,Posit AI Pass,claude-haiku-5-5,,147,126,5997,0,0,0,6270,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+39,4,main,visible,2026-12-14T16:23:38.165Z,4.089,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,144,188160,238,,,188542,false,0,0.00008,0.00621,0.00004,0,0,0.00633
+40,1,main,visible,2026-12-14T16:23:46.012Z,7.847,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,206,188416,261,,,188883,false,0,0.00011,0.00622,0.00004,0,0,0.00637
+41,1,main,visible,2026-12-14T16:25:18.410Z,92.398,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,620,188672,309,,,189601,false,0,0.00034,0.00623,0.00005,0,0,0.00662
+41,2,main,visible,2026-12-14T16:25:24.393Z,5.983,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1212,189440,2532,,,193184,false,0,0.00067,0.00625,0.00042,0,0,0.00734
+41,3,main,visible,2026-12-14T16:25:32.927Z,8.534,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,352,193024,250,,,193626,false,0,0.00019,0.00637,0.00004,0,0,0.0066
+42,1,main,visible,2026-12-14T16:25:36.294Z,3.367,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,213,0,194164,,,194377,false,0,0.00012,0,0.03204,0,0,0.03215
+42,11,classifier,visible,2026-12-14T16:25:43.794Z,,positai,Posit AI Pass,claude-haiku-5-5,,219,113,3084,2925,2925,0,6341,false,0.00002,0.00006,0.00003,0,0.0004,0,0.00052
+42,2,main,visible,2026-12-14T16:25:45.282Z,1.488,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1742,194304,221,,,196267,false,0,0.00096,0.00641,0.00004,0,0,0.00741
+42,3,main,visible,2026-12-14T16:26:00.457Z,15.175,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1709,196096,245,,,198050,false,0,0.00094,0.00647,0.00004,0,0,0.00745
+42,12,classifier,visible,2026-12-14T16:26:14.697Z,,positai,Posit AI Pass,claude-haiku-5-5,,139,135,6009,13,13,0,6296,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+42,4,main,visible,2026-12-14T16:26:15.788Z,1.091,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,117,197888,187,,,198192,false,0,0.00006,0.00653,0.00003,0,0,0.00663
+42,5,main,visible,2026-12-14T16:26:32.012Z,16.224,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2461,198144,160,,,200765,false,0,0.00135,0.00654,0.00003,0,0,0.00792
+42,6,main,visible,2026-12-14T16:26:52.167Z,20.155,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,232,200704,222,,,201158,false,0,0.00013,0.00662,0.00004,0,0,0.00679
+42,13,classifier,visible,2026-12-14T16:26:54.158Z,,positai,Posit AI Pass,claude-haiku-5-5,,142,127,6022,0,0,0,6291,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+42,14,classifier,visible,2026-12-14T16:26:54.159Z,,positai,Posit AI Pass,claude-haiku-5-5,,139,123,6022,0,0,0,6284,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+42,7,main,visible,2026-12-14T16:26:55.451Z,1.292,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,95,200960,275,,,201330,false,0,0.00005,0.00663,0.00005,0,0,0.00673
+42,15,classifier,visible,2026-12-14T16:26:58.269Z,,positai,Posit AI Pass,claude-haiku-5-5,,178,124,6022,0,0,0,6324,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+42,8,main,visible,2026-12-14T16:26:59.267Z,0.998,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,85,201216,138,,,201439,false,0,0.00005,0.00664,0.00002,0,0,0.00671
+42,16,classifier,visible,2026-12-14T16:27:00.356Z,,positai,Posit AI Pass,claude-haiku-5-5,,142,125,6022,0,0,0,6289,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+42,9,main,visible,2026-12-14T16:27:04.324Z,3.968,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,396,201216,367,,,201979,false,0,0.00022,0.00664,0.00006,0,0,0.00692
+42,10,main,visible,2026-12-14T16:27:07.989Z,3.665,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,58,201728,275,,,202061,false,0,0.00003,0.00666,0.00005,0,0,0.00673
+43,1,main,visible,2026-12-14T16:28:49.459Z,101.47,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,109,10496,191946,,,202551,false,0,0.00006,0.00035,0.03167,0,0,0.03208
+43,2,main,visible,2026-12-14T16:28:55.609Z,6.15,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,160,202496,171,,,202827,false,0,0.00009,0.00668,0.00003,0,0,0.0068
+43,4,classifier,visible,2026-12-14T16:28:57.312Z,,positai,Posit AI Pass,claude-haiku-5-5,,155,131,3084,2892,2892,0,6262,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00052
+43,3,main,visible,2026-12-14T16:29:01.378Z,4.066,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,20,202752,213,,,202985,false,0,0.00001,0.00669,0.00004,0,0,0.00674
+44,1,main,visible,2026-12-14T16:31:08.629Z,127.251,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,150,202752,514,,,203416,false,0,0.00008,0.00669,0.00008,0,0,0.00686
+44,2,main,visible,2026-12-14T16:31:11.932Z,3.303,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,726,203264,310,,,204300,false,0,0.0004,0.00671,0.00005,0,0,0.00716
+44,3,main,visible,2026-12-14T16:31:18.669Z,6.737,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,627,204288,119,,,205034,false,0,0.00034,0.00674,0.00002,0,0,0.00711
+44,4,main,visible,2026-12-14T16:31:24.601Z,5.932,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,481,204800,260,,,205541,false,0,0.00026,0.00676,0.00004,0,0,0.00707
+45,1,main,visible,2026-12-14T16:34:07.572Z,162.971,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,961,205312,384,,,206657,false,0,0.00053,0.00678,0.00006,0,0,0.00737
+45,5,classifier,visible,2026-12-14T16:34:17.456Z,,positai,Posit AI Pass,claude-haiku-5-5,,297,133,3084,2926,2926,0,6440,false,0.00003,0.00007,0.00003,0,0.0004,0,0.00054
+45,2,main,visible,2026-12-14T16:34:18.924Z,1.468,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,804,206592,342,,,207738,false,0,0.00044,0.00682,0.00006,0,0,0.00732
+45,6,classifier,visible,2026-12-14T16:34:26.717Z,,positai,Posit AI Pass,claude-haiku-5-5,,366,127,6010,13,13,0,6516,false,0.00004,0.00007,0.00007,0,0,0,0.00018
+45,3,main,visible,2026-12-14T16:34:27.652Z,0.935,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,84,207616,146,,,207846,false,0,0.00005,0.00685,0.00002,0,0,0.00692
+45,7,classifier,visible,2026-12-14T16:34:28.579Z,,positai,Posit AI Pass,claude-haiku-5-5,,141,119,6023,0,0,0,6283,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+45,4,main,visible,2026-12-14T16:34:32.512Z,3.933,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,158,207616,373,,,208147,false,0,0.00009,0.00685,0.00006,0,0,0.007
+46,1,main,visible,2026-12-14T16:36:24.129Z,111.617,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,113,208128,292,,,208533,false,0,0.00006,0.00687,0.00005,0,0,0.00698
+46,3,classifier,visible,2026-12-14T16:36:25.882Z,,positai,Posit AI Pass,claude-haiku-5-5,,202,119,3084,2632,2632,0,6037,false,0.00002,0.00007,0.00003,0,0.00036,0,0.00048
+46,2,main,visible,2026-12-14T16:36:27.128Z,1.246,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,200,208384,307,,,208891,false,0,0.00011,0.00688,0.00005,0,0,0.00704
+47,1,main,visible,2026-12-14T16:41:48.080Z,320.952,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1751,208640,434,,,210825,false,0,0.00096,0.00689,0.00007,0,0,0.00792
+47,26,classifier,visible,2026-12-14T16:42:06.093Z,,positai,Posit AI Pass,claude-haiku-5-5,,232,144,3084,2979,2979,0,6439,false,0.00003,0.00008,0.00003,0,0.00041,0,0.00055
+47,2,main,visible,2026-12-14T16:42:07.687Z,1.594,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,209,210688,250,,,211147,false,0,0.00011,0.00695,0.00004,0,0,0.00711
+47,27,classifier,visible,2026-12-14T16:42:11.018Z,,positai,Posit AI Pass,claude-haiku-5-5,,251,123,5716,255,255,0,6345,false,0.00003,0.00007,0.00006,0,0.00004,0,0.00019
+47,3,main,visible,2026-12-14T16:42:12.053Z,1.035,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,431,210944,477,,,211852,false,0,0.00024,0.00696,0.00008,0,0,0.00728
+47,28,classifier,visible,2026-12-14T16:42:16.770Z,,positai,Posit AI Pass,claude-haiku-5-5,,176,131,5971,0,0,0,6278,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+47,4,main,visible,2026-12-14T16:42:18.043Z,1.273,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,264,211712,5768,,,217744,false,0,0.00015,0.00699,0.00095,0,0,0.00808
+47,5,main,visible,2026-12-14T16:42:20.959Z,2.916,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,40,217600,210,,,217850,false,0,0.00002,0.00718,0.00003,0,0,0.00724
+47,6,main,visible,2026-12-14T16:42:21.703Z,0.744,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,144,217600,572,,,218316,false,0,0.00008,0.00718,0.00009,0,0,0.00735
+47,7,main,visible,2026-12-14T16:42:25.059Z,3.356,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,75,218112,278,,,218465,false,0,0.00004,0.0072,0.00005,0,0,0.00728
+47,8,main,visible,2026-12-14T16:42:26.101Z,1.042,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,84,218368,149,,,218601,false,0,0.00005,0.00721,0.00002,0,0,0.00728
+47,9,main,visible,2026-12-14T16:42:27.239Z,1.138,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,45,218368,515,,,218928,false,0,0.00002,0.00721,0.00008,0,0,0.00732
+47,10,main,visible,2026-12-14T16:42:28.002Z,0.763,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,177,218880,576,,,219633,false,0,0.0001,0.00722,0.0001,0,0,0.00742
+47,11,main,visible,2026-12-14T16:42:29.893Z,1.891,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,54,219392,383,,,219829,false,0,0.00003,0.00724,0.00006,0,0,0.00733
+47,12,main,visible,2026-12-14T16:42:30.972Z,1.079,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,71,219648,631,,,220350,false,0,0.00004,0.00725,0.0001,0,0,0.00739
+47,13,main,visible,2026-12-14T16:42:32.450Z,1.478,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,67,220160,238,,,220465,false,0,0.00004,0.00727,0.00004,0,0,0.00734
+47,14,main,visible,2026-12-14T16:42:33.514Z,1.064,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,40,220416,94,,,220550,false,0,0.00002,0.00727,0.00002,0,0,0.00731
+47,15,main,visible,2026-12-14T16:42:34.298Z,0.784,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,618,220416,950,,,221984,false,0,0.00034,0.00727,0.00016,0,0,0.00777
+47,16,main,visible,2026-12-14T16:42:42.462Z,8.164,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,40,221952,171,,,222163,false,0,0.00002,0.00732,0.00003,0,0,0.00737
+47,17,main,visible,2026-12-14T16:42:43.289Z,0.827,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,193,221952,569,,,222714,false,0,0.00011,0.00732,0.00009,0,0,0.00752
+47,18,main,visible,2026-12-14T16:42:46.094Z,2.805,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2273,222464,729,,,225466,false,0,0.00125,0.00734,0.00012,0,0,0.00871
+47,19,main,visible,2026-12-14T16:43:07.154Z,21.06,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,905,225280,340,,,226525,false,0,0.0005,0.00743,0.00006,0,0,0.00799
+47,29,classifier,visible,2026-12-14T16:43:13.649Z,,positai,Posit AI Pass,claude-haiku-5-5,,349,137,5971,13,13,0,6470,false,0.00004,0.00008,0.00007,0,0,0,0.00018
+47,20,main,visible,2026-12-14T16:43:14.862Z,1.213,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,132,226304,313,,,226749,false,0,0.00007,0.00747,0.00005,0,0,0.00759
+47,21,main,visible,2026-12-14T16:43:16.560Z,1.698,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,269,226560,1012,,,227841,false,0,0.00015,0.00748,0.00017,0,0,0.00779
+47,22,main,visible,2026-12-14T16:43:18.935Z,2.375,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,183,227584,326,,,228093,false,0,0.0001,0.00751,0.00005,0,0,0.00766
+47,23,main,visible,2026-12-14T16:43:20.652Z,1.717,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,189,227840,290,,,228319,false,0,0.0001,0.00752,0.00005,0,0,0.00767
+47,24,main,visible,2026-12-14T16:43:36.689Z,16.037,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,561,228096,331,,,228988,false,0,0.00031,0.00753,0.00005,0,0,0.00789
+47,25,main,visible,2026-12-14T16:43:42.434Z,5.745,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,347,228864,148,,,229359,false,0,0.00019,0.00755,0.00002,0,0,0.00777
+48,1,main,visible,2026-12-14T16:43:46.150Z,3.716,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2448,0,133799,,,136247,false,0,0.00135,0,0.02208,0,0,0.02342
+48,2,main,visible,2026-12-14T18:34:12.327Z,6626.177,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,0,0,0,0,0,-81765,false,0,0,0,0,0,0,0
+49,1,main,visible,2026-12-14T16:52:24.956Z,,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,38,0,16281,,,16319,false,0,0.00002,0,0.00269,0,0,0.00271
+49,2,main,visible,2026-12-14T16:52:26.053Z,1.097,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,180,12800,3607,,,16587,false,0,0.0001,0.00042,0.0006,0,0,0.00112
+49,20,classifier,visible,2026-12-14T16:52:27.950Z,,positai,Posit AI Pass,claude-haiku-5-5,,171,123,3084,2945,2945,0,6323,false,0.00002,0.00007,0.00003,0,0.0004,0,0.00053
+49,3,main,visible,2026-12-14T16:52:29.010Z,1.06,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,87,16384,281,,,16752,false,0,0.00005,0.00054,0.00005,0,0,0.00063
+49,4,main,visible,2026-12-14T16:52:29.905Z,0.895,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,414,16640,3403,,,20457,false,0,0.00023,0.00055,0.00056,0,0,0.00134
+49,5,main,visible,2026-12-14T16:52:37.604Z,7.699,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,338,20224,770,,,21332,false,0,0.00019,0.00067,0.00013,0,0,0.00098
+49,6,main,visible,2026-12-14T16:52:41.246Z,3.642,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,307,21248,1077,,,22632,false,0,0.00017,0.0007,0.00018,0,0,0.00105
+49,7,main,visible,2026-12-14T16:52:45.298Z,4.052,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1765,22528,1456,,,25749,false,0,0.00097,0.00074,0.00024,0,0,0.00195
+49,8,main,visible,2026-12-14T16:53:04.267Z,18.969,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,87,25600,1473,,,27160,false,0,0.00005,0.00084,0.00024,0,0,0.00114
+49,9,main,visible,2026-12-14T16:53:05.514Z,1.247,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2041,27136,270,,,29447,false,0,0.00112,0.0009,0.00004,0,0,0.00206
+49,10,main,visible,2026-12-14T16:53:24.468Z,18.954,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1877,29440,895,,,32212,false,0,0.00103,0.00097,0.00015,0,0,0.00215
+49,11,main,visible,2026-12-14T16:53:42.686Z,18.218,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,393,32000,240,,,32633,false,0,0.00022,0.00106,0.00004,0,0,0.00131
+49,12,main,visible,2026-12-14T16:53:45.568Z,2.882,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,219,32000,661,,,32880,false,0,0.00012,0.00106,0.00011,0,0,0.00129
+49,21,classifier,visible,2026-12-14T16:53:47.861Z,,positai,Posit AI Pass,claude-haiku-5-5,,391,138,6029,0,0,0,6558,false,0.00004,0.00008,0.00007,0,0,0,0.00019
+49,13,main,visible,2026-12-14T16:53:48.858Z,0.997,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,517,32256,648,,,33421,false,0,0.00028,0.00106,0.00011,0,0,0.00146
+49,14,main,visible,2026-12-14T16:53:53.627Z,4.769,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,33,32512,948,,,33493,false,0,0.00002,0.00107,0.00016,0,0,0.00125
+49,15,main,visible,2026-12-14T16:53:55.211Z,1.584,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,216,32768,1477,,,34461,false,0,0.00012,0.00108,0.00024,0,0,0.00144
+49,22,classifier,visible,2026-12-14T16:53:57.731Z,,positai,Posit AI Pass,claude-haiku-5-5,,161,128,6029,0,0,0,6318,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+49,16,main,visible,2026-12-14T16:54:28.697Z,30.966,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,163,34304,359,,,34826,false,0,0.00009,0.00113,0.00006,0,0,0.00128
+49,17,main,visible,2026-12-14T16:54:30.933Z,2.236,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,28,34816,159,,,35003,false,0,0.00002,0.00115,0.00003,0,0,0.00119
+49,18,main,visible,2026-12-14T16:54:31.629Z,0.696,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,65,34816,335,,,35216,false,0,0.00004,0.00115,0.00006,0,0,0.00124
+49,19,main,visible,2026-12-14T16:54:32.673Z,1.044,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,46,35072,292,,,35410,false,0,0.00003,0.00116,0.00005,0,0,0.00123
+50,1,main,visible,2026-12-14T16:54:38.968Z,6.295,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,196,35328,390,,,35914,false,0,0.00011,0.00117,0.00006,0,0,0.00134
+50,2,main,visible,2026-12-14T16:54:41.613Z,2.645,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,87,35840,129,,,36056,false,0,0.00005,0.00118,0.00002,0,0,0.00125
+50,3,main,visible,2026-12-14T16:54:42.691Z,1.078,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,127,35840,234,,,36201,false,0,0.00007,0.00118,0.00004,0,0,0.00129
+50,4,main,visible,2026-12-14T16:54:44.248Z,1.557,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,278,36096,689,,,37063,false,0,0.00015,0.00119,0.00011,0,0,0.00146
+50,5,main,visible,2026-12-14T16:54:48.167Z,3.919,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,505,36864,307,,,37676,false,0,0.00028,0.00122,0.00005,0,0,0.00154
+51,1,main,visible,2026-12-14T16:58:26.270Z,218.103,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,651,37632,229,,,38512,false,0,0.00036,0.00124,0.00004,0,0,0.00164
+51,15,classifier,visible,2026-12-14T16:58:33.066Z,,positai,Posit AI Pass,claude-haiku-5-5,,146,138,3084,2900,2900,0,6268,false,0.00002,0.00008,0.00003,0,0.0004,0,0.00052
+51,2,main,visible,2026-12-14T16:58:34.231Z,1.165,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1311,38400,1625,,,41336,false,0,0.00072,0.00127,0.00027,0,0,0.00226
+51,3,main,visible,2026-12-14T16:58:48.942Z,14.711,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,233,41216,483,,,41932,false,0,0.00013,0.00136,0.00008,0,0,0.00157
+51,4,main,visible,2026-12-14T16:58:51.861Z,2.919,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,558,41728,713,,,42999,false,0,0.00031,0.00138,0.00012,0,0,0.0018
+51,5,main,visible,2026-12-14T16:58:58.004Z,6.143,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,370,42752,417,,,43539,false,0,0.0002,0.00141,0.00007,0,0,0.00168
+51,6,main,visible,2026-12-14T16:59:01.734Z,3.73,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,781,43520,757,,,45058,false,0,0.00043,0.00144,0.00012,0,0,0.00199
+51,7,main,visible,2026-12-14T16:59:09.184Z,7.45,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1643,44800,616,,,47059,false,0,0.0009,0.00148,0.0001,0,0,0.00248
+51,8,main,visible,2026-12-14T16:59:26.283Z,17.099,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,347,46848,884,,,48079,false,0,0.00019,0.00155,0.00015,0,0,0.00188
+51,9,main,visible,2026-12-14T16:59:30.497Z,4.214,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1261,47872,760,,,49893,false,0,0.00069,0.00158,0.00013,0,0,0.0024
+51,16,classifier,visible,2026-12-14T16:59:42.998Z,,positai,Posit AI Pass,claude-haiku-5-5,,205,282,5984,13,13,0,6484,false,0.00002,0.00016,0.00007,0,0,0,0.00025
+51,10,main,visible,2026-12-14T16:59:44.871Z,1.873,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,810,49664,345,,,50819,false,0,0.00045,0.00164,0.00006,0,0,0.00214
+51,17,classifier,visible,2026-12-14T16:59:51.167Z,,positai,Posit AI Pass,claude-haiku-5-5,,212,386,5997,0,0,0,6595,false,0.00002,0.00021,0.00007,0,0,0,0.0003
+51,11,main,visible,2026-12-14T16:59:54.205Z,3.038,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,214,50688,158,,,51060,false,0,0.00012,0.00167,0.00003,0,0,0.00182
+51,12,main,visible,2026-12-14T16:59:56.918Z,2.713,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,195,50944,1728,,,52867,false,0,0.00011,0.00168,0.00029,0,0,0.00207
+51,13,main,visible,2026-12-14T16:59:58.964Z,2.046,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,241,52736,454,,,53431,false,0,0.00013,0.00174,0.00007,0,0,0.00195
+51,18,classifier,visible,2026-12-14T17:00:01.509Z,,positai,Posit AI Pass,claude-haiku-5-5,,179,122,5997,0,0,0,6298,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+51,14,main,visible,2026-12-14T17:00:05.515Z,4.006,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,458,53248,330,,,54036,false,0,0.00025,0.00176,0.00005,0,0,0.00206
+52,1,main,visible,2026-12-14T17:00:50.644Z,45.129,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,117,54016,265,,,54398,false,0,0.00006,0.00178,0.00004,0,0,0.00189
+52,6,classifier,visible,2026-12-14T17:00:55.250Z,,positai,Posit AI Pass,claude-haiku-5-5,,112,114,3084,2726,2726,0,6036,false,0.00001,0.00006,0.00003,0,0.00037,0,0.00048
+52,2,main,visible,2026-12-14T17:00:56.315Z,1.065,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,240,54272,130,,,54642,false,0,0.00013,0.00179,0.00002,0,0,0.00194
+52,3,main,visible,2026-12-14T17:00:59.683Z,3.368,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,199,54528,265,,,54992,false,0,0.00011,0.0018,0.00004,0,0,0.00195
+52,4,main,visible,2026-12-14T17:01:01.514Z,1.831,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,134,54784,240,,,55158,false,0,0.00007,0.00181,0.00004,0,0,0.00192
+52,5,main,visible,2026-12-14T17:01:03.492Z,1.978,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,355,55040,390,,,55785,false,0,0.0002,0.00182,0.00006,0,0,0.00208
+53,1,main,visible,2026-12-14T17:02:20.074Z,76.582,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,789,55552,378,,,56719,false,0,0.00043,0.00183,0.00006,0,0,0.00233
+53,2,main,visible,2026-12-14T17:02:28.588Z,8.514,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1937,56576,1055,,,59568,false,0,0.00107,0.00187,0.00017,0,0,0.00311
+53,3,main,visible,2026-12-14T17:02:48.213Z,19.625,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1524,59392,1030,,,61946,false,0,0.00084,0.00196,0.00017,0,0,0.00297
+53,8,classifier,visible,2026-12-14T17:03:09.800Z,,positai,Posit AI Pass,claude-haiku-5-5,,228,214,5810,191,191,0,6443,false,0.00003,0.00012,0.00006,0,0.00003,0,0.00023
+53,4,main,visible,2026-12-14T17:03:12.668Z,2.868,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2925,61696,458,,,65079,false,0,0.00161,0.00204,0.00008,0,0,0.00372
+53,9,classifier,visible,2026-12-14T17:03:39.228Z,,positai,Posit AI Pass,claude-haiku-5-5,,179,182,5810,258,258,0,6429,false,0.00002,0.0001,0.00006,0,0.00004,0,0.00022
+53,5,main,visible,2026-12-14T17:03:40.600Z,1.372,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2401,61952,4101,,,68454,false,0,0.00132,0.00204,0.00068,0,0,0.00404
+53,10,classifier,visible,2026-12-14T17:04:02.809Z,,positai,Posit AI Pass,claude-haiku-5-5,,212,139,5810,255,255,0,6416,false,0.00002,0.00008,0.00006,0,0.00004,0,0.0002
+53,6,main,visible,2026-12-14T17:04:04.270Z,1.461,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,236,68352,202,,,68790,false,0,0.00013,0.00226,0.00003,0,0,0.00242
+53,11,classifier,visible,2026-12-14T17:04:09.657Z,,positai,Posit AI Pass,claude-haiku-5-5,,157,118,5810,252,252,0,6337,false,0.00002,0.00006,0.00006,0,0.00003,0,0.00018
+53,7,main,visible,2026-12-14T17:04:10.713Z,1.056,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2647,68608,406,,,71661,false,0,0.00146,0.00226,0.00007,0,0,0.00379
+54,1,main,visible,2026-12-14T17:04:55.851Z,45.138,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,298,71424,348,,,72070,false,0,0.00016,0.00236,0.00006,0,0,0.00258
+54,2,main,visible,2026-12-14T17:05:00.669Z,4.818,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,29,71936,259,,,72224,false,0,0.00002,0.00237,0.00004,0,0,0.00243
+54,3,main,visible,2026-12-14T17:05:01.388Z,0.719,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,367,72192,805,,,73364,false,0,0.0002,0.00238,0.00013,0,0,0.00272
+54,4,main,visible,2026-12-14T17:05:05.943Z,4.555,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,80,73216,175,,,73471,false,0,0.00004,0.00242,0.00003,0,0,0.00249
+54,5,main,visible,2026-12-14T17:05:07.037Z,1.094,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,66,73216,276,,,73558,false,0,0.00004,0.00242,0.00005,0,0,0.0025
+54,6,main,visible,2026-12-14T17:05:08.128Z,1.091,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,867,73472,299,,,74638,false,0,0.00048,0.00242,0.00005,0,0,0.00295
+54,7,classifier,visible,2026-12-14T17:05:23.619Z,,positai,Posit AI Pass,claude-haiku-5-5,,328,138,5810,259,259,0,6535,false,0.00004,0.00008,0.00006,0,0.00004,0,0.00021
+55,1,main,visible,2026-12-14T17:05:25.351Z,1.732,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1242,74496,266,,,76004,false,0,0.00068,0.00246,0.00004,0,0,0.00319
+55,16,classifier,visible,2026-12-14T17:05:40.850Z,,positai,Posit AI Pass,claude-haiku-5-5,,287,130,3084,2960,2960,0,6461,false,0.00003,0.00007,0.00003,0,0.00041,0,0.00054
+55,2,main,visible,2026-12-14T17:05:42.271Z,1.421,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,779,75776,548,,,77103,false,0,0.00043,0.0025,0.00009,0,0,0.00302
+55,3,main,visible,2026-12-14T17:05:49.200Z,6.929,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,426,77056,119,,,77601,false,0,0.00023,0.00254,0.00002,0,0,0.0028
+55,17,classifier,visible,2026-12-14T17:05:53.037Z,,positai,Posit AI Pass,claude-haiku-5-5,,212,123,6044,13,13,0,6392,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+55,18,classifier,visible,2026-12-14T17:05:53.040Z,,positai,Posit AI Pass,claude-haiku-5-5,,152,356,6044,13,13,0,6565,false,0.00002,0.0002,0.00007,0,0,0,0.00028
+55,19,classifier,visible,2026-12-14T17:05:53.042Z,,positai,Posit AI Pass,claude-haiku-5-5,,141,124,6044,13,13,0,6322,false,0.00002,0.00007,0.00007,0,0,0,0.00015
+55,20,classifier,visible,2026-12-14T17:05:53.058Z,,positai,Posit AI Pass,claude-haiku-5-5,,267,167,6044,13,13,0,6491,false,0.00003,0.00009,0.00007,0,0,0,0.00019
+55,4,main,visible,2026-12-14T17:05:56.660Z,3.602,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,497,77568,218,,,78283,false,0,0.00027,0.00256,0.00004,0,0,0.00287
+55,21,classifier,visible,2026-12-14T17:06:01.630Z,,positai,Posit AI Pass,claude-haiku-5-5,,577,495,6057,0,0,0,7129,false,0.00006,0.00027,0.00007,0,0,0,0.0004
+55,5,main,visible,2026-12-14T17:06:04.378Z,2.748,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1939,78080,684,,,80703,false,0,0.00107,0.00258,0.00011,0,0,0.00376
+55,6,main,visible,2026-12-14T17:06:23.586Z,19.208,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,836,80640,102,,,81578,false,0,0.00046,0.00266,0.00002,0,0,0.00314
+55,7,main,visible,2026-12-14T17:06:31.106Z,7.52,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,531,80640,988,,,82159,false,0,0.00029,0.00266,0.00016,0,0,0.00312
+55,8,main,visible,2026-12-14T17:06:36.238Z,5.132,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,607,81920,263,,,82790,false,0,0.00033,0.0027,0.00004,0,0,0.00308
+55,9,main,visible,2026-12-14T17:06:42.921Z,6.683,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,206,82688,873,,,83767,false,0,0.00011,0.00273,0.00014,0,0,0.00299
+55,10,main,visible,2026-12-14T17:06:45.120Z,2.199,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,52,83712,81,,,83845,false,0,0.00003,0.00276,0.00001,0,0,0.0028
+55,11,main,visible,2026-12-14T17:06:46.061Z,0.941,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,48,83712,183,,,83943,false,0,0.00003,0.00276,0.00003,0,0,0.00282
+55,12,main,visible,2026-12-14T17:06:47.469Z,1.408,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,130,83712,1001,,,84843,false,0,0.00007,0.00276,0.00017,0,0,0.003
+55,13,main,visible,2026-12-14T17:06:52.114Z,4.645,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,543,84736,246,,,85525,false,0,0.0003,0.0028,0.00004,0,0,0.00314
+55,14,main,visible,2026-12-14T17:06:58.717Z,6.603,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,704,85504,176,,,86384,false,0,0.00039,0.00282,0.00003,0,0,0.00324
+55,22,classifier,visible,2026-12-14T17:07:06.325Z,,positai,Posit AI Pass,claude-haiku-5-5,,472,204,6057,0,0,0,6733,false,0.00005,0.00011,0.00007,0,0,0,0.00023
+55,15,main,visible,2026-12-14T17:07:07.966Z,1.641,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,48,86272,117,,,86437,false,0,0.00003,0.00285,0.00002,0,0,0.00289
+56,1,main,visible,2026-12-14T17:08:32.118Z,84.152,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,252,12800,74607,,,87659,false,0,0.00014,0.00042,0.01231,0,0,0.01287
+56,4,classifier,visible,2026-12-14T17:08:37.059Z,,positai,Posit AI Pass,claude-haiku-5-5,,229,121,3084,2956,2956,0,6390,false,0.00003,0.00007,0.00003,0,0.00041,0,0.00053
+56,2,main,visible,2026-12-14T17:08:38.531Z,1.472,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,478,87552,176,,,88206,false,0,0.00026,0.00289,0.00003,0,0,0.00318
+56,3,main,visible,2026-12-14T17:08:46.661Z,8.13,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,706,88064,358,,,89128,false,0,0.00039,0.00291,0.00006,0,0,0.00335
+57,1,main,visible,2026-12-14T17:15:56.997Z,430.336,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,963,89088,220,,,90271,false,0,0.00053,0.00294,0.00004,0,0,0.00351
+57,2,main,visible,2026-12-14T17:16:07.217Z,10.22,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1690,90112,554,,,92356,false,0,0.00093,0.00297,0.00009,0,0,0.00399
+57,3,main,visible,2026-12-14T17:16:23.221Z,16.004,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2124,92160,1783,,,96067,false,0,0.00117,0.00304,0.00029,0,0,0.0045
+57,4,main,visible,2026-12-14T17:16:45.315Z,22.094,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,630,96000,111,,,96741,false,0,0.00035,0.00317,0.00002,0,0,0.00353
+57,5,main,visible,2026-12-14T17:16:50.800Z,5.485,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,240,96512,575,,,97327,false,0,0.00013,0.00318,0.00009,0,0,0.00341
+57,15,classifier,visible,2026-12-14T17:16:52.682Z,,positai,Posit AI Pass,claude-haiku-5-5,,379,239,3084,2921,2921,0,6623,false,0.00004,0.00013,0.00003,0,0.0004,0,0.00061
+57,6,main,visible,2026-12-14T17:16:54.555Z,1.873,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,529,97280,73,,,97882,false,0,0.00029,0.00321,0.00001,0,0,0.00351
+57,7,main,visible,2026-12-14T17:17:03.186Z,8.631,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1259,97792,1159,,,100210,false,0,0.00069,0.00323,0.00019,0,0,0.00411
+57,8,main,visible,2026-12-14T17:17:16.400Z,13.214,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,449,98816,1433,,,100698,false,0,0.00025,0.00326,0.00024,0,0,0.00374
+57,9,main,visible,2026-12-14T17:17:21.137Z,4.737,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,566,100608,131,,,101305,false,0,0.00031,0.00332,0.00002,0,0,0.00365
+57,10,main,visible,2026-12-14T17:17:26.195Z,5.058,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,127,101120,328,,,101575,false,0,0.00007,0.00334,0.00005,0,0,0.00346
+57,16,classifier,visible,2026-12-14T17:17:27.628Z,,positai,Posit AI Pass,claude-haiku-5-5,,89,718,6005,0,0,0,6812,false,0.00001,0.00039,0.00007,0,0,0,0.00047
+57,11,main,visible,2026-12-14T17:17:31.586Z,3.958,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,393,101376,204,,,101973,false,0,0.00022,0.00335,0.00003,0,0,0.0036
+57,12,main,visible,2026-12-14T17:17:35.304Z,3.718,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,567,101888,1025,,,103480,false,0,0.00031,0.00336,0.00017,0,0,0.00384
+57,13,main,visible,2026-12-14T17:17:41.415Z,6.111,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,194,103424,258,,,103876,false,0,0.00011,0.00341,0.00004,0,0,0.00356
+57,14,main,visible,2026-12-14T17:17:44.648Z,3.233,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,874,103680,597,,,105151,false,0,0.00048,0.00342,0.0001,0,0,0.004
+58,1,main,visible,2026-12-14T17:17:54.035Z,9.387,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,856,104960,528,,,106344,false,0,0.00047,0.00346,0.00009,0,0,0.00402
+58,2,main,visible,2026-12-14T17:18:01.872Z,7.837,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,718,106240,730,,,107688,false,0,0.00039,0.00351,0.00012,0,0,0.00402
+58,3,main,visible,2026-12-14T17:18:08.022Z,6.15,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,32,107520,340,,,107892,false,0,0.00002,0.00355,0.00006,0,0,0.00362
+58,4,main,visible,2026-12-14T17:18:09.407Z,1.385,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,286,107776,839,,,108901,false,0,0.00016,0.00356,0.00014,0,0,0.00385
+58,6,classifier,visible,2026-12-14T17:18:11.848Z,,positai,Posit AI Pass,claude-haiku-5-5,,273,124,6005,60,60,0,6462,false,0.00003,0.00007,0.00007,0,0.00001,0,0.00017
+58,5,main,visible,2026-12-14T17:18:15.695Z,3.847,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,145,108800,246,,,109191,false,0,0.00008,0.00359,0.00004,0,0,0.00371
+59,1,main,visible,2026-12-14T17:19:49.357Z,93.662,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,266,109056,407,,,109729,false,0,0.00015,0.0036,0.00007,0,0,0.00381
+59,17,classifier,visible,2026-12-14T17:19:51.884Z,,positai,Posit AI Pass,claude-haiku-5-5,,425,121,3084,2973,2973,0,6603,false,0.00005,0.00007,0.00003,0,0.00041,0,0.00056
+59,2,main,visible,2026-12-14T17:19:53.249Z,1.365,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,228,109568,290,,,110086,false,0,0.00013,0.00362,0.00005,0,0,0.00379
+59,3,main,visible,2026-12-14T17:19:57.090Z,3.841,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,426,110080,287,,,110793,false,0,0.00023,0.00363,0.00005,0,0,0.00391
+59,4,main,visible,2026-12-14T17:20:02.044Z,4.954,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,34,110592,738,,,111364,false,0,0.00002,0.00365,0.00012,0,0,0.00379
+59,5,main,visible,2026-12-14T17:20:02.844Z,0.8,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,590,111360,684,,,112634,false,0,0.00032,0.00367,0.00011,0,0,0.00411
+59,6,main,visible,2026-12-14T17:20:08.822Z,5.978,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1193,112384,582,,,114159,false,0,0.00066,0.00371,0.0001,0,0,0.00446
+59,18,classifier,visible,2026-12-14T17:20:19.813Z,,positai,Posit AI Pass,claude-haiku-5-5,,76,120,6057,13,13,0,6266,false,0.00001,0.00007,0.00007,0,0,0,0.00014
+59,19,subagent,visible,2026-12-14T17:20:20.641Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,6,1215,2966,2966,2966,0,7153,false,0,0.00067,0.00003,0,0.00041,0,0.00111
+59,7,main,visible,2026-12-14T17:20:28.619Z,7.978,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,622,113920,1124,,,115666,false,0,0.00034,0.00376,0.00019,0,0,0.00429
+59,8,main,visible,2026-12-14T17:20:33.534Z,4.915,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,443,115456,314,,,116213,false,0,0.00024,0.00381,0.00005,0,0,0.00411
+59,9,main,visible,2026-12-14T17:20:37.981Z,4.447,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1695,115968,531,,,118194,false,0,0.00093,0.00383,0.00009,0,0,0.00485
+59,10,main,visible,2026-12-14T17:20:55.472Z,17.491,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,91,118016,243,,,118350,false,0,0.00005,0.00389,0.00004,0,0,0.00398
+59,11,main,visible,2026-12-14T17:20:57.888Z,2.416,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,44,118272,167,,,118483,false,0,0.00002,0.0039,0.00003,0,0,0.00395
+59,12,main,visible,2026-12-14T17:20:58.733Z,0.845,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,123,118272,301,,,118696,false,0,0.00007,0.0039,0.00005,0,0,0.00402
+59,13,main,visible,2026-12-14T17:21:00.290Z,1.557,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,298,118528,247,,,119073,false,0,0.00016,0.00391,0.00004,0,0,0.00412
+59,20,classifier,visible,2026-12-14T17:21:03.244Z,,positai,Posit AI Pass,claude-haiku-5-5,,268,137,6070,0,0,0,6475,false,0.00003,0.00008,0.00007,0,0,0,0.00017
+59,14,main,visible,2026-12-14T17:21:04.621Z,1.377,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,85,119040,79,,,119204,false,0,0.00005,0.00393,0.00001,0,0,0.00399
+59,21,classifier,visible,2026-12-14T17:21:05.839Z,,positai,Posit AI Pass,claude-haiku-5-5,,223,359,6070,0,0,0,6652,false,0.00002,0.0002,0.00007,0,0,0,0.00029
+59,15,main,visible,2026-12-14T17:21:08.226Z,2.387,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,120,119040,169,,,119329,false,0,0.00007,0.00393,0.00003,0,0,0.00402
+59,22,classifier,visible,2026-12-14T17:21:09.576Z,,positai,Posit AI Pass,claude-haiku-5-5,,221,153,6070,0,0,0,6444,false,0.00002,0.00008,0.00007,0,0,0,0.00018
+59,16,main,visible,2026-12-14T17:21:13.688Z,4.112,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,53,119296,188,,,119537,false,0,0.00003,0.00394,0.00003,0,0,0.004
+60,1,main,visible,2026-12-14T17:21:51.067Z,37.379,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,192,119296,517,,,120005,false,0,0.00011,0.00394,0.00009,0,0,0.00413
+60,8,classifier,visible,2026-12-14T17:21:54.729Z,,positai,Posit AI Pass,claude-haiku-5-5,,318,111,3084,2726,2726,0,6239,false,0.00003,0.00006,0.00003,0,0.00037,0,0.0005
+60,2,main,visible,2026-12-14T17:21:56.119Z,1.39,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,282,119808,284,,,120374,false,0,0.00016,0.00395,0.00005,0,0,0.00416
+60,3,main,visible,2026-12-14T17:21:59.842Z,3.723,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,618,120320,234,,,121172,false,0,0.00034,0.00397,0.00004,0,0,0.00435
+60,4,main,visible,2026-12-14T17:22:06.706Z,6.864,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,801,121088,302,,,122191,false,0,0.00044,0.004,0.00005,0,0,0.00449
+60,5,main,visible,2026-12-14T17:22:15.540Z,8.834,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,419,122112,360,,,122891,false,0,0.00023,0.00403,0.00006,0,0,0.00432
+60,9,classifier,visible,2026-12-14T17:22:19.376Z,,positai,Posit AI Pass,claude-haiku-5-5,,292,206,5810,320,320,0,6628,false,0.00003,0.00011,0.00006,0,0.00004,0,0.00025
+60,6,main,visible,2026-12-14T17:22:20.683Z,1.307,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,149,122880,36,,,123065,false,0,0.00008,0.00406,0.00001,0,0,0.00414
+60,10,classifier,visible,2026-12-14T17:22:22.222Z,,positai,Posit AI Pass,claude-haiku-5-5,,322,362,5810,316,316,0,6810,false,0.00004,0.0002,0.00006,0,0.00004,0,0.00034
+60,7,main,visible,2026-12-14T17:22:28.022Z,5.8,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,155,122880,329,,,123364,false,0,0.00009,0.00406,0.00005,0,0,0.00419
+61,1,main,visible,2026-12-14T17:23:08.681Z,40.659,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,134,123136,468,,,123738,false,0,0.00007,0.00406,0.00008,0,0,0.00421
+61,5,classifier,visible,2026-12-14T17:23:12.145Z,,positai,Posit AI Pass,claude-haiku-5-5,,249,129,5810,167,167,0,6355,false,0.00003,0.00007,0.00006,0,0.00002,0,0.00019
+61,2,main,visible,2026-12-14T17:23:13.591Z,1.446,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,459,123648,146,,,124253,false,0,0.00025,0.00408,0.00002,0,0,0.00436
+61,3,main,visible,2026-12-14T17:23:18.797Z,5.206,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,752,124160,530,,,125442,false,0,0.00041,0.0041,0.00009,0,0,0.0046
+61,6,classifier,visible,2026-12-14T17:23:25.823Z,,positai,Posit AI Pass,claude-haiku-5-5,,435,213,5977,13,13,0,6638,false,0.00005,0.00012,0.00007,0,0,0,0.00023
+61,4,main,visible,2026-12-14T17:23:27.689Z,1.866,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,413,125184,263,,,125860,false,0,0.00023,0.00413,0.00004,0,0,0.0044
+62,1,main,visible,2026-12-14T17:26:47.172Z,199.483,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,687,13056,113356,,,127099,false,0,0.00038,0.00043,0.0187,0,0,0.01951
+62,2,main,visible,2026-12-14T17:26:58.449Z,11.277,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,665,126976,4203,,,131844,false,0,0.00037,0.00419,0.00069,0,0,0.00525
+62,3,main,visible,2026-12-14T17:27:07.227Z,8.778,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,396,131584,369,,,132349,false,0,0.00022,0.00434,0.00006,0,0,0.00462
+62,5,classifier,visible,2026-12-14T17:27:11.364Z,,positai,Posit AI Pass,claude-haiku-5-5,,393,215,5810,247,247,0,6665,false,0.00004,0.00012,0.00006,0,0.00003,0,0.00026
+62,4,main,visible,2026-12-14T17:27:12.814Z,1.45,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,266,132096,258,,,132620,false,0,0.00015,0.00436,0.00004,0,0,0.00455
+63,1,main,visible,2026-12-14T17:30:47.853Z,215.039,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,172,0,132971,,,133143,false,0,0.00009,0,0.02194,0,0,0.02203
+63,2,main,visible,2026-12-14T17:30:53.853Z,6,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,70,133120,392,,,133582,false,0,0.00004,0.00439,0.00006,0,0,0.0045
+63,3,main,visible,2026-12-14T17:30:55.591Z,1.738,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,384,133376,242,,,134002,false,0,0.00021,0.0044,0.00004,0,0,0.00465
+63,7,classifier,visible,2026-12-14T17:31:00.070Z,,positai,Posit AI Pass,claude-haiku-5-5,,181,192,5810,270,270,0,6453,false,0.00002,0.00011,0.00006,0,0.00004,0,0.00023
+63,4,main,visible,2026-12-14T17:31:04.767Z,4.697,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,207,133888,258,,,134353,false,0,0.00011,0.00442,0.00004,0,0,0.00457
+63,5,main,visible,2026-12-14T17:31:07.069Z,2.302,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,331,134144,233,,,134708,false,0,0.00018,0.00443,0.00004,0,0,0.00465
+63,6,main,visible,2026-12-14T17:31:10.477Z,3.408,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,58,134656,76,,,134790,false,0,0.00003,0.00444,0.00001,0,0,0.00449
+64,1,main,visible,2026-12-14T17:31:38.628Z,28.151,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,86,0,135037,,,135123,false,0,0.00005,0,0.02228,0,0,0.02233
+64,2,main,visible,2026-12-14T17:31:43.308Z,4.68,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,178,134912,259,,,135349,false,0,0.0001,0.00445,0.00004,0,0,0.00459
+64,3,main,visible,2026-12-14T17:31:45.688Z,2.38,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,198,135168,218,,,135584,false,0,0.00011,0.00446,0.00004,0,0,0.00461
+65,1,main,visible,2026-12-14T18:27:59.099Z,3373.411,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,117,0,135850,,,135967,false,0,0.00006,0,0.02242,0,0,0.02248
+65,2,main,visible,2026-12-14T18:28:04.664Z,5.565,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,325,135936,273,,,136534,false,0,0.00018,0.00449,0.00005,0,0,0.00471
+65,13,classifier,visible,2026-12-14T18:28:08.301Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,341,172,3084,3047,3047,0,6644,false,0.00004,0.00009,0.00003,0,0.00042,0,0.00058
+65,3,main,visible,2026-12-14T18:28:11.253Z,2.952,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,279,136448,256,,,136983,false,0,0.00015,0.0045,0.00004,0,0,0.0047
+65,4,main,visible,2026-12-14T18:28:14.227Z,2.974,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,310,136960,334,,,137604,false,0,0.00017,0.00452,0.00006,0,0,0.00475
+65,5,main,visible,2026-12-14T18:28:20.261Z,6.034,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1459,137472,150,,,139081,false,0,0.0008,0.00454,0.00002,0,0,0.00536
+65,14,classifier,visible,2026-12-14T18:28:41.077Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,574,260,3084,2959,2959,0,6877,false,0.00006,0.00014,0.00003,0,0.00041,0,0.00065
+65,6,main,visible,2026-12-14T18:28:43.284Z,2.207,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,101,139008,355,,,139464,false,0,0.00006,0.00459,0.00006,0,0,0.0047
+65,15,classifier,visible,2026-12-14T18:28:44.585Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,178,127,6043,0,0,0,6348,false,0.00002,0.00007,0.00007,0,0,0,0.00016
+65,7,main,visible,2026-12-14T18:28:48.725Z,4.14,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,167,139264,343,,,139774,false,0,0.00009,0.0046,0.00006,0,0,0.00474
+65,8,main,visible,2026-12-14T18:28:50.496Z,1.771,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,262,139520,686,,,140468,false,0,0.00014,0.0046,0.00011,0,0,0.00486
+65,9,main,visible,2026-12-14T18:28:53.608Z,3.112,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,255,140288,206,,,140749,false,0,0.00014,0.00463,0.00003,0,0,0.0048
+65,10,main,visible,2026-12-14T18:28:56.707Z,3.099,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,133,140544,231,,,140908,false,0,0.00007,0.00464,0.00004,0,0,0.00475
+65,16,classifier,visible,2026-12-14T18:28:58.553Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,246,118,6043,13,13,0,6420,false,0.00003,0.00006,0.00007,0,0,0,0.00016
+65,11,main,visible,2026-12-14T18:28:59.728Z,1.175,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,18,140800,156,,,140974,false,0,0.00001,0.00465,0.00003,0,0,0.00468
+65,12,main,visible,2026-12-14T18:29:00.748Z,1.02,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,22,140800,278,,,141100,false,0,0.00001,0.00465,0.00005,0,0,0.0047
+66,1,main,visible,2026-12-14T18:29:04.330Z,3.582,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,545,141056,142,,,141743,false,0,0.0003,0.00465,0.00002,0,0,0.00498
+66,2,main,visible,2026-12-14T18:29:10.595Z,6.265,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,307,141568,279,,,142154,false,0,0.00017,0.00467,0.00005,0,0,0.00489
+66,3,main,visible,2026-12-14T18:29:14.529Z,3.934,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,64,142080,268,,,142412,false,0,0.00004,0.00469,0.00004,0,0,0.00477
+66,4,main,visible,2026-12-14T18:29:15.758Z,1.229,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,50,142336,780,,,143166,false,0,0.00003,0.0047,0.00013,0,0,0.00485
+66,5,main,visible,2026-12-14T18:29:16.671Z,0.913,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,67,143104,166,,,143337,false,0,0.00004,0.00472,0.00003,0,0,0.00479
+67,1,main,visible,2026-12-14T18:29:35.793Z,19.122,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,306,143104,471,,,143881,false,0,0.00017,0.00472,0.00008,0,0,0.00497
+67,2,main,visible,2026-12-14T18:29:39.152Z,3.359,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,100,143872,128,,,144100,false,0,0.00006,0.00475,0.00002,0,0,0.00482
+67,4,classifier,visible,2026-12-14T18:29:40.173Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,173,129,3084,3027,3027,0,6413,false,0.00002,0.00007,0.00003,0,0.00042,0,0.00054
+67,3,main,visible,2026-12-14T18:29:44.324Z,4.151,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,109,143872,370,,,144351,false,0,0.00006,0.00475,0.00006,0,0,0.00487
+68,1,main,visible,2026-12-14T18:29:59.628Z,15.304,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,492,144128,344,,,144964,false,0,0.00027,0.00476,0.00006,0,0,0.00508
+68,2,main,visible,2026-12-14T18:30:05.137Z,5.509,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,1183,144896,581,,,146660,false,0,0.00065,0.00478,0.0001,0,0,0.00553
+68,13,classifier,visible,2026-12-14T18:30:19.057Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,551,246,3084,3041,3041,0,6922,false,0.00006,0.00014,0.00003,0,0.00042,0,0.00065
+68,3,main,visible,2026-12-14T18:30:22.542Z,3.485,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,772,146432,510,,,147714,false,0,0.00042,0.00483,0.00008,0,0,0.00534
+68,4,main,visible,2026-12-14T18:30:32.064Z,9.522,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,80,147456,269,,,147805,false,0,0.00004,0.00487,0.00004,0,0,0.00495
+68,5,main,visible,2026-12-14T18:30:36.590Z,4.526,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,298,147712,614,,,148624,false,0,0.00016,0.00487,0.0001,0,0,0.00514
+68,6,main,visible,2026-12-14T18:30:39.480Z,2.89,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,971,148480,170,,,149621,false,0,0.00053,0.0049,0.00003,0,0,0.00546
+68,7,main,visible,2026-12-14T18:30:48.940Z,9.46,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,86,149504,143,,,149733,false,0,0.00005,0.00493,0.00002,0,0,0.005
+68,8,main,visible,2026-12-14T18:30:51.309Z,2.369,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,43,149504,255,,,149802,false,0,0.00002,0.00493,0.00004,0,0,0.005
+68,9,main,visible,2026-12-14T18:30:53.375Z,2.066,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,134,149760,885,,,150779,false,0,0.00007,0.00494,0.00015,0,0,0.00516
+68,10,main,visible,2026-12-14T18:30:57.314Z,3.939,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,303,150528,281,,,151112,false,0,0.00017,0.00497,0.00005,0,0,0.00518
+68,11,main,visible,2026-12-14T18:31:00.728Z,3.414,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,47,151040,152,,,151239,false,0,0.00003,0.00498,0.00003,0,0,0.00504
+68,12,main,visible,2026-12-14T18:31:04.771Z,4.043,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,71,151040,342,,,151453,false,0,0.00004,0.00498,0.00006,0,0,0.00508
+69,1,main,visible,2026-12-14T18:32:44.519Z,99.748,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,5613,151296,336,,,157245,false,0,0.00309,0.00499,0.00006,0,0,0.00814
+69,4,classifier,visible,2026-12-14T18:33:31.581Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,451,115,3084,2964,2964,0,6614,false,0.00005,0.00006,0.00003,0,0.00041,0,0.00055
+69,2,main,visible,2026-12-14T18:33:32.781Z,1.2,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,2677,157184,95,,,159956,false,0,0.00147,0.00519,0.00002,0,0,0.00668
+69,3,main,visible,2026-12-14T18:33:54.437Z,21.656,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,372,157184,2806,,,160362,false,0,0.0002,0.00519,0.00046,0,0,0.00585
+70,1,main,visible,2026-12-14T18:33:59.570Z,5.133,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,105,160256,348,,,160709,false,0,0.00006,0.00529,0.00006,0,0,0.0054
+70,2,main,visible,2026-12-14T18:34:05.058Z,5.488,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,323,160512,225,,,161060,false,0,0.00018,0.0053,0.00004,0,0,0.00551
+70,4,classifier,visible,2026-12-14T18:34:08.701Z,,positai,Posit AI Pass,claude-haiku-5-5,Claude Haiku 5.5,310,204,3084,3013,3013,0,6611,false,0.00003,0.00011,0.00003,0,0.00041,0,0.00059
+70,3,main,visible,2026-12-14T18:34:10.219Z,1.518,positai,Posit AI Pass,zai-org/GLM-5.3-Flash,GLM 5.3 Flash,0,143,161024,41,,,161208,false,0,0.00008,0.00531,0.00001,0,0,0.0054

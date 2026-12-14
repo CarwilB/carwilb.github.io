@@ -74,6 +74,10 @@ fetch_items <- function(url) {
     imgs <- xml2::xml_attr(xml2::xml_find_all(
       it, "./*[local-name() = 'content' or local-name() = 'thumbnail']"), "url")
     imgs <- imgs[!is.na(imgs) & !grepl("gravatar", imgs)]
+    # Jetpack's Photon CDN proxy (i0.wp.com) is unreliable in some
+    # browsers; unwrap to the direct upload URL and drop sizing params.
+    imgs <- sub("^https://i0[.]wp[.]com/", "https://", imgs)
+    imgs <- sub("[?].*$", "", imgs)
     pub <- xml2::xml_text(xml2::xml_find_first(it, "pubDate"))
     list(
       title = trimws(xml2::xml_text(xml2::xml_find_first(it, "title"))),
@@ -88,7 +92,34 @@ fetch_items <- function(url) {
 }
 
 # Returns the written path, or NULL if nothing was written.
+# Post thumbnails are stored locally, not hotlinked: download the image
+# to images/posts/ (snake_case name from its basename) and return the
+# site-root path. Falls back to the remote URL if the download fails.
+local_image <- function(url) {
+  if (is.null(url) || !grepl("^https?://", url)) return(url)
+  url <- sub("[?].*$", "", url) # drop ?w=800-style sizing params
+  base <- basename(url)
+  ext <- tolower(tools::file_ext(base))
+  name <- tolower(gsub("[^A-Za-z0-9]+", "_", tools::file_path_sans_ext(base)))
+  name <- gsub("^_+|_+$", "", name)
+  if (!nzchar(name) || !nzchar(ext)) return(url)
+  dest <- file.path("images", "posts", paste0(name, ".", ext))
+  ok <- tryCatch(
+    {
+      suppressWarnings(download.file(url, dest, mode = "wb", quiet = TRUE))
+      file.exists(dest) && file.size(dest) > 1000
+    },
+    error = function(e) FALSE,
+    warning = function(w) FALSE
+  )
+  if (ok) paste0("/", dest) else {
+    message("fetch-woborders.R: image download failed, keeping remote: ", url)
+    url
+  }
+}
+
 write_stub <- function(it, existing) {
+  it$image <- local_image(it$image)
   slug <- slugify(it$title)
   base <- paste0("rss-", it$date, "-", slug)
   path <- file.path("feed-pulls", paste0(base, ".yml"))

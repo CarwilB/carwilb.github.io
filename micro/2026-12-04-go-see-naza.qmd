@@ -15,7 +15,7 @@ description: |
 blog-url: /posts/naza.html
 blog-title: "Go see NAZA"
 blog-image: /images/naza-still-credit-naza-the-guardian-scaled-1.jpeg
-blog-kicker: Longer post
+blog-kicker: carwil.net
 ---
 *NAZA: A Window into Systems of Mass Killing*, the documentary by Israeli filmmakers Yuval Abraham and Rachel Szor has been released for online viewing by The Guardian. You can [watch it here](https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary).
 

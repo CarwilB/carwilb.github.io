@@ -20,6 +20,7 @@
   {
     "listing": "/tags/racial-geography.html",
     "items": [
+      "/posts/deadly-rural-indigenous.html",
       "/talks/2026-erip-geog-violence.html"
     ]
   },
@@ -32,7 +33,9 @@
   {
     "listing": "/tags/artificial-intelligence.html",
     "items": [
-      "/micro/2026-11-11-huang-colom-headlines.html"
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html"
     ]
   },
   {
@@ -41,7 +44,9 @@
   },
   {
     "listing": "/tags/ai.html",
-    "items": []
+    "items": [
+      "/posts/superintelligence-alternate-hypotheses.html"
+    ]
   },
   {
     "listing": "/tags/musee-du-quai-branly.html",
@@ -61,7 +66,9 @@
   },
   {
     "listing": "/tags/generative-ai.html",
-    "items": []
+    "items": [
+      "/posts/unpacking-hugging-face.html"
+    ]
   },
   {
     "listing": "/tags/methods.html",
@@ -93,11 +100,14 @@
   },
   {
     "listing": "/tags/jacob-coxon.html",
-    "items": []
+    "items": [
+      "/posts/unpacking-hugging-face.html"
+    ]
   },
   {
     "listing": "/tags/bolivia.html",
     "items": [
+      "/posts/deadly-rural-indigenous.html",
       "/talks/2026-erip-geog-violence.html"
     ]
   },
@@ -119,7 +129,9 @@
   },
   {
     "listing": "/tags/hugging-face-incident.html",
-    "items": []
+    "items": [
+      "/posts/unpacking-hugging-face.html"
+    ]
   },
   {
     "listing": "/tags/race.html",
@@ -133,7 +145,9 @@
   },
   {
     "listing": "/tags/repression.html",
-    "items": []
+    "items": [
+      "/posts/deadly-rural-indigenous.html"
+    ]
   },
   {
     "listing": "/tags/icj.html",
@@ -153,7 +167,9 @@
   },
   {
     "listing": "/tags/exploitgym.html",
-    "items": []
+    "items": [
+      "/posts/unpacking-hugging-face.html"
+    ]
   },
   {
     "listing": "/tags/visualizations.html",
@@ -188,7 +204,10 @@
       "/micro/2026-11-26-waymo-transit-lane.html",
       "/micro/2026-11-11-huang-colom-headlines.html",
       "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
       "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
       "/talks/2026-erip-geog-violence.html",
       "/talks/2026-wikimania-automating.html",
       "/micro/2026-06-01-wikipedia-in-my-research.html"
@@ -219,7 +238,10 @@
       "/micro/2026-11-26-waymo-transit-lane.html",
       "/micro/2026-11-11-huang-colom-headlines.html",
       "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
       "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
       "/talks/2026-erip-geog-violence.html",
       "/talks/2026-wikimania-automating.html",
       "/micro/2026-06-01-wikipedia-in-my-research.html"
@@ -233,7 +255,78 @@
       "/micro/2026-11-26-waymo-transit-lane.html",
       "/micro/2026-11-11-huang-colom-headlines.html",
       "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
       "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2025-02.html",
+    "items": [
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2025-06.html",
+    "items": [
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2025-07.html",
+    "items": [
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-09.html",
+    "items": [
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
       "/talks/2026-erip-geog-violence.html",
       "/talks/2026-wikimania-automating.html",
       "/micro/2026-06-01-wikipedia-in-my-research.html"
@@ -247,14 +340,34 @@
       "/micro/2026-11-26-waymo-transit-lane.html",
       "/micro/2026-11-11-huang-colom-headlines.html",
       "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
       "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
       "/talks/2026-erip-geog-violence.html",
       "/talks/2026-wikimania-automating.html",
       "/micro/2026-06-01-wikipedia-in-my-research.html"
     ]
   },
   {
-    "listing": "/months/2026-09.html",
+    "listing": "/months/2025-12.html",
+    "items": [
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2025-05.html",
     "items": [
       "/micro/2026-12-04-go-see-naza.html",
       "/micro/2026-12-02-altruists-race-poly-money.html",
@@ -295,7 +408,10 @@
       "/micro/2026-11-26-waymo-transit-lane.html",
       "/micro/2026-11-11-huang-colom-headlines.html",
       "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
       "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
       "/talks/2026-erip-geog-violence.html",
       "/talks/2026-wikimania-automating.html",
       "/micro/2026-06-01-wikipedia-in-my-research.html"
@@ -309,7 +425,10 @@
       "/micro/2026-11-26-waymo-transit-lane.html",
       "/micro/2026-11-11-huang-colom-headlines.html",
       "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
       "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
       "/talks/2026-erip-geog-violence.html",
       "/talks/2026-wikimania-automating.html",
       "/micro/2026-06-01-wikipedia-in-my-research.html"
@@ -415,7 +534,9 @@
   },
   {
     "listing": "/tags/superintelligence.html",
-    "items": []
+    "items": [
+      "/posts/superintelligence-alternate-hypotheses.html"
+    ]
   },
   {
     "listing": "/tags/anti-imperialism.html",
@@ -434,11 +555,16 @@
   },
   {
     "listing": "/tags/lethal-conflict.html",
-    "items": []
+    "items": [
+      "/posts/deadly-rural-indigenous.html"
+    ]
   },
   {
     "listing": "/tags/dario-amodei.html",
-    "items": []
+    "items": [
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html"
+    ]
   },
   {
     "listing": "/tags/opendata.html",
@@ -454,11 +580,15 @@
   },
   {
     "listing": "/tags/science.html",
-    "items": []
+    "items": [
+      "/posts/superintelligence-alternate-hypotheses.html"
+    ]
   },
   {
     "listing": "/tags/the-future.html",
-    "items": []
+    "items": [
+      "/posts/superintelligence-alternate-hypotheses.html"
+    ]
   },
   {
     "listing": "/tags/ftx.html",
@@ -468,7 +598,9 @@
   },
   {
     "listing": "/tags/openai.html",
-    "items": []
+    "items": [
+      "/posts/unpacking-hugging-face.html"
+    ]
   },
   {
     "listing": "/tags/transit.html",
@@ -482,7 +614,9 @@
   },
   {
     "listing": "/tags/chatgpt.html",
-    "items": []
+    "items": [
+      "/posts/superintelligence-alternate-hypotheses.html"
+    ]
   },
   {
     "listing": "/tags/politics.html",
@@ -496,11 +630,15 @@
   },
   {
     "listing": "/tags/anthropic.html",
-    "items": []
+    "items": [
+      "/posts/unpacking-hugging-face.html"
+    ]
   },
   {
     "listing": "/tags/indigenous.html",
-    "items": []
+    "items": [
+      "/posts/deadly-rural-indigenous.html"
+    ]
   },
   {
     "listing": "/tags/gender.html",
@@ -522,7 +660,9 @@
   },
   {
     "listing": "/tags/ai-2027.html",
-    "items": []
+    "items": [
+      "/posts/superintelligence-alternate-hypotheses.html"
+    ]
   },
   {
     "listing": "/tags/ai-wins-and-fails.html",
@@ -568,90 +708,5 @@
   {
     "listing": "/threads/bolivia-municipal-data.html",
     "items": []
-  },
-  {
-    "listing": "/months/2025-02.html",
-    "items": [
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2025-05.html",
-    "items": [
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2025-06.html",
-    "items": [
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2025-07.html",
-    "items": [
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2025-12.html",
-    "items": [
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
   }
 ]

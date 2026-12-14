@@ -7,7 +7,7 @@ categories: [Media and Technology, artificial intelligence]
 blog-url: https://woborders.blog/2025/02/01/prom-tech-oligarchy/
 blog-title: Prom for the US tech oligarchy
 blog-kicker: Carwil without Borders
-blog-image: "https://woborders.blog/wp-content/uploads/2025/02/tech-oligarchs-at-inauguration.jpg?w=810"
+blog-image: /images/posts/tech_oligarchs_at_inauguration.jpg
 blog-dek: Zuckerberg, Bezos, Pichai, Musk, Cook, and Altman appear together at the 2025 presidential inauguration.
 description: |
   [The relative placement of the Jensen Huang and Scott Colom headlines]{.lead-accent} speaks volume about the concentration of power in massive corporations.

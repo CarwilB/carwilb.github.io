@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>&lt;strong&gt;?meta:title&lt;/strong&gt; – carwil.net</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../favicon.ico" rel="icon">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-01c8a3c9b5b2e9ac492b690d5522eb46.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a83071fdf9c81ed17bfe0040c3713fb1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-01c8a3c9b5b2e9ac492b690d5522eb46.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<meta name="google-site-verification" content="oYAivVKE7UFgQ66hZw62En45B3ax7yay-PnLASmXZoM">
+
+
+<link rel="stylesheet" href="../site-palette.css">
+</head>
+
+<body class="fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+
+
+
+
+
+<section id="conversation-log-december-14-2026" class="level1">
+<h1>Conversation log — December 14, 2026</h1>
+<p>Session with Posit Assistant on the carwil.net Quarto site (feed system, tag harmonization, palette, image localization). This covers the session after context compaction; the earlier microblog-build conversation is summarized in <code>AGENTS.md</code>, not repeated here.</p>
+<p><strong>Timestamps and costs are real</strong>, taken from <code>_design/token-usage-conversation-rows.csv</code> (per-request usage export; local time = CSV UTC − 6 h, verified against file modification times). Two honesty notes:</p>
+<ol type="1">
+<li><strong>Some turns can’t be separated.</strong> Prompts 4–6 were sent in a rapid burst (11:15–11:31) with interleaved background renders, and prompts 7–8 arrived 50 seconds apart; the export can’t split those, so they carry combined costs. Prompt 12 (and the tail of prompt 11) postdate the export, so their rows are absent.</li>
+<li><strong>The platform’s own <code>turn</code> ids in the CSV don’t map to user prompts</strong> (background-task continuations reuse stale ids), so costs were aggregated by time windows anchored to file-modification-time evidence.</li>
+</ol>
+<hr>
+<section id="prompt-1-16-min-0.25" class="level2">
+<h2 class="anchored" data-anchor-id="prompt-1-16-min-0.25">10:41 — Prompt 1 (16 min, $0.25)</h2>
+<blockquote class="blockquote">
+<p>Run two images side-by-side a new “AI Wins” post, dated November 2, 2026. They are in images/micro/Posit-AI-* but rename them with the date first. Suggest alt text for the images using OCR. Text to run at the top: Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.</p>
+</blockquote>
+<ul>
+<li><strong>Cost:</strong> $0.248 (57 requests, 6.4M tokens)</li>
+<li><strong>Files renamed:</strong> <code>Posit-AI-tab-stash-prompt.png</code> → <code>2026-11-02-posit-ai-tab-stash-prompt.png</code>; <code>Posit-AI-tab-stash-result.png</code> → <code>2026-11-02-posit-ai-tab-stash-result.png</code> (both in <code>images/micro/</code>)</li>
+<li><strong>Files created:</strong> <code>micro/2026-11-02-tab-stash-zotero.qmd</code></li>
+<li><strong>Files edited:</strong> <code>_includes/feed-listing.ejs.md</code> (image2 pair rendering), <code>_includes/feed.css</code> (<code>.feed-image-pair</code> grid), <code>AGENTS.md</code></li>
+</ul>
+</section>
+<section id="prompt-2-4-min-0.04" class="level2">
+<h2 class="anchored" data-anchor-id="prompt-2-4-min-0.04">10:58 — Prompt 2 (4 min, $0.04)</h2>
+<blockquote class="blockquote">
+<p>Remind me how to delete a woborders post from feed-pulls so it won’t be brought back. I don’t need “Following my work in 2026…”. Make feed-pulls for talks/2026-erip-geog-violence.qmd and talks/2026-wikimania-automating.qmd dated July 28 and July 24, respectively. If there’s not a function for that process, write one.</p>
+</blockquote>
+<ul>
+<li><strong>Cost:</strong> $0.039 (24 requests; the following render/verify cycle overlaps the next window)</li>
+<li><strong>Files deleted:</strong> <code>feed-pulls/rss-2026-05-22-following-my-work-in-2026.yml</code></li>
+<li><strong>Files created:</strong> <code>feed-pulls/2026-07-28-2026-erip-geog-violence.yml</code>, <code>feed-pulls/2026-07-24-2026-wikimania-automating.yml</code>, <code>months/2026-07.qmd</code></li>
+<li><strong>Files edited:</strong> <code>data/feed_skips.yml</code>, <code>micro_new.R</code> (new <code>local_pull()</code>)</li>
+</ul>
+</section>
+<section id="prompt-3-13-min-0.11" class="level2">
+<h2 class="anchored" data-anchor-id="prompt-3-13-min-0.11">11:02 — Prompt 3 (13 min, $0.11)</h2>
+<blockquote class="blockquote">
+<p>Harmonize the capitalization of tags to the mixed case imported from woborders.blog. Spaces are preferred to hyphens (but show me a list in case there are natural hyphens). Make tag pages insensitive to both capitalization and hyphenation/spaces.</p>
+</blockquote>
+<p>Choices made via prompts: keep <code>anti-imperialism</code> hyphen + <code>Mission Dakar–Djibouti</code> en dash; capitalize <code>Iran</code> despite woborders’ lowercase.</p>
+<ul>
+<li><strong>Cost:</strong> $0.107 (44 requests; exploration + choice prompts; execution merged into the next window)</li>
+<li><strong>Files deleted:</strong> <code>tags/michael-leris.qmd</code> (misspelled, merged into <code>michel-leiris</code>) — executed in the 11:15–11:31 burst below</li>
+<li><strong>Files renamed:</strong> <code>tags/sanfrancisco.qmd</code> → <code>tags/san-francisco.qmd</code> — same burst</li>
+<li><strong>Files edited (across the burst):</strong> <code>micro/2026-11-11-huang-colom-headlines.qmd</code>, <code>micro/2026-11-26-waymo-transit-lane.qmd</code>, four <code>feed-pulls/rss-2026-*.yml</code>, two <code>feed-pulls/2026-07-*.yml</code>, <code>tags/{bolivia,palestine,vijay-prashad,mission-dakar-djibouti,musee-du-quai-branly,paul-rivet,iran}.qmd</code>, <code>micro_new.R</code> (<code>canonical_tags()</code>, <code>normalize_categories()</code>, diacritic-folding <code>slugify</code>), <code>_includes/feed-listing.ejs.md</code> (diacritic-folding <code>slugTag</code>), <code>AGENTS.md</code></li>
+</ul>
+</section>
+<section id="prompts-46-16-min-combined-0.22-total-not-separable" class="level2">
+<h2 class="anchored" data-anchor-id="prompts-46-16-min-combined-0.22-total-not-separable">11:15–11:31 — Prompts 4–6 (16 min combined, $0.22 total — not separable)</h2>
+<blockquote class="blockquote">
+<p><strong>Prompt 4:</strong> The site sidebar still highlights in blue not raspberry.</p>
+<p><strong>Prompt 5:</strong> and links are also blue highlighted, change that too.</p>
+<p><strong>Prompt 6:</strong> Okay, Can we add make the top bit of Feed look better: text should just have “Short comments, reading notes, and links to longer writing across carwil.net and Carwil without Borders.” (the latter linked) in the subtitle and no further text. Switch the source for Deadly Political Violence, Hugging Face Incident and Superintelligence posts to the local carwil.net versions. Add all 2025 woborders posts to the feed.</p>
+</blockquote>
+<p>These three arrived in rapid succession while harmonization edits and a full project render ran in the background; the usage export cannot attribute rows to each one.</p>
+<ul>
+<li><strong>Combined cost:</strong> $0.224 (65 requests, 5.8M tokens)</li>
+<li><strong>Files deleted:</strong> <code>feed-pulls/rss-2026-06-02-where-wikipedia-fits-in-my-research-life.yml</code> (deleted twice — the fetcher recreated it until the skips URL was corrected)</li>
+<li><strong>Files created:</strong> six <code>feed-pulls/rss-2025-*.yml</code> stubs; <code>months/{2025-02,2025-05,2025-06,2025-07,2025-12}.qmd</code></li>
+<li><strong>Files edited:</strong> <code>site-palette.css</code> (light-mode sidebar highlight + raspberry <code>--bs-link-color*</code>), <code>feed.qmd</code> (linked subtitle, plain RSS description, <code>feed: items: 50</code>), <code>data/feed_skips.yml</code> (+5 entries), three <code>feed-pulls/rss-2026-{09-23,10-18,11-02}-*.yml</code> (switched to local <code>posts/</code> sources), plus the harmonization execution listed under Prompt 3</li>
+</ul>
+</section>
+<section id="prompts-78-2-min-0.08-combined" class="level2">
+<h2 class="anchored" data-anchor-id="prompts-78-2-min-0.08-combined">11:30 / 11:31 — Prompts 7–8 (≈2 min, $0.08 combined)</h2>
+<blockquote class="blockquote">
+<p><strong>Prompt 7:</strong> Oh, and use “CARWIL.NET” instead of “LONGER POST” as the little highlight heading.</p>
+<p><strong>Prompt 8:</strong> RSS title: Threads of ethnography and anticolonialism</p>
+</blockquote>
+<p>Sent 50 seconds apart; approximate split <strong>P7 ≈ $0.045, P8 ≈ $0.032</strong>. Both turns’ render/verify cycles ran during the 11:31–12:27 gap (no logged requests — renders plus an away-from-keyboard pause).</p>
+<ul>
+<li><strong>Cost:</strong> $0.077 combined (10 requests)</li>
+<li><strong>Files edited:</strong> <code>micro_new.R</code> (post-stub kicker default → “Carwil.net”), three local-source stubs (kicker relabeled); <code>micro/2026-10-26-leiris-1951.qmd</code> (title, fills the RSS <code>&lt;title&gt;</code>), <code>AGENTS.md</code></li>
+</ul>
+</section>
+<section id="prompt-9-2-min-part-of-the-0.18-window-below" class="level2">
+<h2 class="anchored" data-anchor-id="prompt-9-2-min-part-of-the-0.18-window-below">12:27 — Prompt 9 (~2 min, part of the $0.18 window below)</h2>
+<blockquote class="blockquote">
+<p>Images for three blog posts are not linking successfully: Charles McMillan, No Kings, Trump’s authoritarian turn.</p>
+</blockquote>
+<p>Diagnosis: those were the only thumbnails served through the i0.wp.com Photon CDN proxy (Jetpack rewrites <code>og:image</code>); direct woborders.blog upload URLs verified 200 and substituted. Also added Photon-unwrapping + query-stripping to <code>fetch_items()</code> in <code>fetch-woborders.R</code>.</p>
+</section>
+<section id="prompt-10-2-min-same-window" class="level2">
+<h2 class="anchored" data-anchor-id="prompt-10-2-min-same-window">12:29 — Prompt 10 (~2 min, same window)</h2>
+<blockquote class="blockquote">
+<p>Please save these locally to images…</p>
+</blockquote>
+<p>Downloaded the three thumbnails to <code>images/posts/</code> with snake_case names and pointed the stubs at the local copies.</p>
+<ul>
+<li><strong>Combined cost (P9+P10):</strong> $0.179 (38 requests, 4.6M tokens)</li>
+<li><strong>Files created:</strong> <code>images/posts/peoples_march_washington_18jan2025.jpg</code>, <code>images/posts/no_kings_screenshot_15jun2025.png</code>, <code>images/posts/charles_mcmillian.jpg</code></li>
+<li><strong>Files edited:</strong> three <code>feed-pulls/rss-2025-{05-17,06-15,07-26}-*.yml</code> (twice: direct URLs, then local paths), <code>fetch-woborders.R</code></li>
+</ul>
+</section>
+<section id="prompt-11-4-min-0.04-logged-export-cut-off-mid-turn" class="level2">
+<h2 class="anchored" data-anchor-id="prompt-11-4-min-0.04-logged-export-cut-off-mid-turn">12:32 — Prompt 11 (≥4 min, $0.04 logged — export cut off mid-turn)</h2>
+<blockquote class="blockquote">
+<p>Don’t just do this as a patch; download all the linked woborders.blog images, store them locally, update urls, and change the import function.</p>
+</blockquote>
+<p>Downloaded all 7 remaining woborders.blog images to <code>images/posts/</code>, localized every reference (7 stubs + the huang item’s blog-image card), and added <code>local_image()</code> to <code>fetch-woborders.R</code> so future pulls automatically download post thumbnails locally (snake_case, sizing params stripped, remote-URL fallback on failure). Full project render followed.</p>
+<ul>
+<li><strong>Cost:</strong> $0.038 logged (11 requests before the 12:36 export cut off); the full render and verification are unlogged</li>
+<li><strong>Files created:</strong> <code>images/posts/{tech_oligarchs_at_inauguration.jpg, humanite_frontline_11juin2025.png, btselem_genocide_report.png, bbc_minab_installation_map.jpg, iran_graves_2026.png, mission_dakar_djibouti_map_minotaure_no2.png, ip_fatalities_closeup.png}</code></li>
+<li><strong>Files edited:</strong> seven remaining stubs with remote images, <code>micro/2026-11-11-huang-colom-headlines.qmd</code> (blog-image), <code>fetch-woborders.R</code></li>
+</ul>
+</section>
+<section id="prompt-12-not-in-the-usage-export" class="level2">
+<h2 class="anchored" data-anchor-id="prompt-12-not-in-the-usage-export">12:45 — Prompt 12 (not in the usage export)</h2>
+<blockquote class="blockquote">
+<p>Save this conversation as json and markdown to _design. Make a markdown file with a complete list of my prompts and their time-stamps, between them put the time, cost, and list of files edited or created, with a total summary at the bottom.</p>
+</blockquote>
+<ul>
+<li><strong>Cost:</strong> not in the export (postdates it)</li>
+<li><strong>Files created:</strong> <code>_design/conversation-2026-12-14.json</code>, <code>_design/conversation-2026-12-14.md</code></li>
+</ul>
+<hr>
+</section>
+<section id="total-summary" class="level2">
+<h2 class="anchored" data-anchor-id="total-summary">Total summary</h2>
+<ul>
+<li><strong>Prompts:</strong> 12 user prompts (plus 2 multiple-choice selections), 10:41–12:45 local.</li>
+<li><strong>Total cost, this session:</strong> <strong>$0.91 logged</strong> ($0.25 + $0.04 + $0.11 + $0.22 + $0.08 + $0.18 + $0.04); prompt 12 and prompt 11’s render/verify tail are unlogged (post-export).</li>
+<li><strong>Total cost, whole conversation (CSV):</strong> <strong>$4.78</strong> — of which $3.86 was the pre-compaction feed-system build (Dec 13 evening + Dec 14 morning) and $0.91 this post-compaction session.</li>
+<li><strong>Net files created (18):</strong> 1 micro note (<code>micro/2026-11-02-tab-stash-zotero.qmd</code>); 8 feed-pull stubs (2 talk local pulls, 6 hand-created 2025 pulls); 6 new month archive pages (<code>months/2025-02/05/06/07/12.qmd</code>, <code>months/2026-07.qmd</code>); 10 images under <code>images/posts/</code>; 2 conversation exports under <code>_design/</code>.</li>
+<li><strong>Net files deleted (3):</strong> <code>feed-pulls/rss-2026-05-22-following-my-work-in-2026.yml</code>, <code>feed-pulls/rss-2026-06-02-where-wikipedia-fits-in-my-research-life.yml</code>, <code>tags/michael-leris.qmd</code>.</li>
+<li><strong>Renamed (3):</strong> two Posit-AI screenshots (date-prefixed), <code>tags/sanfrancisco.qmd</code> → <code>san-francisco.qmd</code>.</li>
+<li><strong>Substantive code changes:</strong> <code>micro_new.R</code> gained <code>local_pull()</code>, tag canonicalization (<code>canonical_tags()</code>/<code>normalize_categories()</code> wired into <code>sync_feed()</code>), diacritic-folding <code>slugify</code>, “Carwil.net” kicker default; <code>_includes/feed-listing.ejs.md</code> gained two-image pair rendering and diacritic-folding <code>slugTag</code>; <code>_includes/feed.css</code> gained <code>.feed-image-pair</code>; <code>site-palette.css</code> gained light-mode raspberry links and sidebar highlight; <code>fetch-woborders.R</code> gained Photon unwrapping and automatic local image download (<code>local_image()</code>).</li>
+<li><strong>Data fixes:</strong> tag display names harmonized to woborders casing (auto-normalization now self-heals variants); three posts re-sourced to their local carwil.net versions; all woborders.blog images localized to <code>images/posts/</code>; feed RSS capacity raised from the silent 20-item default to 50.</li>
+</ul>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/carwilb\.github\.io\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

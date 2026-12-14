@@ -7,7 +7,7 @@ date: "2026-03-01"
 type: post
 kicker: Carwil without Borders
 description: "The author asked Google Gemini to research the air strike on a girls' primary school in Minab, Iran, and its possible motivation; the model responded with fabricated sources and lurid details that justified the attack."
-image: "https://woborders.blog/wp-content/uploads/2026/03/bbc-minab-installation-map.jpg?w=800"
+image: /images/posts/bbc_minab_installation_map.jpg
 path: https://woborders.blog/2026/03/01/gemini-fanfic-iran/
 subscribe: https://woborders.blog/2026/05/22/following-my-work-in-2026/
 categories: [AI Failure Modes]
