@@ -6,8 +6,8 @@ image: /images/blumenbach/Bild_Blumenbach.jpg
 format:
   html:
     theme:
-      light: [cosmo, ../../historical.scss]
-      dark: [slate, ../../historical.scss]
+      light: [cosmo, ../../_styles/historical.scss]
+      dark: [slate, ../../_styles/historical.scss]
     page-layout: full
 execute:
   echo: false

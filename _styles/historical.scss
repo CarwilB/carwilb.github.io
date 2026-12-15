@@ -58,6 +58,7 @@ main .subtitle {
   font-family: $serif;
   font-style: italic;
   font-weight: 400;
+  text-align: left; /* p rule above would justify it */
 }
 
 /* Lists and quoted extracts are left ragged, not justified */

@@ -7,7 +7,7 @@ format:
   html:
     toc: false
     margin-left: auto
-    css: dark-mode.css
+    css: ../../_styles/facility-directory-dark.css
 bibliography: references.bib
 execute:
   echo: false

@@ -14,11 +14,8 @@ body.quarto-dark {
   --fd-active: #5fae5f;  /* light: #2a7a2a */
 }
 
-/* Wikipedia W icon: bright mode shows the black-tile block W; in dark
-   mode swap to the white-tile W so the badge stays visible. */
-body.quarto-dark img.wiki-w-icon {
-  content: url("../../images/wikipedia_w_white.svg");
-}
+/* The Wikipedia W dark-mode swap now lives in icon-links.css, which
+   every page loads. */
 
 /* Table chrome */
 body.quarto-dark .Reactable {

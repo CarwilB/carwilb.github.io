@@ -7,7 +7,7 @@ date: last-modified
 image: coverage_map_screenshot.png
 format:
   html:
-    css: ../../wikipedia-links.css
+    css: ../../_styles/wikipedia-links.css
 execute:
   echo: false
   warning: false

@@ -7,7 +7,7 @@ bibliography: references.bib
 reference-location: margin
 format: 
   html:
-    css: ../styles.css
+    css: ../_styles/margin-containers.css
     citation-location: margin
 image: /images/decolonizing-methodologies.jpg
 ---

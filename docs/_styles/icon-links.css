@@ -1,0 +1,43 @@
+/*
+   Icon glyphs for facility tables and listings: the Wikipedia W and
+   the Relevant Research hexagon.
+
+   This file lives in _styles/, one level below the site root, so its
+   url()s resolve against the site root at any page depth — on the site
+   and in locally opened output files alike. Markup carries only a class:
+
+     <a href="…" target="_blank" title="…">
+       <span class="icon-wiki" role="img" aria-label="Wikipedia article"></span>
+     </a>
+
+   Adding another source icon: give it a class here and append an
+   icon_link() in the table renderer.
+*/
+
+.icon-wiki,
+.icon-detrep {
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  vertical-align: middle;
+}
+
+/* Wikipedia W: black-tile block W in bright mode */
+.icon-wiki {
+  width: 14px;
+  height: 14px;
+  background-image: url("../images/wikipedia_w_black.svg");
+}
+
+/* Relevant Research hexagon (transparent PNG, orange on any background) */
+.icon-detrep {
+  width: 12px;
+  height: 14px;
+  background-image: url("../images/relevant-research-icon.png");
+}
+
+/* Dark mode: white-tile W so the badge stays visible */
+body.quarto-dark .icon-wiki {
+  background-image: url("../images/wikipedia_w_white.svg");
+}

@@ -7,8 +7,8 @@ date-format: "YYYY"
 format:
   html:
     theme:
-      light: [cosmo, ../../historical.scss]
-      dark: [slate, ../../historical.scss]
+      light: [cosmo, ../../_styles/historical.scss]
+      dark: [slate, ../../_styles/historical.scss]
 reference-location: margin
 execute:
   echo: false

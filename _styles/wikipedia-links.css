@@ -11,7 +11,7 @@
    Opt in per page (path relative to the source file):
      format:
        html:
-         css: ../../wikipedia-links.css
+         css: ../../_styles/wikipedia-links.css
 
    Rules are scoped to *.wikipedia.org links only, so the rest of
    the page keeps the site palette.

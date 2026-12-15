@@ -206,39 +206,34 @@ make_facility_table <- function(df,
       style      = list(verticalAlign = "center"),
       cell = function(value, index) {
         row <- df[index, ]
-        # Icon links for this facility. To add another source, give df the
-        # corresponding *_url column and append another icon_link() here.
-        icon_link <- function(url, img_src, alt, title, width = "14",
-                              height = "14", css_class = "wiki-w-icon") {
+        # Icon links for this facility. Images live in the site-wide
+        # _styles/icon-links.css, so no image paths appear here — the cell
+        # just carries a class. To add another source, define an .icon-*
+        # rule there and append another icon_link() here.
+        icon_link <- function(url, css_class, label, title) {
           tags$a(
             href = url, target = "_blank", title = title,
             style = "text-decoration:none; margin-right:4px;",
-            tags$img(
-              src = img_src, class = css_class, alt = alt,
-              width = width, height = height,
-              style = "display:inline-block; vertical-align:middle;"
+            tags$span(
+              class = css_class, role = "img", `aria-label` = label
             )
           )
         }
         out <- list()
         if (!is.null(row$wiki_url) && !is.na(row$wiki_url) && nzchar(row$wiki_url)) {
-          # Black-tile W in bright mode; dark-mode.css swaps it to the
-          # white-tile W on body.quarto-dark.
+          # Bright mode shows the black-tile W; icon-links.css swaps it to
+          # the white-tile W on body.quarto-dark.
           out <- c(out, list(icon_link(
-            row$wiki_url, "/images/wikipedia_w_black.svg",
-            "Wikipedia article",
+            row$wiki_url, "icon-wiki", "Wikipedia article",
             paste0("Wikipedia article: ", row$canonical_name)
           )))
         }
         if (!is.null(row$detrep_url) && !is.na(row$detrep_url) && nzchar(row$detrep_url)) {
-          # Relevant Research hexagon logo (transparent PNG, orange on any
-          # background — no dark-mode swap needed). Same 14px height as the
-          # Wikipedia W; the width follows the logo's 240:277 aspect.
+          # Relevant Research hexagon: orange on any background, so no
+          # dark-mode swap is needed.
           out <- c(out, list(icon_link(
-            row$detrep_url, "/images/relevant-research-icon.png",
-            "Detention Reports statistical report",
-            paste0("Detention Reports statistical report: ", row$canonical_name),
-            width = "12", height = "14", css_class = "detrep-icon"
+            row$detrep_url, "icon-detrep", "Detention Reports statistical report",
+            paste0("Detention Reports statistical report: ", row$canonical_name)
           )))
         }
         if (length(out) == 0) return("")
