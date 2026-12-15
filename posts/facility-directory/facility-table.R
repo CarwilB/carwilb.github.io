@@ -144,16 +144,16 @@ adp_bars_svg <- function(values, width = 140, bar_h_max = 26, gap = 1.2) {
 # ── Reactable builder ─────────────────────────────────────────────────────────
 
 make_facility_table <- function(df,
-                                 columns  = c("facility", "type", "status",
+                                 columns  = c("facility", "wiki", "type", "status",
                                               "adp", "ddp_peak", "detloc",
                                               "adp_bars", "ddp_sparkline"),
                                  min_peak = 2) {
 
   df <- df |> filter(is.na(effective_peak) | effective_peak >= min_peak)
-  sd <- SharedData$new(df, ~canonical_id)
 
   key_map <- c(
     facility      = "canonical_name",
+    wiki          = "wiki_url",
     type          = "facility_type_wiki",
     status        = "status_label",
     adp           = "adp_label",
@@ -163,6 +163,12 @@ make_facility_table <- function(df,
     ddp_sparkline = "ddp_sparkline"
   )
   selected_data_cols <- unname(key_map[columns])
+
+  # reactable displays columns in data-frame order (colDef order does not
+  # control it), so physically move the requested columns to the front,
+  # in the requested order. Must precede SharedData$new().
+  df <- df |> dplyr::relocate(dplyr::all_of(selected_data_cols))
+  sd <- SharedData$new(df, ~canonical_id)
 
   all_col_defs <- list(
 
@@ -184,8 +190,59 @@ make_facility_table <- function(df,
         div(
           style = "line-height:1.3;",
           div(style = "font-weight:600; font-size:0.88em;", row$canonical_name),
-          div(style = "color:#666; font-size:0.78em;", row$location)
+          div(style = "color:var(--fd-dim, #666); font-size:0.78em;", row$location)
         )
+      }
+    ),
+
+    wiki_url = colDef(
+      name       = "",
+      html       = TRUE,
+      sortable   = FALSE,
+      filterable = FALSE,
+      minWidth   = 42,
+      maxWidth   = 42,
+      align      = "center",
+      style      = list(verticalAlign = "center"),
+      cell = function(value, index) {
+        row <- df[index, ]
+        # Icon links for this facility. To add another source, give df the
+        # corresponding *_url column and append another icon_link() here.
+        icon_link <- function(url, img_src, alt, title, width = "14",
+                              height = "14", css_class = "wiki-w-icon") {
+          tags$a(
+            href = url, target = "_blank", title = title,
+            style = "text-decoration:none; margin-right:4px;",
+            tags$img(
+              src = img_src, class = css_class, alt = alt,
+              width = width, height = height,
+              style = "display:inline-block; vertical-align:middle;"
+            )
+          )
+        }
+        out <- list()
+        if (!is.null(row$wiki_url) && !is.na(row$wiki_url) && nzchar(row$wiki_url)) {
+          # Black-tile W in bright mode; dark-mode.css swaps it to the
+          # white-tile W on body.quarto-dark.
+          out <- c(out, list(icon_link(
+            row$wiki_url, "/images/wikipedia_w_black.svg",
+            "Wikipedia article",
+            paste0("Wikipedia article: ", row$canonical_name)
+          )))
+        }
+        if (!is.null(row$detrep_url) && !is.na(row$detrep_url) && nzchar(row$detrep_url)) {
+          # Relevant Research hexagon logo (transparent PNG, orange on any
+          # background — no dark-mode swap needed). Same 14px height as the
+          # Wikipedia W; the width follows the logo's 240:277 aspect.
+          out <- c(out, list(icon_link(
+            row$detrep_url, "/images/relevant-research-icon.png",
+            "Detention Reports statistical report",
+            paste0("Detention Reports statistical report: ", row$canonical_name),
+            width = "12", height = "14", css_class = "detrep-icon"
+          )))
+        }
+        if (length(out) == 0) return("")
+        tagList(out)
       }
     ),
 
@@ -193,7 +250,7 @@ make_facility_table <- function(df,
       name       = "Type",
       minWidth   = 160,
       filterable = TRUE,
-      style      = list(fontSize = "0.82em", color = "#444")
+      style      = list(fontSize = "0.82em", color = "var(--fd-text, #444)")
     ),
 
     status_label = colDef(
@@ -207,11 +264,11 @@ make_facility_table <- function(df,
           style = "font-size:0.82em; line-height:1.5;",
           div(span(
             style = paste0("font-weight:600; color:",
-                           if (isTRUE(row$status_label == "Active")) "#2a7a2a"
-                           else "#888", ";"),
+                           if (isTRUE(row$status_label == "Active")) "var(--fd-active, #2a7a2a)"
+                           else "var(--fd-dim, #888)", ";"),
             row$status_label
           )),
-          div(style = "color:#666;", row$span_label)
+          div(style = "color:var(--fd-dim, #666);", row$span_label)
         )
       }
     ),
@@ -236,7 +293,7 @@ make_facility_table <- function(df,
       name       = "DETLOC",
       minWidth   = 85,
       filterable = TRUE,
-      style      = list(fontSize = "0.80em", fontFamily = "monospace", color = "#555")
+      style      = list(fontSize = "0.80em", fontFamily = "monospace", color = "var(--fd-dim, #555)")
     ),
 
     adp_values = colDef(

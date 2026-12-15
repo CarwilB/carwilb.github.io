@@ -1,0 +1,232 @@
+---
+title: "ICE detention facilities in red on Wikipedia"
+subtitle: "Mapping Wikipedia articles on immigration detention and how you can help complete the picture"
+description: "Mapping Wikipedia articles on immigration detention and how you can help complete the picture"
+author: "Carwil Bjork-James"
+date: last-modified
+image: coverage_map_screenshot.png
+format:
+  html:
+    css: ../../wikipedia-links.css
+execute:
+  echo: false
+  warning: false
+---
+
+```{r}
+#| label: load-packages
+#| include: false
+library(dplyr)
+```
+
+```{r}
+#| label: load-data
+# One row per FY25-FY26 union facility with its FY26 ADP and the status of
+# its Wikipedia article. Produced by the ice-detention targets pipeline
+# (wiki_link_coverage target, R/wiki-coverage.R); copied here by copy-data.sh.
+wc <- readRDS("data/wiki-link-coverage-fy25-26.rds")
+
+total_adp <- sum(wc$adp)
+covered <- sum(wc$adp[wc$has_page]) / total_adp
+
+# Unconnected facilities, ranked by ADP, with cumulative shares of
+# (a) all detainees and (b) the unconnected population itself
+unc <- wc |>
+  filter(!has_page) |>
+  arrange(desc(adp)) |>
+  mutate(
+    cum_share_all = cumsum(adp) / total_adp,
+    cum_share_own = cumsum(adp) / sum(adp)
+  )
+
+n_need_80 <- which(unc$cum_share_own >= 0.8 - 1e-9)[1]
+```
+
+## Coverage today
+
+The Wikipedia page on [List of immigrant detention sites in the United States](https://en.wikipedia.org/wiki/List_of_immigrant_detention_sites_in_the_United_States#Detention_facilities_used_by_ICE) features an algorithmically generated table of facilities in use in Federal fiscal year 2025 and 2026. The FY25–FY26 table lists **`{r} nrow(wc)`** facilities with a combined FY26 average daily population (ADP) of **`{r} format(round(sum(wc$adp)), big.mark = ",")`** detainees. Wikipedia currently has articles (or redirects to parts of articles) for **`{r} sum(wc$has_page)`** of them (`{r} paste0(round(100 * mean(wc$has_page), 1), "%")`), holding **`{r} paste0(round(100 * sum(wc$adp[wc$has_page]) / sum(wc$adp), 1), "%")`** of FY26 detainees.
+
+```{r}
+#| label: status-breakdown
+wc |>
+  group_by(page_status) |>
+  # treat redirects as articles for the purpose of this summary
+  mutate(page_status = if_else(page_status == "redirect", "article", page_status)) |>
+  summarise(
+    facilities = n(),
+    `facility share` = paste0(round(100 * n() / nrow(wc), 1), "%"),
+    adp = round(sum(adp)),
+    `ADP share` = paste0(round(100 * sum(adp) / sum(wc$adp), 1), "%"),
+    .groups = "drop"
+  ) |>
+  arrange(desc(adp)) |>
+  rename(status = page_status) |>
+  knitr::kable()
+```
+
+### Page creation dates
+
+::: column-margin
+```{r}
+#| label: creation-dates
+pages <- wc |>
+  filter(has_page) |>
+  mutate(created_year = as.integer(substr(as.character(creation_date), 1, 4)))
+
+# pages |>
+#   count(created_year, name = "pages created") |>
+#   rename(year = created_year) |>
+#   knitr::kable()
+
+# revision count for a facility's connected page (target counts for redirects)
+rev_of <- function(name) pages$n_revisions[pages$facility_name == name]
+
+library(ggplot2)
+library(ggthemes)
+library(scales)
+
+pages |>
+  count(created_year, name = "pages_created") |>
+  ggplot(aes(x = created_year, y = pages_created)) +
+  geom_col(fill = "steelblue", width = 0.75) +
+  # Use a direct title instead of a y-axis label to save horizontal space
+  labs(
+    title = "Pages created per year",
+    x = NULL,
+    y = NULL
+  ) +
+  # Format large numbers cleanly (e.g., 10k instead of 10000) and reduce tick count
+  scale_y_continuous(
+    limits = c(0, NA),
+    expand = expansion(mult = c(0, 0.05)),
+    breaks = breaks_pretty(n = 3),
+    labels = label_number(scale_cut = cut_short_scale())
+  ) +
+  # Use fewer x-axis breaks (every 8-10 years) and 2-digit years ('04) to prevent crowding
+  scale_x_continuous(
+    breaks = seq(2008, 2024, by = 8),
+    labels = \(x) paste0("'", substr(x, 3, 4))
+  ) +
+  # Scale up base_size relative to the small physical output size
+  theme_classic(base_size = 20) +
+  theme(
+    plot.title = element_text(face = "bold", size = rel(1.1), margin = margin(b = 8)),
+    plot.title.position = "plot",
+    axis.text = element_text(color = "black", size = rel(0.95)),
+    axis.line = element_line(linewidth = 0.8),
+    axis.ticks = element_line(linewidth = 0.8),
+    axis.ticks.length = unit(4, "pt"),
+    # Remove excess outer margins so the plot fills the narrow column
+    plot.margin = margin(2, 4, 2, 2, unit = "pt")
+  )
+```
+:::
+
+Articles were created between `{r} format(min(pages$creation_date), "%B %Y")` and `{r} format(max(pages$creation_date), "%B %d, %Y")`; the median article has `{r} median(pages$n_revisions)` revisions. Revision counts are exact up to 1,000 (the query pages through 500 revisions at a time, and heavily edited pages are probed for the next 500). `{r} sum(pages$n_revisions > 500)` articles have more than 500 revisions: the [Metropolitan Detention Center, Brooklyn](https://en.wikipedia.org/wiki/Metropolitan_Detention_Center,_Brooklyn) with `{r} rev_of("Brooklyn MDC")` edits and the Florida Soft-Sided Facility, or "[Alligator Alcatraz](https://en.wikipedia.org/wiki/Alligator_Alcatraz)," with `{r} rev_of("Florida Soft-Sided Facility")` edits.
+
+## Map of our coverage of active facilities
+
+The `{r} nrow(wc)` facilities in the FY25–FY26 table, one circle each. Blue circles mark facilities with a live Wikipedia page — an article, or a redirect that lands on real content; red circles mark the rest. Circle size represents average daily population. Click any facility for its location and type (bold, colored with the facility-type palette of the [main detention map](../ice-detention-map/)), its ADP, and a link to its Wikipedia page where one exists.
+
+::: callout-important
+Actually there are a lot more places where ICE detains immigrants, as [I report here](../ddp-comparison-26/) based on FOIA-obtained data via the [Deportation Data Project](https://deportationdata.org/). However, including my complex calculations there on the Wikipedia list page feels a bit too much like original research for Wikipedia policies. The largest individual sites that ICE keeps off its official reports are listed [here](../ddp-comparison-26/#peak-population-by-facility), and they would also make important articles.
+:::
+
+::: column-screen-inset
+```{r}
+#| label: coverage-map
+#| fig-asp: 1.1
+source("coverage-map-post.R")
+coverage_map
+```
+:::
+
+## How you can help complete the picture
+
+Like I said up above: Wikipedia currently covers `{r} sum(wc$has_page)` of the `{r} nrow(wc)` listed ICE facilities (`{r} paste0(round(100 * mean(wc$has_page), 1), "%")`), holding `{r} paste0(round(100 * sum(wc$adp[wc$has_page]) / sum(wc$adp), 1), "%")` of FY26 detainees.
+
+If we start with the facilities that have the largest number of detainees in 2026, we can do a lot with relatively few articles. Our first table counts articles needed beyond current coverage to reach each decile of **all detainees**; table (b) counts articles needed to cover each decile of the **not-yet-connected population** itself.
+
+```{r}
+#| label: decile-tables
+articles_needed <- function(cum_share, level) {
+  if (cum_share[1] >= level - 1e-9) return(0L)
+  which(cum_share >= level - 1e-9)[1]
+}
+
+coverage_after_n <- tibble::tibble(
+  n = seq_along(unc$adp),
+  # total all-detainee coverage once the first n unconnected facilities
+  # (largest first) have pages
+  share = covered + unc$cum_share_all
+)
+
+bind_rows(
+  tibble::tibble(
+    population = "of all detainees",
+    `ADP share` = paste0(1:10 * 10, "%"),
+    `articles needed` = sapply(1:10, function(k)
+      articles_needed(coverage_after_n$share, k / 10))
+  ),
+  tibble::tibble(
+    population = "of those not yet connected",
+    `ADP share` = paste0(1:10 * 10, "%"),
+    `articles needed` = sapply(1:10, function(k)
+      articles_needed(unc$cum_share_own, k / 10))
+  )
+) |>
+  tidyr::pivot_wider(names_from = population, values_from = `articles needed`) |>
+  mutate(across(starts_with("of "),
+                ~ if_else(.x == 0, "Done", as.character(.x)))) |>
+  knitr::kable(align = "lrrrrrrrrrr")
+```
+
+Copyable `{{Infobox prison}}` and `{{Bar chart}}` wikitext for any facility — including every row below — is generated by the [ICE facility infobox generator](https://carwil.net/tools/ice-infobox-generator.html). Please feel free to use these bits of text. They are already fully cited and match Wikipedia expectations. If an infobox already exists, be thoughtful about incorporating existing content.
+
+If you're creating a new article, please remember to follow Wikipedia guidelines. Your first posted edit must establish, with reliable and independent sources, that its topic is [notable](https://en.wikipedia.org/wiki/Wikipedia:Notability). [Don't write with an LLM](https://en.wikipedia.org/wiki/Wikipedia:Writing_articles_with_large_language_models). If you think you might need time to work on the article first, create it [as a draft](https://en.wikipedia.org/wiki/Wikipedia:Drafts). Here's more [guidance to get you started](https://en.wikipedia.org/wiki/Help:Your_first_article).
+
+### Ranked worklist: the top `{r} n_need_80` facilities
+
+The largest unconnected facilities, in article-creation order. The **article** column links to Wikipedia's create page for the best candidate title (the facility's name where no candidate title is pinned), shown in red as a red link would be on Wikipedia. The milestone column marks the ranks at which the listed coverage thresholds are first reached; row **`{r} n_need_80`** is the last one needed to cover 80% of the not-yet-connected population.
+
+```{r}
+#| label: worklist
+threshold_ranks <- function(cum_share, levels) {
+  sapply(levels, function(k) which(cum_share >= k / 10 - 1e-9)[1])
+}
+all_ranks <- threshold_ranks(covered + unc$cum_share_all, c(7, 8, 9))
+own_ranks <- threshold_ranks(unc$cum_share_own, 1:8)
+
+# Red-link creation URL: opens Wikipedia's editor pre-loaded with the title
+# to create. Concept from the redirect generator (wiki-graph project).
+create_link <- function(title) {
+  url <- paste0(
+    "https://en.wikipedia.org/w/index.php?title=",
+    utils::URLencode(title, reserved = TRUE),
+    "&action=edit&redlink=1"
+  )
+  # Red coloring comes from wikipedia-links.css, keyed on redlink=1.
+  sprintf('<a href="%s" target="_blank">%s</a>',
+          url, htmltools::htmlEscape(title))
+}
+
+unc |>
+  slice_head(n = n_need_80) |>
+  mutate(
+    rank = row_number(),
+    `cum. all detainees` = paste0(round(100 * (covered + cum_share_all), 1), "%"),
+    `cum. unconnected` = paste0(round(100 * cum_share_own, 1), "%"),
+    milestone = case_when(
+      !is.na(match(rank, all_ranks)) ~
+        paste0(c(70, 80, 90)[match(rank, all_ranks)], "% of all detainees"),
+      !is.na(match(rank, own_ranks)) ~
+        paste0(10 * match(rank, own_ranks), "% of unconnected"),
+      .default = ""
+    ),
+    article_title = if_else(candidate_title, link_target, facility_name),
+    article = create_link(article_title)
+  ) |>
+  select(rank, facility_name, adp, article,
+         `cum. all detainees`, `cum. unconnected`, milestone) |>
+  knitr::kable(format = "html", escape = FALSE)
+```

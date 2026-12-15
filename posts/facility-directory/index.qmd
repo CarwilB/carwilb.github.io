@@ -7,6 +7,7 @@ format:
   html:
     toc: false
     margin-left: auto
+    css: dark-mode.css
 bibliography: references.bib
 execute:
   echo: false
@@ -18,18 +19,33 @@ image: facility-directory.png
 ```{r setup}
 source("facility-table.R")
 facility_tbl <- readRDS("data/facility_tbl.rds")
+
+# Wikipedia article links: drawn from the wiki-coverage dataset built by the
+# ice-detention pipeline (same data behind the wiki-ice-coverage post).
+# has_page covers articles and redirects; both are linkable Wikipedia pages.
+wiki_coverage <- readRDS("../wiki-ice-coverage/data/wiki-link-coverage-fy25-26.rds")
+facility_tbl <- facility_tbl |>
+  left_join(
+    wiki_coverage |> select(canonical_id, has_page, link_target),
+    by = "canonical_id"
+  ) |>
+  mutate(wiki_url = if_else(
+    has_page & !is.na(link_target) & nzchar(link_target),
+    paste0("https://en.wikipedia.org/wiki/", gsub(" ", "_", link_target)),
+    NA_character_
+  ))
 ```
 
 This directory covers `r nrow(facility_tbl)` U.S. immigration detention facilities across all data sources. The table combines ICE annual detention statistics (FY 2010–2026) with daily population data from the Deportation Data Project (October 2022–March 2026). Use the filter boxes and the peak population slider to narrow the list.
 
-**Columns:** *ADP* is the reported average daily population (most recent available year). *DDP Peak* is the single-day peak recorded in the Deportation Data Project daily counts. The bar chart shows ADP by fiscal year (FY10–FY26, with a gap for FY18 where no data was published). The sparkline shows daily population from the DDP dataset; thin white lines mark January 1.
+**Columns:** *ADP* is the reported average daily population (most recent available year). *DDP Peak* is the single-day peak recorded in the Deportation Data Project daily counts. After the facility name, a small **W** links to its Wikipedia article, where one exists, and a Relevant Research logo links to the facility's statistical report at [Detention Reports](https://detentionreports.com/) (interval average daily population, length of stay, classification, and contract details). The bar chart shows ADP by fiscal year (FY10–FY26, with a gap for FY18 where no data was published). The sparkline shows daily population from the DDP dataset; thin white lines mark January 1.
 
 ::: {.column-page-right}
 
 ```{r table}
 make_facility_table(
   facility_tbl,
-  columns = c("facility", "type", "status", "adp", "ddp_peak",
+  columns = c("facility", "wiki", "type", "status", "adp", "ddp_peak",
               "detloc", "adp_bars", "ddp_sparkline")
 )
 ```

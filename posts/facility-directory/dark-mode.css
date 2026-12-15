@@ -1,0 +1,99 @@
+/*
+   Dark mode for the facility directory table.
+
+   Quarto's dark theme does not restyle reactable, which carries the
+   light nytimes theme; these overrides activate on body.quarto-dark.
+   reactable injects its theme as runtime-generated rules, so !important
+   is needed to win the cascade.
+*/
+
+/* Text tones used by inline cell styles in facility-table.R */
+body.quarto-dark {
+  --fd-dim:    #98a2ac;  /* light: #666 / #555 / #888 */
+  --fd-text:   #c9ced4;  /* light: #444 */
+  --fd-active: #5fae5f;  /* light: #2a7a2a */
+}
+
+/* Wikipedia W icon: bright mode shows the black-tile block W; in dark
+   mode swap to the white-tile W so the badge stays visible. */
+body.quarto-dark img.wiki-w-icon {
+  content: url("../../images/wikipedia_w_white.svg");
+}
+
+/* Table chrome */
+body.quarto-dark .Reactable {
+  background-color: #212529 !important;
+  color: #dee2e6 !important;
+}
+body.quarto-dark .Reactable .rt-th,
+body.quarto-dark .Reactable .rt-td {
+  background-color: #212529 !important;
+  border-color: #3d444d !important;
+  color: #dee2e6 !important;
+}
+body.quarto-dark .Reactable .rt-th {
+  color: #adb5bd !important;  /* header labels: light mode #999 */
+}
+/* Sort arrows are drawn with borders; retint them */
+body.quarto-dark .Reactable .rt-sort {
+  border-color: #8a939e !important;
+}
+/* Row hover highlight: light mode #eeeeee */
+body.quarto-dark .Reactable .rt-tr-highlight {
+  background-color: #31363c !important;
+}
+/* Filter inputs and page controls: light mode white */
+body.quarto-dark .Reactable .rt-filter input,
+body.quarto-dark .Reactable .rt-search input,
+body.quarto-dark .Reactable .rt-page-jump input {
+  background-color: #2b3036 !important;
+  color: #dee2e6 !important;
+  border-color: #495057 !important;
+}
+body.quarto-dark .Reactable .rt-page-size select {
+  background-color: #2b3036 !important;
+  color: #dee2e6 !important;
+  border-color: #495057 !important;
+}
+/* Pagination text and buttons: light mode #333 */
+body.quarto-dark .Reactable .rt-pagination,
+body.quarto-dark .Reactable .rt-page-button,
+body.quarto-dark .Reactable .rt-page-info,
+body.quarto-dark .Reactable .rt-page-ellipsis {
+  color: #adb5bd !important;
+}
+body.quarto-dark .Reactable .rt-page-button:hover,
+body.quarto-dark .Reactable .rt-page-button-current {
+  color: #dee2e6 !important;
+}
+
+/* Crosstalk peak-population slider (ion range slider, shiny skin):
+   default is a blue bar, blue value bubbles, and grey handles/labels. */
+body.quarto-dark .irs-line,
+body.quarto-dark .irs-bar-edge {
+  background: #3d444d !important;
+  border-color: #3d444d !important;
+}
+body.quarto-dark .irs-bar {
+  background: #8f4a2d !important;  /* terracotta, matches site accent */
+  border-color: #8f4a2d !important;
+}
+/* Value bubbles above the handles: blue background with grey text was
+   unreadable; terracotta bubble with white text matches the bar. */
+body.quarto-dark .irs-from,
+body.quarto-dark .irs-to,
+body.quarto-dark .irs-single {
+  color: #fff !important;
+  background-color: #8f4a2d !important;
+}
+/* Handles: light knobs with a visible border on the dark track */
+body.quarto-dark .irs-handle {
+  background-color: #e9ecef !important;
+  border-color: #868e96 !important;
+  box-shadow: none !important;
+}
+/* Min/max value labels: were dim grey */
+body.quarto-dark .irs-min,
+body.quarto-dark .irs-max {
+  color: #ced4da !important;
+}

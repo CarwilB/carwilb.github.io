@@ -1,0 +1,46 @@
+/*
+   Wikipedia link palette for Wikipedia-heavy pages.
+
+   On Wikipedia, link color carries meaning for its editors:
+     blue (#0645ad) = an existing article
+     red  (#ba0000) = a page that has not been written yet ("red link")
+   Wikipedia-facing pages on this site adopt those colors so the
+   page reads correctly at a glance; the site-wide raspberry link
+   color is too easily mistaken for a red link at body-text size.
+
+   Opt in per page (path relative to the source file):
+     format:
+       html:
+         css: ../../wikipedia-links.css
+
+   Rules are scoped to *.wikipedia.org links only, so the rest of
+   the page keeps the site palette.
+*/
+
+a[href*=".wikipedia.org/"] {
+  color: #0645ad;
+}
+
+a[href*=".wikipedia.org/"]:visited {
+  color: #0b0080;
+}
+
+/* Red links: Wikipedia's article-creation URLs carry redlink=1 */
+a[href*=".wikipedia.org/"][href*="redlink"] {
+  color: #ba0000;
+}
+
+a[href*=".wikipedia.org/"][href*="redlink"]:visited {
+  color: #a55858;
+}
+
+/* Dark mode: lightened so both colors stay readable */
+body.quarto-dark a[href*=".wikipedia.org/"],
+body.quarto-dark a[href*=".wikipedia.org/"]:visited {
+  color: #6ba7f7;
+}
+
+body.quarto-dark a[href*=".wikipedia.org/"][href*="redlink"],
+body.quarto-dark a[href*=".wikipedia.org/"][href*="redlink"]:visited {
+  color: #e06a6a;
+}
