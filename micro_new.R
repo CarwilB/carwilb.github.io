@@ -1,5 +1,9 @@
 # Create a new micro feed item (note, quote, or pull of a longer post).
 #
+# Full user guide: feed_guide() opens _drafts/feed-authoring-guide.html
+# in the Viewer pane (parameter tables, templates, and where each existing
+# feed item came from).
+#
 # Interactive use:
 #   source("micro_new.R")
 #   micro_new("note", "my-comment-slug", tags = c("bolivia", "opendata"))
@@ -974,6 +978,34 @@ sync_feed <- function() {
   for (m in months) month_page(m)
   if (length(months)) months_index(months)
   invisible(list(threads = threads, tags = tags, months = months))
+}
+
+# Open the feed-authoring guide (_drafts/feed-authoring-guide.html) in the
+# RStudio Viewer pane (falls back to the browser elsewhere). Re-renders it
+# from the .qmd first if the qmd is newer than the HTML.
+feed_guide <- function(render = TRUE) {
+  # Feed tooling assumes the project root is the working directory
+  src <- "_drafts/feed-authoring-guide.qmd"
+  html <- sub("[.]qmd$", ".html", src)
+  if (!file.exists(src)) {
+    stop("feed-authoring-guide.qmd not found under the working directory; ",
+         "setwd() to the project root (or source micro_new.R from there)")
+  }
+  if (render && file.exists(src) &&
+      (!file.exists(html) || file.mtime(src) > file.mtime(html)) &&
+      nzchar(Sys.which("quarto"))) {
+    owd <- setwd(dirname(src))
+    on.exit(setwd(owd), add = TRUE)
+    system(paste("quarto render", shQuote(basename(src)), "--to html"))
+  }
+  if (!file.exists(html)) stop("Guide not found (and not rendered): ", html)
+  if (requireNamespace("rstudioapi", quietly = TRUE) &&
+      rstudioapi::isAvailable()) {
+    rstudioapi::viewer(normalizePath(html))
+  } else {
+    utils::browseURL(normalizePath(html))
+  }
+  invisible(normalizePath(html))
 }
 
 # Terminal entry point (runs only when executed directly, not when this
