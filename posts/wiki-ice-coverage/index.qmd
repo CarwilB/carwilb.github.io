@@ -132,7 +132,7 @@ The `{r} nrow(wc)` facilities in the FY25–FY26 table, one circle each. Blue ci
 Actually there are a lot more places where ICE detains immigrants, as [I report here](../ddp-comparison-26/) based on FOIA-obtained data via the [Deportation Data Project](https://deportationdata.org/). However, including my complex calculations there on the Wikipedia list page feels a bit too much like original research for Wikipedia policies. The largest individual sites that ICE keeps off its official reports are listed [here](../ddp-comparison-26/#peak-population-by-facility), and they would also make important articles.
 :::
 
-::: column-screen-inset
+::: column-screen-inset-right
 ```{r}
 #| label: coverage-map
 #| fig-asp: 1.1

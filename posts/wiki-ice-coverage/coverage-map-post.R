@@ -29,22 +29,22 @@ geo_all <- read_csv("data/facilities-geocoded-all.csv", show_col_types = FALSE)
 # ── Color palette: facility type (from facilities-map.R) ────────────────────
 
 type_colors <- c(
-  "Jail"                                    = "#377eb8",
-  "Jail/Prison"                             = "#377eb8",
-  "Private Migrant Detention Center"      = "#e41a1c",
-  "Dedicated Migrant Detention Center"    = "#4daf4a",
-  "ICE Migrant Detention Center"          = "#984ea3",
+  "Jail" = "#377eb8",
+  "Jail/Prison" = "#377eb8",
+  "Private Migrant Detention Center" = "#e41a1c",
+  "Dedicated Migrant Detention Center" = "#4daf4a",
+  "ICE Migrant Detention Center" = "#984ea3",
   "ICE Short-Term Migrant Detention Center" = "#ff7f00",
-  "Family Detention Center"               = "#a65628",
-  "Juvenile Detention Center"             = "#543005",
-  "Federal Prison"                        = "#f781bf",
-  "State Migrant Detention Center"        = "#e6ab02",
-  "Military Detention Center"             = "#66c2a5",
-  "Other"                                 = "#1b9e77"
+  "Family Detention Center" = "#a65628",
+  "Juvenile Detention Center" = "#543005",
+  "Federal Prison" = "#f781bf",
+  "State Migrant Detention Center" = "#e6ab02",
+  "Military Detention Center" = "#66c2a5",
+  "Other" = "#1b9e77"
 )
 
 # Coverage colors: blue = has a live page, red = no page
-page_color    <- "#377eb8"
+page_color <- "#377eb8"
 no_page_color <- "#e41a1c"
 
 # ── Assemble map data ───────────────────────────────────────────────────────
@@ -56,14 +56,23 @@ map_df <- wc |>
     fill_color = if_else(has_page, page_color, no_page_color),
     radius = rescale(sqrt(adp), to = c(3, 25)),
     type_color = unname(type_colors[facility_type_wiki]),
-    label = paste0(facility_name, " (", facility_city, ", ", facility_state, ")")
+    label = paste0(
+      facility_name,
+      " (",
+      facility_city,
+      ", ",
+      facility_state,
+      ")"
+    )
   )
 
 # ── Popup HTML ──────────────────────────────────────────────────────────────
 
 wiki_url <- function(title) {
-  paste0("https://en.wikipedia.org/wiki/",
-         URLencode(gsub(" ", "_", title), reserved = TRUE))
+  paste0(
+    "https://en.wikipedia.org/wiki/",
+    URLencode(gsub(" ", "_", title), reserved = TRUE)
+  )
 }
 
 build_popup_html <- function(r) {
@@ -71,13 +80,18 @@ build_popup_html <- function(r) {
   # the target article is named and linked. Facilities without a page get a
   # subdued note (their circle is already red).
   wiki_line <- if (isTRUE(r$has_page)) {
-    article <- if (!identical(r$page_status, "redirect") || is.na(r$redirect_target)) {
+    article <- if (
+      !identical(r$page_status, "redirect") || is.na(r$redirect_target)
+    ) {
       r$link_target
     } else {
       r$redirect_target
     }
-    sprintf('Wikipedia Article: <a href="%s" target="_blank"><b>%s</b></a>',
-            wiki_url(article), htmlEscape(article))
+    sprintf(
+      'Wikipedia Article: <a href="%s" target="_blank"><b>%s</b></a>',
+      wiki_url(article),
+      htmlEscape(article)
+    )
   } else {
     '<span style="color:#999;">No Wikipedia article</span>'
   }
@@ -86,12 +100,14 @@ build_popup_html <- function(r) {
     '<div style="min-width:260px; font-family:sans-serif; font-size:12px;">
      <b>%s</b><br>
      %s, %s<br>
-     <b style="color:%s;">Type: %s</b><br>
+     Type: <b style="color:%s;">%s</b><br>
      <b>ADP: %s</b><br>
      %s</div>',
     htmlEscape(r$facility_name),
-    htmlEscape(r$facility_city), htmlEscape(r$facility_state),
-    r$type_color, htmlEscape(r$facility_type_wiki),
+    htmlEscape(r$facility_city),
+    htmlEscape(r$facility_state),
+    r$type_color,
+    htmlEscape(r$facility_type_wiki),
     format(round(r$adp), big.mark = ","),
     wiki_line
   )
@@ -115,26 +131,28 @@ coverage_map <- leaflet() |>
   addCartoTiles("CartoDB.Positron") |>
   addCircleMarkers(
     data = map_df[has_page_lgl, ],
-    lng = ~lon, lat = ~lat,
+    lng = ~lon,
+    lat = ~lat,
     radius = ~radius,
     color = "#333",
     weight = 0.8,
     fillColor = ~fill_color,
     fillOpacity = 0.8,
     popup = popup_html[has_page_lgl],
-    label = ~label,
+    #    label = ~label,
     group = "Has Wikipedia page"
   ) |>
   addCircleMarkers(
     data = map_df[!has_page_lgl, ],
-    lng = ~lon, lat = ~lat,
+    lng = ~lon,
+    lat = ~lat,
     radius = ~radius,
     color = "#666",
     weight = 0.5,
     fillColor = ~fill_color,
     fillOpacity = 0.6,
     popup = popup_html[!has_page_lgl],
-    label = ~label,
+    #   label = ~label,
     group = "No article"
   ) |>
   addLegend(
