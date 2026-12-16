@@ -3,7 +3,7 @@ title: How I added a new property to Wikidata
 description: A how-to guide to putting a unique identifier onto the global knowledge graph
 author: Carwil Bjork-James
 date: 22 May 2026
-bibliography: references.bib
+bibliography: ../references.bib
 reference-location: margin
 citation-location: margin
 eval: false

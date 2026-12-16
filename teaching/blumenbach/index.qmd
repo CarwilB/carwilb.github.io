@@ -13,12 +13,12 @@ execute:
   echo: false
   message: false
   warning: false
-bibliography: references.bib
+bibliography: ../../references.bib
 ---
 
 [This text and the underyling data work were produced by a combination of Posit AI and GLM 5.3 Flash under the following initial direction: *Using poppler tools extract pages 174 to 180 of data/Blumenbach-en.pdf to a short PDF of just that appendix.<br>Then examine those pages carefully (visually if necessary) and replicate them in Markdown form.*<br> *There are at least two forms of repetition, but transform the text into a one-numbered-item-one-sample tibble of the crania/skeletons listed on the first four pages of this appendix. Resolve duplicates like "72, 73, 74. Female Turk" into a single item. And interpret the long underline that are used as ditto marks as repetitions of the information above them.* <br> *Attempt to place items 29-82 in the racial categories (five races, but also several intermediate forms) used above that number. Include this result as a column in the tibble. Mark it as "\_inferred" at the end of the name. Also include gender, location (e.g., "of Kazan"), and age_category where the text does.* <br> *Present the text, tibble (as a searchable reactable), and pdf in a new post to this website.* <br> I have reviewed the full text, the inferred categorizations, and made a substantial correction to the racial categorization of Russian and other Eurasian peoples. (GLM 5.3. followed Blumenbach's text too literally.) **--\[CBJ\]**]{.aside}
 
-The 1865 English translation of Johann Friedrich Blumenbach's anthropological writings [@blumenbach1865] closes with a short index of the anthropological materials Blumenbach used: the skull collection for which he is remembered, fœtus specimens, hair samples, anatomical preparations, and his collection of portraits. The index occupies printed pages 155--161 of the volume.
+The 1865 English translation of Johann Friedrich Blumenbach's anthropological writings [@blumenbachAnthropologicalTreatises1865] closes with a short index of the anthropological materials Blumenbach used: the skull collection for which he is remembered, fœtus specimens, hair samples, anatomical preparations, and his collection of portraits. The index occupies printed pages 155--161 of the volume.
 
 The full transcription, with the appendix’s footnotes set in the margin, is on the [appendix page](appendix.qmd); [the appendix as a PDF](/images/posts/Blumenbach-collection-index.pdf) is embedded at the bottom of both pages. The transcription on the appendix page was made from page images and cross-checked against the OCR text of [the same scan at the Internet Archive](https://archive.org/details/anthropological00bendgoog/page/n173/mode/1up).
 

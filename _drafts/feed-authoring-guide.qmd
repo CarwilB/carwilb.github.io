@@ -1,0 +1,185 @@
+---
+title: "Feed authoring guide"
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-depth: 2
+    code-copy: true
+---
+
+The feed has two kinds of items: **micro notes and quotes** (`micro/*.qmd`, written in full) and **post pulls** (`feed-pulls/*.yml`, cards that link to a longer post here or on woborders.blog). Every function below lives in `micro_new.R`. Load it once per session:
+
+```{r}
+#| eval: false
+source("micro_new.R")
+```
+
+Needs `jsonlite` (Mastodon/Bluesky imports) and `yaml` (`pull_to_micro()`). Every creating function calls `sync_feed()` for you, so thread, tag, and month pages stay current. Changes appear on the site only after a render (`quarto render feed.qmd` re-renders the feed page).
+
+## Shared parameters
+
+| Parameter | Looks like | Meaning |
+|-----------|------------|---------|
+| `slug` | `"waymo-transit-lane"` | File name and permalink, lowercase with hyphens (accents are folded automatically). Defaults to a slug made from the first 40 characters of the text or title. |
+| `date` | `"2026-12-08"` or `Sys.Date()` | Item date; sets the file name and month archive. |
+| `tags` | `c("Media and Technology", "AI Wins")` | Canonical tag display names as they appear on the tag pages (common nouns lowercase, proper nouns capitalized, e.g. `Bolivia`, `Israel`, `San Francisco`). Variants self-heal via `sync_feed()`. |
+| `thread` | `"Griaule expedition"` | Display name of a thread; joins the item to `threads/<slug>.qmd`. |
+| `discuss` | `"https://mastodon.online/@Carwil/…"` | Adds a Discuss link. On thread imports, `TRUE` (default) points it at the first post; `FALSE` suppresses. |
+
+## `micro_new()` — write a note, quote, or pull stub
+
+```{r}
+#| eval: false
+micro_new(type = c("note", "quote", "post"),
+          slug = NULL, date = Sys.Date(), tags = character(),
+          time = NULL, title = NULL, kicker = NULL, url = NULL,
+          file = NULL, subscribe = NULL, thread = NULL, image = NULL,
+          description = NULL, discuss = NULL)
+```
+
+Creates the item skeleton, then opens it for editing (in interactive sessions).
+
+- `type = "note"` → `micro/<date>-<slug>.qmd`, a short comment. The first paragraph shows on the feed; longer notes get a "Continue reading" link to the standalone page.
+- `type = "quote"` → same path, with quote front matter to fill in: `quote:` (markdown allowed), `source-title:` (`"[Article title](https://…)"` or `"**Book Title**"`), `source-author:`, `source-outlet:`, `date-read:`, and optional `context-url:` (a `#:~:text=` fragment is auto-appended to highlight the quoted passage on the target page).
+- `type = "post"` → a pull card in `feed-pulls/`, in two flavors:
+  - **Local post** (`file = "posts/naza.qmd"`): title, description, and image are inherited from the post's front matter; only `date`, `tags`, and `kicker` are needed. `kicker` defaults to `Carwil.net`.
+  - **External post** (`url = "https://woborders.blog/…"`): pass `title`, `description`, and `image` explicitly (placeholders are written otherwise), and optionally `subscribe`. In practice external woborders pulls are created automatically at render time by `fetch-woborders.R`; use this form only for one-off stubs (older-than-RSS-window posts need a hand `rss-guid:` set to the post URL).
+- `time = "11:59 am"` — display time for notes/quotes (imports set it from the post timestamp).
+- `title` — always generated from the slug if omitted; the title is hidden on the page but fills the RSS `<title>`, so edit it to something human.
+- `discuss` — one URL or a vector.
+
+```{r}
+#| eval: false
+# A note (then edit the body in the .qmd)
+micro_new("note", "my-comment-slug", tags = c("bolivia", "opendata"))
+
+# A quotation
+micro_new("quote", "reading-a-rivera", tags = "archives")
+
+# A pull of a local post (inherits title/description/image from the post)
+micro_new("post", "naza", tags = c("film", "Palestine"),
+          file = "posts/naza.qmd", date = "2026-12-08")
+
+# A one-off external pull stub (normally automatic via the RSS fetcher)
+micro_new("post", "icj-measures", tags = "icj", kicker = "Carwil without Borders",
+          title = "Post title as it should appear",
+          url = "https://woborders.blog/2026/…", date = "2026-12-10")
+```
+
+Real items made this way: [2026-10-26-leiris-1951] (quote), [2026-11-02-tab-stash-zotero] (note, then hand-added two-image front matter).
+
+## `mastodon_thread()` / `bluesky_thread()` — import a social thread
+
+```{r}
+#| eval: false
+mastodon_thread(status_url, slug = NULL, tags = character(),
+                title = NULL, thread = NULL, discuss = TRUE)
+
+bluesky_thread(post_url,  slug = NULL, tags = character(),
+               title = NULL, thread = NULL, discuss = TRUE)
+```
+
+Both import one post **plus its chain of self-replies** as a single direct-to-feed micro note:
+
+- Images download to `images/micro/`, embedded with `fig-alt=`; the first image is recorded in `image:`/`image-alt:` so the feed floats it beside the text.
+- Full thread text goes into the feed `description:` with `continue: false` — no "Continue reading" jump.
+- Hashtags/mentions become plain text; other links become markdown; Bluesky external cards become links and quoted posts become blockquotes.
+- Date and time come from the post timestamp, converted to local time.
+- `discuss` defaults to the first post's URL.
+
+```{r}
+#| eval: false
+mastodon_thread("https://mastodon.online/@Carwil/117684041643391233",
+                slug = "waymo-transit-lane", tags = c("transit", "San Francisco"))
+
+bluesky_thread("https://bsky.app/profile/carwil.bsky.social/post/3n23l4ymeys2c",
+               slug = "huang-colom-headlines",
+               tags = c("Media and Technology", "artificial intelligence"))
+```
+
+Real items made this way: [2026-11-26-waymo-transit-lane] (Mastodon), [2026-11-11-huang-colom-headlines] (Bluesky, then hand-edited: `image-side: right` and a woborders `blog-*` card).
+
+## `local_pull()` — card for a page already on carwil.net
+
+```{r}
+#| eval: false
+local_pull(file, date, slug = NULL, tags = character(), kicker = "Talk",
+           description = NULL, title = NULL, image = NULL)
+```
+
+Writes a `feed-pulls/<date>-<slug>.yml` stub whose card links to the rendered page. `title` and `image` fall back to the target page's front matter (a relative image is resolved against the page's own directory); `description` falls back to the page's `description:` field. `kicker` defaults to `Talk`. The card stays a stub — it is not converted into a note.
+
+```{r}
+#| eval: false
+local_pull("talks/2026-wikimania-automating.qmd", "2026-07-24",
+           tags = c("Wikipedia", "research"), kicker = "Talk",
+           description = "Wikimania 2026 workshop on turning open datasets into public knowledge…",
+           title = "Making Open Data into Public Knowledge")
+```
+
+Real item made this way: the July 2026 Wikimania talk card.
+
+## `pull_to_micro()` — turn a pull card into a full feed note
+
+```{r}
+#| eval: false
+pull_to_micro(stub, slug = NULL, tags = NULL, title = NULL,
+              thread = NULL, discuss = TRUE, skip = TRUE)
+```
+
+Converts a `feed-pulls/*.yml` stub into an editable micro note. The stub's `description` becomes the note's feed text and opening paragraph; the pulled post becomes a horizontal blog-link card (`blog-*` front matter) at the end of the item; the stub is deleted so the item isn't listed twice.
+
+- `stub` — the file name, with or without `.yml`, or any unique substring: `pull_to_micro("2026-12-04-go-see-naza")`.
+- Local stubs (`path: ../posts/*.qmd`) inherit title, description, image, and categories from the post; external RSS stubs inherit from the stub itself.
+- `tags = NULL` (default) keeps inherited categories; pass a vector to override.
+- External stubs from the RSS fetcher also get their URL added to `data/feed_skips.yml` so the fetcher doesn't recreate the stub (`skip = FALSE` to suppress). The `feed_skips.yml` entry must match the stub's exact `path:` URL.
+
+```{r}
+#| eval: false
+pull_to_micro("2026-12-04-go-see-naza", slug = "go-see-naza",
+              tags = c("film", "Palestine", "Gaza"))
+```
+
+Real item made this way: [2026-12-04-go-see-naza], whose `description:` was then replaced with the full text and a `{{< video https://www.youtube.com/watch?v=YIBRLEEaueo >}}` embed.
+
+## `sync_feed()` — housekeeping (usually automatic)
+
+```{r}
+#| eval: false
+sync_feed()
+```
+
+Called by every creating function. Run it by hand after: hand-creating or moving items, editing any item's `categories:` or `thread:`, or editing `data/tag_intros.yml` (intro text for a tag page, keyed by tag slug, markdown). It normalizes tag spellings to the canonical names in each `tags/*.qmd`'s `tag-name:` field, creates missing thread/tag/month pages, and rebuilds `months/index.qmd`.
+
+## Hand-editing cheat sheet (micro/*.qmd front matter)
+
+| Field | Effect |
+|-------|--------|
+| `description: \|` + `continue: false` | Direct-to-feed: full text on the feed, no jump. |
+| `image:` / `image-alt:` | One image floated at one-third width; `image-side: right` floats it right. |
+| `image2:` / `image2-alt:` | Second image, rendered as a two-column pair below the text. |
+| `blog-url:` `blog-title:` `blog-dek:` `blog-image:` `blog-kicker:` | Horizontal card linking to a related post (kicker defaults to "Carwil without Borders"). |
+| `discuss: "…"` or `discuss: ["…", "…"]` | Discuss link(s). |
+| `thread: Name` | Thread membership. |
+| `[text]{.lead-accent}` | Accent-colored bold span in feed and micro page. |
+| `{{< video URL >}}` | Inline embedded video (stays 16:9 on the feed). |
+| `title:` | Required for RSS; hidden on the page. |
+
+## Where existing items came from
+
+| Item | Generated by |
+|------|--------------|
+| `2026-10-26-leiris-1951.qmd` | `micro_new("quote", …)` + filled front matter |
+| `2026-11-02-tab-stash-zotero.qmd` | `micro_new("note", …)` + hand-edited two-image fields and `::: {.feed-image-pair}` block |
+| `2026-11-11-huang-colom-headlines.qmd` | `bluesky_thread(…)` + hand-edited `image-side: right` and `blog-*` card |
+| `2026-11-26-waymo-transit-lane.qmd` | `mastodon_thread(…)` |
+| `2026-12-04-go-see-naza.qmd` | `micro_new("post", file = "posts/naza.qmd", …)` → `pull_to_micro(…)` + full-text description and video embed |
+| `feed-pulls/2026-07-24-*.yml` (talk cards) | `local_pull(…)` |
+| `feed-pulls/rss-*.yml` (woborders cards) | Automatic at render via `fetch-woborders.R`; pre-2026 ones hand-stubbed with `rss-guid:` set to the post URL |
+
+[*2026-10-26-leiris-1951*]: micro/2026-10-26-leiris-1951.qmd
+[*2026-11-02-tab-stash-zotero*]: micro/2026-11-02-tab-stash-zotero.qmd
+[*2026-11-26-waymo-transit-lane*]: micro/2026-11-26-waymo-transit-lane.qmd
+[*2026-11-11-huang-colom-headlines*]: micro/2026-11-11-huang-colom-headlines.qmd
+[*2026-12-04-go-see-naza*]: micro/2026-12-04-go-see-naza.qmd

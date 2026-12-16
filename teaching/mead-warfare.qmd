@@ -15,14 +15,14 @@ execute:
   echo: false
   message: false
   warning: false
-bibliography: ../teaching/references.bib
+bibliography: ../references.bib
 reference-location: margin
 citation-location: margin
 ---
 
 *Margaret Mead published this commentary on the prehistorical invention and future abolition of war in 1940. By this time, World War II had begun in Europe, with the Nazi invasion of Poland. Mead and her British husband Gregory Bateson were each preparing to contribute to the Allied war effort. In her essay, Mead argues that while war may be a necessary response to armed attack by a people's neighbors, it is not a permanent human condition. Instead, Mead argues from ethnographic evidence that war is unknown among some peoples, and that it was therefore historically invented. Anticipating the modernist hopes that would surround the United Nations after 1945, she argues that ending war requires new social inventions to replace it as a tool for resolving conflicts.*
 
-*Mead's arguments here place her on one side of a still ongoing debate among anthropologists and other social scientists about the permanence or invention of warfare among humans and the prospects for avoiding it. In the contemporary debate include archaeologists Lawrence Keeley[@keeleyWarCivilization1997] and Steven LeBlanc argues that peaceful human societies are rare exceptions. Anthropologist of war R. Brian Ferguson and cultural anthropologist Douglas Fry argue for war's historical development.[@fry2015] THe archaeology of prehistoric collective violence has become a flashpoint in these debates. For an enthusiast re-positioning of Mead's essay in this debate, read John Horgan's blog post, "[Margaret Mead's war theory kicks butt of neo-Darwinian and Malthusian models](https://www.scientificamerican.com/blog/cross-check/margaret-meads-war-theory-kicks-butt-of-neo-darwinian-and-malthusian-models/)," in* Scientific American*.*
+*Mead's arguments here place her on one side of a still ongoing debate among anthropologists and other social scientists about the permanence or invention of warfare among humans and the prospects for avoiding it. In the contemporary debate include archaeologists Lawrence Keeley[@keeleyWarCivilization1997] and Steven LeBlanc argues that peaceful human societies are rare exceptions. Anthropologist of war R. Brian Ferguson and cultural anthropologist Douglas Fry argue for war's historical development.[@fryWarPeace2015] THe archaeology of prehistoric collective violence has become a flashpoint in these debates. For an enthusiast re-positioning of Mead's essay in this debate, read John Horgan's blog post, "[Margaret Mead's war theory kicks butt of neo-Darwinian and Malthusian models](https://www.scientificamerican.com/blog/cross-check/margaret-meads-war-theory-kicks-butt-of-neo-darwinian-and-malthusian-models/)," in* Scientific American*.*
 
 *This essay first appeared in the journal Asia in 1940.[@meadWarfareOnly1940] It was reprinted in Charles Beitz and Theodore Herman's* Peace and War *(1973)[@meadWarfareOnly1973] and Richard Betts'* Conflict after the Cold War: Arguments on Causes of War and Peace *(2013).[@meadWarfareOnly2013]*—**CBJ**
 

@@ -120,6 +120,7 @@ format:
     code-copy: true
     code-overflow: wrap
     toc: false
+    bibliography: references.bib
     citation-style: csl/chicago-notes.csl
     link-citations: false
     pagetitle: "{{< meta title >}}"

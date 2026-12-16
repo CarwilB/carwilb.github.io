@@ -12,7 +12,7 @@ execute:
   echo: false
   message: false
   warning: false
-bibliography: ../teaching/references.bib
+bibliography: ../references.bib
 ---
 
 The scans are pages 7–9 and 12 of Marcel Griaule's "Introduction méthodologique" (Minotaure 8, Mission Dakar-Djibouti issue). Before finalizing, let me zoom into the caption on the last scan to verify the height figure.

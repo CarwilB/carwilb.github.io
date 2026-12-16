@@ -3,7 +3,7 @@ title: \"Eight million lives\": How Potosí swallowed the regionwide population 
 description: Tracing the often-repeated figure back to its origins
 author: Carwil Bjork-James
 date: 11 September 2025
-bibliography: references.bib
+bibliography: ../references.bib
 reference-location: margin
 citation-location: margin
 ---

@@ -3,7 +3,7 @@ title: The Wikimedia Foundation, Wikipedia, and Artificial Intelligence
 description: Keeping track of how the Wikimedia community is planning around generative AI
 author: Carwil Bjork-James
 date: 2 January 2026
-bibliography: references.bib
+bibliography: ../references.bib
 reference-location: margin
 citation-location: margin
 image: /images/wikimedia-human-first.png

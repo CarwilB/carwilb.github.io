@@ -3,7 +3,7 @@ title: AI models' capacity for cultural annotation is being oversold
 description: A case study in overly optimistic academic citation 
 author: Carwil Bjork-James
 date: 21 November 2026
-bibliography: references.bib
+bibliography: ../references.bib
 reference-location: margin
 citation-location: margin
 image: /images/Meng2025-Diagram-clip-LLM.png
@@ -15,14 +15,14 @@ In 2023, researcher Stefano de Paoli was concerned about the possible use of Lar
 
 One can only imagined how suprised de Paoli must be to read citations of his study behind claims like:
 
-> "a growing body of work showing that GPT-based models can match or exceed human annotators in cultural and social-science coding tasks, including value classification, ideological labeling, emotion detection, and narrative analysis." [@dubourg2026]
+> "a growing body of work showing that GPT-based models can match or exceed human annotators in cultural and social-science coding tasks, including value classification, ideological labeling, emotion detection, and narrative analysis." [@dubourgPersonalityStructure2026]
 >
-> "Recent studies show that LLMs can achieve performance comparable to that of human annotators" [@liang2026]
+> "Recent studies show that LLMs can achieve performance comparable to that of human annotators" [@liangUnveilingDissonance2026]
 
 Both of these published articles list de Paoli alongside several other modest assessments of LLM's usefulness, alongside these:
 
-- Rathje et al. 2024 [@rathje2024] found that ChatGPT 4 models matched human-assigned codings for sentiments in text 63–68% of the time.
-- Gilardi et al. 2023 [@gilardi2023] found that ChatGPT "demonstrates adequate accuracy overall, considering the challenging tasks, number of classes, and zero-shot annotations," achieving accuracy rates of 59–83% depending on the task, for two-outcome ratings. (In such a situation, 50% would be the random chance result.)
-- Wright et al. 2026 [@wright2026] took on the most ambitious task, assessing the Big Five personality traits of a writer based on a short text. This task found a r=0.16–0.55 correlation with self-rating by the subject, which the authors improved to 0.30–0.53 by averaging across all LLMs evaluated.
+- Rathje et al. 2024 [@rathjeGPTEffective2024] found that ChatGPT 4 models matched human-assigned codings for sentiments in text 63–68% of the time.
+- Gilardi et al. 2023 [@gilardiChatGPTOutperforms2023] found that ChatGPT "demonstrates adequate accuracy overall, considering the challenging tasks, number of classes, and zero-shot annotations," achieving accuracy rates of 59–83% depending on the task, for two-outcome ratings. (In such a situation, 50% would be the random chance result.)
+- Wright et al. 2026 [@wrightAssessingPersonality2026] took on the most ambitious task, assessing the Big Five personality traits of a writer based on a short text. This task found a r=0.16–0.55 correlation with self-rating by the subject, which the authors improved to 0.30–0.53 by averaging across all LLMs evaluated.
 
 Liang and colleagues cite just these four. Dubourg and colleagues (2026) add in Pei 2023, which concerns summarizing neural network data, rather than any cultural or social-science task at all.

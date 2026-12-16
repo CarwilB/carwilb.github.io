@@ -1,12 +1,12 @@
 ---
 title: "“Life and Debt” Follow-up: Jamaica and Structural Adjustment"
 date: 2014-11-19
-bibliography: references.bib
+bibliography: ../references.bib
 reference-location: margin
 image: /images/teaching/jmd-1000-jamaican-dollars-Manley.jpg
 ---
 
-Nick Dearden writing in *The Guardian* (London) offers an overall update on Jamaica, debt and development,[@dearden2013] which continues to be heavily shaped by the neoliberal policies described in *Life and Debt*. Some highlights of his description:
+Nick Dearden writing in *The Guardian* (London) offers an overall update on Jamaica, debt and development,[@deardenJamaicasDecades2013] which continues to be heavily shaped by the neoliberal policies described in *Life and Debt*. Some highlights of his description:
 
 > Over 40 years, Jamaica has been “rescued” on countless occasions. In the 1980s, the island became almost a byword for “structural adjustment”. Jamaica is one of the most indebted countries, spends twice as much on debt repayments as it does on education and health combined, and looks set to miss several millennium development goals.
 >

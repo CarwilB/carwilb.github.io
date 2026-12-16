@@ -3,7 +3,7 @@ title: Breaking "Margaret Mead" out of a Wikipedia Rut
 description: A reflection on revising a legacy Wikipedia biography.
 author: Carwil Bjork-James
 date: 12 January 2026
-bibliography: references.bib
+bibliography: ../references.bib
 reference-location: margin
 citation-location: margin
 image: /images/anthro/mead-bateson-1938.jpg
