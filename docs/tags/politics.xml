@@ -6,8 +6,8 @@
       version="2.0">
 <channel>
 <title>carwil.net</title>
-<link>https://carwilb.github.io/tags/politics.html</link>
-<atom:link href="https://carwilb.github.io/tags/politics.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/tags/politics.html</link>
+<atom:link href="https://carwil.net/tags/politics.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Thu, 17 Sep 2026 05:00:00 GMT</lastBuildDate>
@@ -25,7 +25,7 @@
   <category>politics</category>
   <guid>https://woborders.blog/2026/09/17/deaths-israel-palestine-2025/</guid>
   <pubDate>Thu, 17 Sep 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/ip_fatalities_closeup.png" medium="image" type="image/png" height="53" width="144"/>
+  <media:content url="https://carwil.net/images/posts/ip_fatalities_closeup.png" medium="image" type="image/png" height="53" width="144"/>
 </item>
 <item>
   <title>On Charles McMillian, outstanding witness in the murder of George Floyd</title>
@@ -35,7 +35,7 @@
   <category>violence</category>
   <guid>https://woborders.blog/2025/07/26/on-charles-mcmillian-outstanding-witness-in-the-murder-of-george-floyd/</guid>
   <pubDate>Sat, 26 Jul 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/charles_mcmillian.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/posts/charles_mcmillian.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>No Kings protests were extraordinary. How exactly?</title>
@@ -45,7 +45,7 @@
   <category>protest</category>
   <guid>https://woborders.blog/2025/06/15/no-kings-protests-were-extraordinary-how-exactly/</guid>
   <pubDate>Sun, 15 Jun 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/no_kings_screenshot_15jun2025.png" medium="image" type="image/png" height="79" width="144"/>
+  <media:content url="https://carwil.net/images/posts/no_kings_screenshot_15jun2025.png" medium="image" type="image/png" height="79" width="144"/>
 </item>
 <item>
   <title>Resistance to Trump reaches its first turning point</title>
@@ -55,7 +55,7 @@
   <category>protest</category>
   <guid>https://woborders.blog/2025/06/13/resistance-to-trump-reaches-its-first-turning-point/</guid>
   <pubDate>Fri, 13 Jun 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/humanite_frontline_11juin2025.png" medium="image" type="image/png" height="111" width="144"/>
+  <media:content url="https://carwil.net/images/posts/humanite_frontline_11juin2025.png" medium="image" type="image/png" height="111" width="144"/>
 </item>
 <item>
   <title>Trump’s authoritarian turn is everyone’s problem</title>
@@ -64,7 +64,7 @@
   <category>politics</category>
   <guid>https://woborders.blog/2025/05/17/trump-authoritarian-everyone/</guid>
   <pubDate>Sat, 17 May 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/peoples_march_washington_18jan2025.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/posts/peoples_march_washington_18jan2025.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Prom for the US tech oligarchy</title>
@@ -74,7 +74,7 @@
   <category>politics</category>
   <guid>https://woborders.blog/2025/02/01/prom-tech-oligarchy/</guid>
   <pubDate>Sat, 01 Feb 2025 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/tech_oligarchs_at_inauguration.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/posts/tech_oligarchs_at_inauguration.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

@@ -985,27 +985,33 @@ sync_feed <- function() {
 # from the .qmd first if the qmd is newer than the HTML.
 feed_guide <- function(render = TRUE) {
   # Feed tooling assumes the project root is the working directory
-  src <- "_drafts/feed-authoring-guide.qmd"
-  html <- sub("[.]qmd$", ".html", src)
-  if (!file.exists(src)) {
+  if (!file.exists("_drafts/feed-authoring-guide.qmd")) {
     stop("feed-authoring-guide.qmd not found under the working directory; ",
          "setwd() to the project root (or source micro_new.R from there)")
   }
-  if (render && file.exists(src) &&
-      (!file.exists(html) || file.mtime(src) > file.mtime(html)) &&
+  # Work with absolute paths: the render step cd's into _drafts, so
+  # root-relative paths would stop resolving.
+  src <- normalizePath("_drafts/feed-authoring-guide.qmd")
+  html <- sub("[.]qmd$", ".html", src)
+  if (render && (!file.exists(html) || file.mtime(src) > file.mtime(html)) &&
       nzchar(Sys.which("quarto"))) {
     owd <- setwd(dirname(src))
     on.exit(setwd(owd), add = TRUE)
-    system(paste("quarto render", shQuote(basename(src)), "--to html"))
+    invisible(system(paste("quarto render", shQuote(basename(src)), "--to html")))
   }
   if (!file.exists(html)) stop("Guide not found (and not rendered): ", html)
-  if (requireNamespace("rstudioapi", quietly = TRUE) &&
-      rstudioapi::isAvailable()) {
-    rstudioapi::viewer(normalizePath(html))
+  # options("viewer") is set whenever R runs inside RStudio — more
+  # reliable than rstudioapi, which is only usable once its hooks load.
+  viewer <- getOption("viewer")
+  if (is.function(viewer)) {
+    viewer(html)
+  } else if (requireNamespace("rstudioapi", quietly = TRUE) &&
+             rstudioapi::isAvailable()) {
+    rstudioapi::viewer(html)
   } else {
-    utils::browseURL(normalizePath(html))
+    utils::browseURL(html)
   }
-  invisible(normalizePath(html))
+  invisible(html)
 }
 
 # Terminal entry point (runs only when executed directly, not when this

@@ -6,10 +6,10 @@
       version="2.0">
 <channel>
 <title>carwil.net</title>
-<link>https://carwilb.github.io/tags/icj.html</link>
-<atom:link href="https://carwilb.github.io/tags/icj.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/tags/icj.html</link>
+<atom:link href="https://carwil.net/tags/icj.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Tue, 15 Dec 2026 22:37:14 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 15:41:32 GMT</lastBuildDate>
 </channel>
 </rss>

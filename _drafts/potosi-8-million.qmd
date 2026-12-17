@@ -1,6 +1,8 @@
 ---
 title: \"Eight million lives\": How Potosí swallowed the regionwide population crash
 description: Tracing the often-repeated figure back to its origins
+image: /images/2983px-pantheon-1795.jpg
+image-alt: "The Panthéon of Paris in 1795; image by Jean Baptiste Hilaire"
 author: Carwil Bjork-James
 date: 11 September 2025
 bibliography: ../references.bib

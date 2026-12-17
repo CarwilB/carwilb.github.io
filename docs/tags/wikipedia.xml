@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>carwil.net</title>
-<link>https://carwilb.github.io/tags/wikipedia.html</link>
-<atom:link href="https://carwilb.github.io/tags/wikipedia.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/tags/wikipedia.html</link>
+<atom:link href="https://carwil.net/tags/wikipedia.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Fri, 24 Jul 2026 05:00:00 GMT</lastBuildDate>
 <item>
   <title>Making Open Data into Public Knowledge</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/talks/2026-wikimania-automating.html</link>
+  <link>https://carwil.net/talks/2026-wikimania-automating.html</link>
   <description><![CDATA[ 
 
 
@@ -36,7 +36,7 @@
 <section id="video-of-presentation" class="level2">
 <h2 class="anchored" data-anchor-id="video-of-presentation">Video of presentation</h2>
 <p>The recorded presentation session is <a href="https://www.youtube.com/watch?v=hvpOFVZhgnE&amp;list=PLfq0CVoHfK80&amp;t=6433s">online here</a>.</p>
-<p><img src="https://carwilb.github.io/talks/Wikimania_2026_long_banner_coloured_drawings.jpg" class="img-fluid"></p>
+<p><img src="https://carwil.net/talks/Wikimania_2026_long_banner_coloured_drawings.jpg" class="img-fluid"></p>
 
 
 </section>
@@ -44,13 +44,13 @@
  ]]></description>
   <category>Wikipedia</category>
   <category>research</category>
-  <guid>https://carwilb.github.io/talks/2026-wikimania-automating.html</guid>
+  <guid>https://carwil.net/talks/2026-wikimania-automating.html</guid>
   <pubDate>Fri, 24 Jul 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/talks/wikimania-2026-cr.png" medium="image" type="image/png" height="70" width="144"/>
+  <media:content url="https://carwil.net/talks/wikimania-2026-cr.png" medium="image" type="image/png" height="70" width="144"/>
 </item>
 <item>
   <title>Where Wikipedia fits in my research life</title>
-  <link>https://carwilb.github.io/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</link>
+  <link>https://carwil.net/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</link>
   <description><![CDATA[ 
 
 
@@ -90,7 +90,7 @@
   <category>academia</category>
   <category>Rabbit Hole documentary</category>
   <category>research</category>
-  <guid>https://carwilb.github.io/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</guid>
+  <guid>https://carwil.net/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</guid>
   <pubDate>Mon, 01 Jun 2026 05:00:00 GMT</pubDate>
 </item>
 </channel>

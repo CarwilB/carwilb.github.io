@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>carwil.net</title>
-<link>https://carwilb.github.io/tags/superintelligence.html</link>
-<atom:link href="https://carwilb.github.io/tags/superintelligence.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/tags/superintelligence.html</link>
+<atom:link href="https://carwil.net/tags/superintelligence.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Sun, 18 Oct 2026 05:00:00 GMT</lastBuildDate>
 <item>
   <title>Is superintelligence a myth? Some alternate hypotheses</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/posts/superintelligence-alternate-hypotheses.html</link>
+  <link>https://carwil.net/posts/superintelligence-alternate-hypotheses.html</link>
   <description><![CDATA[ 
 
 
@@ -47,7 +47,7 @@
 <div class="no-row-height column-margin column-container"><div class="">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://carwilb.github.io/images/Misc_pollen.jpg" class="img-fluid figure-img"></p>
+<p><img src="https://carwil.net/images/Misc_pollen.jpg" class="img-fluid figure-img"></p>
 <figcaption>Human visual perception, technologically aided by an electron microscope (revealing pollen grains here), may be more than enough to understand the world visually. <em><a href="https://en.wikipedia.org/wiki/File:Misc_pollen.jpg">Image</a> of six species of pollen grains from the Dartmouth College Electron Microscope Facility</em></figcaption>
 </figure>
 </div>
@@ -73,9 +73,9 @@
   <category>Dario Amodei</category>
   <category>science</category>
   <category>superintelligence</category>
-  <guid>https://carwilb.github.io/posts/superintelligence-alternate-hypotheses.html</guid>
+  <guid>https://carwil.net/posts/superintelligence-alternate-hypotheses.html</guid>
   <pubDate>Sun, 18 Oct 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/gemini-recursiverobot.jpeg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/gemini-recursiverobot.jpeg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

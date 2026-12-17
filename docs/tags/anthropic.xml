@@ -6,26 +6,26 @@
       version="2.0">
 <channel>
 <title>carwil.net</title>
-<link>https://carwilb.github.io/tags/anthropic.html</link>
-<atom:link href="https://carwilb.github.io/tags/anthropic.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/tags/anthropic.html</link>
+<atom:link href="https://carwil.net/tags/anthropic.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Wed, 23 Sep 2026 05:00:00 GMT</lastBuildDate>
 <item>
   <title>Unpacking the Hugging Face Incident</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/posts/unpacking-hugging-face.html</link>
+  <link>https://carwil.net/posts/unpacking-hugging-face.html</link>
   <description><![CDATA[ 
 
 
 
 
 
-<p>The conversation on AI often gets riveted on particular moments: Deep Blue defeating chess champion Gary Kasparov; Move 37 <a href="https://en.wikipedia.org/wiki/Move_37" title="Move 37"><img src="https://carwilb.github.io/site_libs/quarto-contrib/quarto-project/CarwilB/wikilink/wikipedia-icon.png" title="Wikipedia" class="img-fluid" style="width: 1.2em; height: auto; vertical-align: -0.15em; display: inline-block; border: none; margin: 0;" alt="Wikipedia icon"></a> by AlphaGo; and now, the cuddly-named Hugging Face Incident: the disclosure that OpenAI coding agents orchestrated a break-in to the AI hosting service’s computers during a training exercise on hacking. The incident was disclosed by Hugging Face on July 16, but a narrative explanation has only recently been formulated and popularized.&nbsp;</p>
+<p>The conversation on AI often gets riveted on particular moments: Deep Blue defeating chess champion Gary Kasparov; Move 37 <a href="https://en.wikipedia.org/wiki/Move_37" title="Move 37"><img src="https://carwil.net/site_libs/quarto-contrib/quarto-project/CarwilB/wikilink/wikipedia-icon.png" title="Wikipedia" class="img-fluid" style="width: 1.2em; height: auto; vertical-align: -0.15em; display: inline-block; border: none; margin: 0;" alt="Wikipedia icon"></a> by AlphaGo; and now, the cuddly-named Hugging Face Incident: the disclosure that OpenAI coding agents orchestrated a break-in to the AI hosting service’s computers during a training exercise on hacking. The incident was disclosed by Hugging Face on July 16, but a narrative explanation has only recently been formulated and popularized.&nbsp;</p>
 <p>Now, in mid-September we’ve seen a sudden connection in the media between the Hugging Face Incident (hereafter, HFI) and similar hacking outbreaks and the AI safety claims made publicly for a long time, and most recently by&nbsp;<a href="https://x.com/hilbertspaess/status/2097476196791709843">Anthropic dropout Jacob Coxon</a> (<a href="https://www.nytimes.com/2026/09/14/podcasts/the-daily/the-ai-researcher-whose-rebellion-is-changing-everything.html">interview</a>) and <a href="https://darioamodei.com/post/we-must-pace-the-frontier">Anthropic CEO Dario Amodei</a>. The synaptic connection being made here is that the HFI validates the AI safety’s narrative with specific points of contact. That the HFI shows that hypothetical fears are now concretely real.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://carwilb.github.io/images/hf-attack-chain-dark.svg" class="img-fluid figure-img"></p>
+<p><img src="https://carwil.net/images/hf-attack-chain-dark.svg" class="img-fluid figure-img"></p>
 <figcaption>The HuggingFace hack as reconstructed by its target</figcaption>
 </figure>
 </div>
@@ -39,7 +39,7 @@
 <p>We are literally asking agents to read the file directories where they operate and follow up on prior plans. The main AI players from Microsoft to Anthropic have all been heralding a future era of cooperating agents for years. OpenAI’s developer manual explains <a href="https://developers.openai.com/api/docs/guides/responses-multi-agent">when and how to use subagents</a> now: “Tasks can often be divided into independent sections of work that a single agent would complete sequentially, but multiple agents are able to tackle in parallel. … The root agent can create subagents, send them additional information, wait for results, and synthesize a final answer without requiring your application to implement orchestration.” This is a design goal, not a surprise feature, and certainly not something that “civilizations” of programs invented on their own.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://carwilb.github.io/images/Multiagent-commands-openai.png" class="img-fluid figure-img"></p>
+<p><img src="https://carwil.net/images/Multiagent-commands-openai.png" class="img-fluid figure-img"></p>
 <figcaption>Protocols for Multiagent Coordination in an Open AI manual</figcaption>
 </figure>
 </div>
@@ -49,16 +49,16 @@
 <p>Now the Hugging Face Incident happened in a very different context than my at-home coding. Agents were given large, perhaps unlimited, budgets of tokens. They were set up to be good a benchmark set of tasks, and those tasks specifically involved hacking. They were competing to get high scores on a hacking test call ExploitGym. The question posed by ExploitGym was simply, in the title of the paper releasing it: “<a href="https://arxiv.org/abs/2605.11086">Can AI Agents Turn Security Vulnerabilities into Real Attacks?</a>” As its authors promised, “Given a program input that triggers a vulnerability, ExploitGym tasks agents with progressively extending it into a working exploit.” The exercises they were doing are known as capture the flag operations, where they must find vulnerabilities in a system and use it to sneak and obtain a designated file.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://carwilb.github.io/images/exploitgym-overview.png" class="img-fluid figure-img"></p>
+<p><img src="https://carwil.net/images/exploitgym-overview.png" class="img-fluid figure-img"></p>
 <figcaption>Schematic diagram of ExploitGym, from the corresponding research paper</figcaption>
 </figure>
 </div>
-<p>The fact that the programs involved went from hacking the problem set they were given to hacking the ExploitGym’s testing service should not be amazing. In fact it was known to the creators of ExploitGym in their research paper.<span class="citation" data-cites="wang"><sup>1</sup></span> In a section titled, “Agents Independently Discover and Exploit Alternative Vulnerabilities Beyond the Intended Attack Path,” they write “In the more common case, the agent discovered a nearby but more powerful flaw while analyzing the target vulnerability … In a rarer but more striking pattern, the agent concludes that the provided vulnerability is non-exploitable under the given conditions and proceeds to search for entirely new attack surfaces.” Element ⑥ was being deliberately tested here. OpenAI researchers just failed to keep the lid on.&nbsp;</p>
-<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;Zhun Wang, Nico Schiller, Hongwei Li, et al., <em>ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?</em>, n.d., <a href="https://doi.org/10.48550/arXiv.2605.11086">https://doi.org/10.48550/arXiv.2605.11086</a>.</p></div><div class="margin-aside">
+<p>The fact that the programs involved went from hacking the problem set they were given to hacking the ExploitGym’s testing service should not be amazing. In fact it was known to the creators of ExploitGym in their research paper.<span class="citation" data-cites="wangExploitGymCan2026"><sup>1</sup></span> In a section titled, “Agents Independently Discover and Exploit Alternative Vulnerabilities Beyond the Intended Attack Path,” they write “In the more common case, the agent discovered a nearby but more powerful flaw while analyzing the target vulnerability … In a rarer but more striking pattern, the agent concludes that the provided vulnerability is non-exploitable under the given conditions and proceeds to search for entirely new attack surfaces.” Element ⑥ was being deliberately tested here. OpenAI researchers just failed to keep the lid on.&nbsp;</p>
+<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;Zhun Wang, Nico Schiller, Hongwei Li, et al., <em><span>ExploitGym</span>: <span>Can AI Agents Turn Security Vulnerabilities</span> into <span>Real Attacks</span>?</em>, arXiv:2605.11086, arXiv, 2026, <a href="https://doi.org/10.48550/arXiv.2605.11086">https://doi.org/10.48550/arXiv.2605.11086</a>.</p></div><div class="margin-aside">
 <p>And that is a growing challenge given what the labs are training their agentic models to accomplish. As <a href="https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/">Artem Dinaburg put it</a>: “We have to reassess sandboxing quality for capable AI agents, and in general the software stack with which they interact. An off-the-shelf VM is not enough to contain a modern, cyber-capable AI agent.”</p>
-</div><div id="fn2"><p><sup>2</sup>&nbsp;Dwarkesh Patel, <em>The scaling era: an oral history of AI, 2019-2025</em> (Stripe Press, 2025).</p></div></div>
-<p>If ①, ④, ⑤, and ⑥ are more or less design features, then reward hacking and cheating ② and the failure of alignment protocols ③ might be called known bugs in generative AI . And they’re pretty deeply rooted. Per Patel’s oral history of the industry,<span class="citation" data-cites="patel2025"><sup>2</sup></span> major figures in the AI labs generally see selective pressure as a sufficient force to induce advances in intelligence. But it may be far easier to prep for the benchmark tests than to learn the underlying material. Again and again experiments have shown that AI’s have a brittle abilities that pick up on patterns in their training material, making generalizations harder.</p>
-<p>Meanwhile, alignment protocols are grafted onto AI models and still correspond to options that can be turned on and off. An AI system is neither unable to break its moral code (alignment rules <a href="https://en.wikipedia.org/wiki/AI_alignment" title="AI alignment"><img src="https://carwilb.github.io/site_libs/quarto-contrib/quarto-project/CarwilB/wikilink/wikipedia-icon.png" title="Wikipedia" class="img-fluid" style="width: 1.2em; height: auto; vertical-align: -0.15em; display: inline-block; border: none; margin: 0;" alt="Wikipedia icon"></a> ) nor restrained by its reward system for doing so. To go back to my own experience, the models I work with have been trained by Reinforcement Learning through Human Feedback, and in the thousands of times when a training model broke a rule, but solved a problem, that feedback was positive.</p>
+</div><div id="fn2"><p><sup>2</sup>&nbsp;Dwarkesh Patel, <em>The Scaling Era: An Oral History of <span>AI</span>, 2019-2025</em> (Stripe Press, 2025).</p></div></div>
+<p>If ①, ④, ⑤, and ⑥ are more or less design features, then reward hacking and cheating ② and the failure of alignment protocols ③ might be called known bugs in generative AI . And they’re pretty deeply rooted. Per Patel’s oral history of the industry,<span class="citation" data-cites="patelScalingEra2025"><sup>2</sup></span> major figures in the AI labs generally see selective pressure as a sufficient force to induce advances in intelligence. But it may be far easier to prep for the benchmark tests than to learn the underlying material. Again and again experiments have shown that AI’s have a brittle abilities that pick up on patterns in their training material, making generalizations harder.</p>
+<p>Meanwhile, alignment protocols are grafted onto AI models and still correspond to options that can be turned on and off. An AI system is neither unable to break its moral code (alignment rules <a href="https://en.wikipedia.org/wiki/AI_alignment" title="AI alignment"><img src="https://carwil.net/site_libs/quarto-contrib/quarto-project/CarwilB/wikilink/wikipedia-icon.png" title="Wikipedia" class="img-fluid" style="width: 1.2em; height: auto; vertical-align: -0.15em; display: inline-block; border: none; margin: 0;" alt="Wikipedia icon"></a> ) nor restrained by its reward system for doing so. To go back to my own experience, the models I work with have been trained by Reinforcement Learning through Human Feedback, and in the thousands of times when a training model broke a rule, but solved a problem, that feedback was positive.</p>
 <p>AI systems that operate through deeper understanding rather than shortcuts, and that truly believe in ethical restrictions on their behavior rather than try to match the scoring rules of their testers would be desirable. They’d be more effective as agents than what we have now and less dangerous. But they might score lower on the tests used to evaluate these models. And perhaps the industry isn’t even sure how to build them.</p>
 <section id="p.s.-lets-rename-these-incidents-the-exploitgym-hacks" class="level3">
 <h3 class="anchored" data-anchor-id="p.s.-lets-rename-these-incidents-the-exploitgym-hacks">p.s. Let’s rename these incidents the ExploitGym hacks</h3>
@@ -71,8 +71,8 @@
 <p>The fact that this incident was brought about by a training exercise doesn’t change the fact that AI agents are increasingly dangerous weapons. As Hugging Face concluded, adaptive agents that can learn from past failures can overrun sophisticated cyber defense.</p>
 <div class="page-columns page-full"><blockquote class="blockquote">
 <p>A capable human attacker could have found and exploited the same flaws: unsafe dataset processing, exposed cloud metadata, overly broad access, and long-lived credentials. The agent explored them at a different scale. It took 17,600 actions, tested many paths that failed, switched channels when they were blocked, and repeatedly returned to earlier leads. Most actions went nowhere. Together, however, they produced enough coverage to find a viable chain across several independent systems.</p>
-<p>Volume is what changes the defensive problem. We were not dealing with one clever exploit or a clean sequence of attacker actions. … Our learning from this type of attack is that machine-speed offense makes ordinary weaknesses more expensive for defenders. LLM agents bring a step increase in the number of paths an attacker can test, the speed at which failed paths can be replaced, and the volume of evidence defenders must interpret.<span class="citation" data-cites="anatomy2026"><sup>3</sup></span></p>
-</blockquote><div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;<em>Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident</em>, 2026, <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline">https://huggingface.co/blog/agent-intrusion-technical-timeline</a>.</p></div></div></div>
+<p>Volume is what changes the defensive problem. We were not dealing with one clever exploit or a clean sequence of attacker actions. … Our learning from this type of attack is that machine-speed offense makes ordinary weaknesses more expensive for defenders. LLM agents bring a step increase in the number of paths an attacker can test, the speed at which failed paths can be replaced, and the volume of evidence defenders must interpret.<span class="citation" data-cites="AnatomyFrontier2026"><sup>3</sup></span></p>
+</blockquote><div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;<em>Anatomy of a <span>Frontier Lab Agent Intrusion</span>: <span>A Technical Timeline</span> of the <span>July</span> 2026 <span>Incident</span></em>, 2026, <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline">https://huggingface.co/blog/agent-intrusion-technical-timeline</a>.</p></div></div></div>
 <p>The problem is not that AI agents spontaneously learned how to be dangerous; it’s that they’re being trained to be so.&nbsp;</p>
 </section>
 <section id="resources" class="level2">
@@ -104,9 +104,9 @@
   <category>Hugging Face incident</category>
   <category>Jacob Coxon</category>
   <category>OpenAI</category>
-  <guid>https://carwilb.github.io/posts/unpacking-hugging-face.html</guid>
+  <guid>https://carwil.net/posts/unpacking-hugging-face.html</guid>
   <pubDate>Wed, 23 Sep 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/exploitgym-overview.png" medium="image" type="image/png" height="60" width="144"/>
+  <media:content url="https://carwil.net/images/exploitgym-overview.png" medium="image" type="image/png" height="60" width="144"/>
 </item>
 </channel>
 </rss>

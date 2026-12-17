@@ -6,8 +6,8 @@
       version="2.0">
 <channel>
 <title>carwil.net</title>
-<link>https://carwilb.github.io/tags/solidarity.html</link>
-<atom:link href="https://carwilb.github.io/tags/solidarity.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/tags/solidarity.html</link>
+<atom:link href="https://carwil.net/tags/solidarity.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Mon, 24 Aug 2026 05:00:00 GMT</lastBuildDate>
@@ -23,7 +23,7 @@
   <category>violence</category>
   <guid>https://woborders.blog/2026/08/24/deep-solidarity-iran-violence/</guid>
   <pubDate>Mon, 24 Aug 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/iran_graves_2026.png" medium="image" type="image/png" height="90" width="144"/>
+  <media:content url="https://carwil.net/images/posts/iran_graves_2026.png" medium="image" type="image/png" height="90" width="144"/>
 </item>
 </channel>
 </rss>

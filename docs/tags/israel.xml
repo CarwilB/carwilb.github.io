@@ -6,8 +6,8 @@
       version="2.0">
 <channel>
 <title>carwil.net</title>
-<link>https://carwilb.github.io/tags/israel.html</link>
-<atom:link href="https://carwilb.github.io/tags/israel.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/tags/israel.html</link>
+<atom:link href="https://carwil.net/tags/israel.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Thu, 17 Sep 2026 05:00:00 GMT</lastBuildDate>
@@ -25,7 +25,7 @@
   <category>politics</category>
   <guid>https://woborders.blog/2026/09/17/deaths-israel-palestine-2025/</guid>
   <pubDate>Thu, 17 Sep 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/ip_fatalities_closeup.png" medium="image" type="image/png" height="53" width="144"/>
+  <media:content url="https://carwil.net/images/posts/ip_fatalities_closeup.png" medium="image" type="image/png" height="53" width="144"/>
 </item>
 <item>
   <title>Israel 2025: Some acknowledge “Our Genocide,” while most endorse escalation</title>
@@ -36,7 +36,7 @@
   <category>genocide</category>
   <guid>https://woborders.blog/2025/12/27/israel-2025-video/</guid>
   <pubDate>Sat, 27 Dec 2025 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/btselem_genocide_report.png" medium="image" type="image/png" height="144" width="144"/>
+  <media:content url="https://carwil.net/images/posts/btselem_genocide_report.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 </channel>
 </rss>

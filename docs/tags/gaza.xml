@@ -6,14 +6,14 @@
       version="2.0">
 <channel>
 <title>carwil.net</title>
-<link>https://carwilb.github.io/tags/gaza.html</link>
-<atom:link href="https://carwilb.github.io/tags/gaza.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/tags/gaza.html</link>
+<atom:link href="https://carwil.net/tags/gaza.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Tue, 08 Dec 2026 06:00:00 GMT</lastBuildDate>
 <item>
   <title>Go see NAZA</title>
-  <link>https://carwilb.github.io/months/2026-12.html#feed-2026-12-04-go-see-naza</link>
+  <link>https://carwil.net/months/2026-12.html#feed-2026-12-04-go-see-naza</link>
   <description><![CDATA[ 
 
 
@@ -36,7 +36,7 @@
 
 </div>
 <div class="feed-bloglink">
-<a class="feed-bloglink-thumb" href="../posts/naza.html"><img src="https://carwilb.github.io/images/naza-still-credit-naza-the-guardian-scaled-1.jpeg" alt="" loading="lazy"></a>
+<a class="feed-bloglink-thumb" href="../posts/naza.html"><img src="https://carwil.net/images/naza-still-credit-naza-the-guardian-scaled-1.jpeg" alt="" loading="lazy"></a>
 <div class="feed-bloglink-main">
 <div class="feed-kicker">carwil.net</div>
 <div class="feed-bloglink-title"><a href="../posts/naza.html">Go see NAZA</a></div>
@@ -57,7 +57,7 @@
   <category>film</category>
   <category>Palestine</category>
   <category>Gaza</category>
-  <guid>https://carwilb.github.io/months/2026-12.html#feed-2026-12-04-go-see-naza</guid>
+  <guid>https://carwil.net/months/2026-12.html#feed-2026-12-04-go-see-naza</guid>
   <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
 </item>
 <item>
@@ -74,7 +74,7 @@
   <category>politics</category>
   <guid>https://woborders.blog/2026/09/17/deaths-israel-palestine-2025/</guid>
   <pubDate>Thu, 17 Sep 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/ip_fatalities_closeup.png" medium="image" type="image/png" height="53" width="144"/>
+  <media:content url="https://carwil.net/images/posts/ip_fatalities_closeup.png" medium="image" type="image/png" height="53" width="144"/>
 </item>
 <item>
   <title>Israel 2025: Some acknowledge “Our Genocide,” while most endorse escalation</title>
@@ -85,7 +85,7 @@
   <category>genocide</category>
   <guid>https://woborders.blog/2025/12/27/israel-2025-video/</guid>
   <pubDate>Sat, 27 Dec 2025 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/btselem_genocide_report.png" medium="image" type="image/png" height="144" width="144"/>
+  <media:content url="https://carwil.net/images/posts/btselem_genocide_report.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 </channel>
 </rss>

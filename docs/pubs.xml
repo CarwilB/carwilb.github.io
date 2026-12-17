@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>carwil.net</title>
-<link>https://carwilb.github.io/pubs.html</link>
-<atom:link href="https://carwilb.github.io/pubs.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/pubs.html</link>
+<atom:link href="https://carwil.net/pubs.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Thu, 28 Nov 2024 06:00:00 GMT</lastBuildDate>
 <item>
   <title>Tactics of Political Violence in the 2019 Bolivian Crisis</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/pubs/2024-bsj-violence.html</link>
+  <link>https://carwil.net/pubs/2024-bsj-violence.html</link>
   <description><![CDATA[ 
 
 
@@ -37,14 +37,14 @@
  ]]></description>
   <category>Bolivia</category>
   <category>journal article</category>
-  <guid>https://carwilb.github.io/pubs/2024-bsj-violence.html</guid>
+  <guid>https://carwil.net/pubs/2024-bsj-violence.html</guid>
   <pubDate>Thu, 28 Nov 2024 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/pubs/2024-violence-2019.png" medium="image" type="image/png" height="75" width="144"/>
+  <media:content url="https://carwil.net/pubs/2024-violence-2019.png" medium="image" type="image/png" height="75" width="144"/>
 </item>
 <item>
   <title>When does lethal repression fail?: Unarmed militancy and backfire in Bolivia, 1982–2021</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/pubs/2024-jlas-lethal-repression.html</link>
+  <link>https://carwil.net/pubs/2024-jlas-lethal-repression.html</link>
   <description><![CDATA[ 
 
 
@@ -74,9 +74,9 @@
   <category>social movements</category>
   <category>repression</category>
   <category>journal article</category>
-  <guid>https://carwilb.github.io/pubs/2024-jlas-lethal-repression.html</guid>
+  <guid>https://carwil.net/pubs/2024-jlas-lethal-repression.html</guid>
   <pubDate>Sun, 07 Apr 2024 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/pubs/2024-lethal-repression.png" medium="image" type="image/png" height="107" width="144"/>
+  <media:content url="https://carwil.net/pubs/2024-lethal-repression.png" medium="image" type="image/png" height="107" width="144"/>
 </item>
 </channel>
 </rss>

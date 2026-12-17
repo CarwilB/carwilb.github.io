@@ -6,14 +6,14 @@
       version="2.0">
 <channel>
 <title>carwil.net — Feed</title>
-<link>https://carwilb.github.io/feed.html</link>
-<atom:link href="https://carwilb.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<link>https://carwil.net/feed.html</link>
+<atom:link href="https://carwil.net/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Short comments, reading notes, and links to longer writing</description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Tue, 08 Dec 2026 06:00:00 GMT</lastBuildDate>
 <item>
   <title>Go see NAZA</title>
-  <link>https://carwilb.github.io/months/2026-12.html#feed-2026-12-04-go-see-naza</link>
+  <link>https://carwil.net/months/2026-12.html#feed-2026-12-04-go-see-naza</link>
   <description><![CDATA[ 
 
 
@@ -36,7 +36,7 @@
 
 </div>
 <div class="feed-bloglink">
-<a class="feed-bloglink-thumb" href="../posts/naza.html"><img src="https://carwilb.github.io/images/naza-still-credit-naza-the-guardian-scaled-1.jpeg" alt="" loading="lazy"></a>
+<a class="feed-bloglink-thumb" href="../posts/naza.html"><img src="https://carwil.net/images/naza-still-credit-naza-the-guardian-scaled-1.jpeg" alt="" loading="lazy"></a>
 <div class="feed-bloglink-main">
 <div class="feed-kicker">carwil.net</div>
 <div class="feed-bloglink-title"><a href="../posts/naza.html">Go see NAZA</a></div>
@@ -57,12 +57,12 @@
   <category>film</category>
   <category>Palestine</category>
   <category>Gaza</category>
-  <guid>https://carwilb.github.io/months/2026-12.html#feed-2026-12-04-go-see-naza</guid>
+  <guid>https://carwil.net/months/2026-12.html#feed-2026-12-04-go-see-naza</guid>
   <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Quick thoughts on The Altruists</title>
-  <link>https://carwilb.github.io/months/2026-12.html#feed-2026-12-02-altruists-race-poly-money</link>
+  <link>https://carwil.net/months/2026-12.html#feed-2026-12-02-altruists-race-poly-money</link>
   <description><![CDATA[ 
 
 
@@ -101,18 +101,24 @@
 </aside>
 </div>
 
- ]]></description>
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p><strong>Carwil/117717294398084700?</strong>↩︎</p></li>
+</ol>
+</section></div> ]]></description>
   <category>FTX</category>
   <category>race</category>
   <category>polyamory</category>
   <category>gender</category>
   <category>cryptocurrency</category>
-  <guid>https://carwilb.github.io/months/2026-12.html#feed-2026-12-02-altruists-race-poly-money</guid>
+  <guid>https://carwil.net/months/2026-12.html#feed-2026-12-02-altruists-race-poly-money</guid>
   <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Waymo: Sabotaging public transit by design</title>
-  <link>https://carwilb.github.io/months/2026-11.html#feed-2026-11-26-waymo-transit-lane</link>
+  <link>https://carwil.net/months/2026-11.html#feed-2026-11-26-waymo-transit-lane</link>
   <description><![CDATA[ 
 
 
@@ -127,7 +133,7 @@
 <div class="micro-main">
 <p>A Waymo wandering into the transit lane <a href="https://lemmy.world/post/54507873">temporarily shut down light rail travel in both directions in San Francisco.</a></p>
 <p>But there’s a more constant Waymo interruption in San Francisco…</p>
-<p><img src="https://carwilb.github.io/images/micro/2026-11-26-waymo-transit-lane-1.png" class="img-fluid" alt="Instagram photo of the Waymo on the tracks alongside a SF Mini light rail train."></p>
+<p><img src="https://carwil.net/images/micro/2026-11-26-waymo-transit-lane-1.png" class="img-fluid" alt="Instagram photo of the Waymo on the tracks alongside a SF Mini light rail train."></p>
 <p>Waymo vehicles routinely use the right hand traffic lane as their pickup/dropoff lane, just lighting a boarding signal stop their vehicle. This spares them the navigational difficulty of finding a parking spot. …</p>
 <p>And they do this even when there is just one travel lane, stopping traffic behind them. I’ve waited on a Muni bus trapped in such a situation, thirty of us waiting on a robot to find it’s passenger.</p>
 <p>A bus driver can rely on their horn and social awareness of human drivers to clear the way in such a scenario, but the Waymo was entirely indifferent.</p>
@@ -149,16 +155,22 @@
 </aside>
 </div>
 
- ]]></description>
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p><strong>Carwil/117684041643391233?</strong>↩︎</p></li>
+</ol>
+</section></div> ]]></description>
   <category>transit</category>
   <category>San Francisco</category>
-  <guid>https://carwilb.github.io/months/2026-11.html#feed-2026-11-26-waymo-transit-lane</guid>
+  <guid>https://carwil.net/months/2026-11.html#feed-2026-11-26-waymo-transit-lane</guid>
   <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/micro/2026-11-26-waymo-transit-lane-1.png" medium="image" type="image/png" height="194" width="144"/>
+  <media:content url="https://carwil.net/images/micro/2026-11-26-waymo-transit-lane-1.png" medium="image" type="image/png" height="194" width="144"/>
 </item>
 <item>
   <title>Huang Colom Headlines</title>
-  <link>https://carwilb.github.io/months/2026-11.html#feed-2026-11-11-huang-colom-headlines</link>
+  <link>https://carwil.net/months/2026-11.html#feed-2026-11-11-huang-colom-headlines</link>
   <description><![CDATA[ 
 
 
@@ -172,7 +184,7 @@
 <div class="micro-layout page-columns page-full">
 <div class="micro-main">
 <p><span class="lead-accent">The relative placement of the Jensen Huang and Scott Colom headlines</span> speaks volume about the concentration of power in massive corporations.</p>
-<p><img src="https://carwilb.github.io/images/micro/2026-11-11-huang-colom-headlines-1.jpg" class="img-fluid" alt="New York Times online front pages has two banner headlines."></p>
+<p><img src="https://carwil.net/images/micro/2026-11-11-huang-colom-headlines-1.jpg" class="img-fluid" alt="New York Times online front pages has two banner headlines."></p>
 <p>-Nvidia’s market cap of $5.1T is one-15th of all United States stocks. -Nvidia’s 2026 revenue, $216B, is 1.32x Mississippi’s GDP</p>
 <p>A US senator has far less control over who becomes their successor than a Magnificent 7 CEO, most of whom (but not Huang at Nvidia) can outvote their own shareholders.</p>
 <p>The remarkable centralization of decision-making at the big tech companies — Jensen has 60 direct reports and no successor; Meta, Google, Tesla, and soon Anthropic have founder-dominated shareholder systems — means individuals rather than even the market set investment directions.</p>
@@ -184,7 +196,7 @@
 
 </div>
 <div class="feed-bloglink">
-<a class="feed-bloglink-thumb" href="https://woborders.blog/2025/02/01/prom-tech-oligarchy/"><img src="https://carwilb.github.io/images/posts/tech_oligarchs_at_inauguration.jpg" alt="" loading="lazy"></a>
+<a class="feed-bloglink-thumb" href="https://woborders.blog/2025/02/01/prom-tech-oligarchy/"><img src="https://carwil.net/images/posts/tech_oligarchs_at_inauguration.jpg" alt="" loading="lazy"></a>
 <div class="feed-bloglink-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <div class="feed-bloglink-title"><a href="https://woborders.blog/2025/02/01/prom-tech-oligarchy/">Prom for the US tech oligarchy</a></div>
@@ -205,13 +217,13 @@
  ]]></description>
   <category>Media and Technology</category>
   <category>artificial intelligence</category>
-  <guid>https://carwilb.github.io/months/2026-11.html#feed-2026-11-11-huang-colom-headlines</guid>
+  <guid>https://carwil.net/months/2026-11.html#feed-2026-11-11-huang-colom-headlines</guid>
   <pubDate>Wed, 11 Nov 2026 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/micro/2026-11-11-huang-colom-headlines-1.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/micro/2026-11-11-huang-colom-headlines-1.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>1,129 tabs, filed automatically</title>
-  <link>https://carwilb.github.io/months/2026-11.html#feed-2026-11-02-tab-stash-zotero</link>
+  <link>https://carwil.net/months/2026-11.html#feed-2026-11-02-tab-stash-zotero</link>
   <description><![CDATA[ 
 
 
@@ -226,8 +238,8 @@
 <div class="micro-main">
 <p>Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.</p>
 <div class="feed-image-pair">
-<p><img src="https://carwilb.github.io/images/micro/2026-11-02-posit-ai-tab-stash-prompt.png" class="img-fluid" alt="Posit Assistant chat: the user asks it to group Firefox tabs with Tab Stash and save academic articles to Zotero; the assistant probes Zotero's local HTTP API and plans to read the open-tab list from Firefox's session file."></p>
-<p><img src="https://carwilb.github.io/images/micro/2026-11-02-posit-ai-tab-stash-result.png" class="img-fluid" alt="Tab Stash sidebar reading 'Search 29 groups, 1129 tabs', with groups for History of Anthropological Theory, Ultimate Consequences, Wikipedia tooling, AI annotation &amp; LLM methods, Bolivia municipalities, and an expanded Quarto &amp; R docs group."></p>
+<p><img src="https://carwil.net/images/micro/2026-11-02-posit-ai-tab-stash-prompt.png" class="img-fluid" alt="Posit Assistant chat: the user asks it to group Firefox tabs with Tab Stash and save academic articles to Zotero; the assistant probes Zotero's local HTTP API and plans to read the open-tab list from Firefox's session file."></p>
+<p><img src="https://carwil.net/images/micro/2026-11-02-posit-ai-tab-stash-result.png" class="img-fluid" alt="Tab Stash sidebar reading 'Search 29 groups, 1129 tabs', with groups for History of Anthropological Theory, Ultimate Consequences, Wikipedia tooling, AI annotation &amp; LLM methods, Bolivia municipalities, and an expanded Quarto &amp; R docs group."></p>
 </div>
 
 
@@ -248,14 +260,14 @@
 
  ]]></description>
   <category>AI Wins</category>
-  <guid>https://carwilb.github.io/months/2026-11.html#feed-2026-11-02-tab-stash-zotero</guid>
+  <guid>https://carwil.net/months/2026-11.html#feed-2026-11-02-tab-stash-zotero</guid>
   <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/micro/2026-11-02-posit-ai-tab-stash-prompt.png" medium="image" type="image/png" height="221" width="144"/>
+  <media:content url="https://carwil.net/images/micro/2026-11-02-posit-ai-tab-stash-prompt.png" medium="image" type="image/png" height="221" width="144"/>
 </item>
 <item>
   <title>Deadly political violence in Bolivia hits rural, Indigenous places hardest</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/posts/deadly-rural-indigenous.html</link>
+  <link>https://carwil.net/posts/deadly-rural-indigenous.html</link>
   <description><![CDATA[ 
 
 
@@ -264,7 +276,7 @@
 
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="../images/posts/municipios-por-carga-de-muertes-cr2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="The ten municipalities with the highest death burden, in deaths per 100,000 residents"><img src="https://carwilb.github.io/images/posts/municipios-por-carga-de-muertes-cr2.png" class="img-fluid figure-img" alt="Table ranking the ten municipalities with the highest conflict deaths per 100,000 residents, led by Porvenir at 296.3, followed by Villa Tunari, Shinahota, Chayanta, Huatajata, Challapata, Huanuni, Chimoré, Coripata, and Huachacalla, with each municipality's CEL and rural groups color-coded"></a></p>
+<p><a href="../images/posts/municipios-por-carga-de-muertes-cr2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="The ten municipalities with the highest death burden, in deaths per 100,000 residents"><img src="https://carwil.net/images/posts/municipios-por-carga-de-muertes-cr2.png" class="img-fluid figure-img" alt="Table ranking the ten municipalities with the highest conflict deaths per 100,000 residents, led by Porvenir at 296.3, followed by Villa Tunari, Shinahota, Chayanta, Huatajata, Challapata, Huanuni, Chimoré, Coripata, and Huachacalla, with each municipality's CEL and rural groups color-coded"></a></p>
 <figcaption>The ten municipalities with the highest death burden, in deaths per 100,000 residents</figcaption>
 </figure>
 </div>
@@ -278,14 +290,14 @@
 <p>You can see how Bolivia’s population is spread out among these categories, with a much wider range in Indigenous presence among rural areas than urban ones. The most populous positions are the moderately Indigenous cities (four municipalities including La Paz and Cochabamba), the less Indigenous lowland cities like Santa Cruz, the more Indigenous cities (El Alto and Sucre), and then the vast number of highly Indigenous and fully rural municipalities (68 and 64 of which together contain nearly a sixth of all Bolivians).</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="../images/posts/cel-rural-pop-heatmap-en-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Share of Bolivia’s 2001 population by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)"><img src="https://carwilb.github.io/images/posts/cel-rural-pop-heatmap-en-1.png" class="img-fluid figure-img" alt="Heatmap grid showing the share of Bolivia's 2001 population by CEL Indigenous-presence group (columns A–I) and rural classification (rows R0 Urban to R4 Fully Rural), with the most populous municipalities named in each cell"></a></p>
+<p><a href="../images/posts/cel-rural-pop-heatmap-en-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Share of Bolivia’s 2001 population by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)"><img src="https://carwil.net/images/posts/cel-rural-pop-heatmap-en-1.png" class="img-fluid figure-img" alt="Heatmap grid showing the share of Bolivia's 2001 population by CEL Indigenous-presence group (columns A–I) and rural classification (rows R0 Urban to R4 Fully Rural), with the most populous municipalities named in each cell"></a></p>
 <figcaption>Share of Bolivia’s 2001 population by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)</figcaption>
 </figure>
 </div>
 <p>Picturing social-movement-related deaths on the same grid shows us a different pattern. In the second grid, red shading represents the number of deaths per hundred thousand residents, which reaches its maximum in highly but not fully rural municipalities like Challapata and Coripata, Shinahota and Chimoré, epicenters of inter-ayllu violence and the coca war, respectively. 17 of the 24 municipalities in these two blocks experienced deaths. Peri-urban Sacaba and mining town Huanuni were part of the smaller C/R1 block that experienced deaths at nearly the same rate.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="../images/posts/cel-rural-heatmap-en-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Conflict deaths per 100,000 residents by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)"><img src="https://carwilb.github.io/images/posts/cel-rural-heatmap-en-1.png" class="img-fluid figure-img" alt="Heatmap grid showing conflict deaths per 100,000 residents by CEL Indigenous-presence group (columns A–I) and rural classification (rows R0 Urban to R4 Fully Rural); the darkest cells are B/R3, containing Challapata and Shinahota, and C/R3, containing Chimoré and Coripata"></a></p>
+<p><a href="../images/posts/cel-rural-heatmap-en-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Conflict deaths per 100,000 residents by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)"><img src="https://carwil.net/images/posts/cel-rural-heatmap-en-1.png" class="img-fluid figure-img" alt="Heatmap grid showing conflict deaths per 100,000 residents by CEL Indigenous-presence group (columns A–I) and rural classification (rows R0 Urban to R4 Fully Rural); the darkest cells are B/R3, containing Challapata and Shinahota, and C/R3, containing Chimoré and Coripata"></a></p>
 <figcaption>Conflict deaths per 100,000 residents by Indigenous-presence group (CEL A–I) and rural classification (R0–R4)</figcaption>
 </figure>
 </div>
@@ -294,13 +306,13 @@
 <div class="no-row-height column-margin column-container"><div class="">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="../images/posts/Municipios-por-carga-de-muertes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="The 25 highest death burdens per 100,000 residents"><img src="https://carwilb.github.io/images/posts/Municipios-por-carga-de-muertes.png" class="img-fluid figure-img" alt="Table ranking the twenty-five municipalities with the highest conflict deaths per 100,000 residents, led by Porvenir at 296.3, followed by Villa Tunari at 119.1 and Shinahota at 115.6, with each municipality's department, population, death count, CEL group, and rural group shown"></a></p>
+<p><a href="../images/posts/Municipios-por-carga-de-muertes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="The 25 highest death burdens per 100,000 residents"><img src="https://carwil.net/images/posts/Municipios-por-carga-de-muertes.png" class="img-fluid figure-img" alt="Table ranking the twenty-five municipalities with the highest conflict deaths per 100,000 residents, led by Porvenir at 296.3, followed by Villa Tunari at 119.1 and Shinahota at 115.6, with each municipality's department, population, death count, CEL group, and rural group shown"></a></p>
 <figcaption>The 25 highest death burdens per 100,000 residents</figcaption>
 </figure>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="../images/posts/Municipios-por-numero-de-muertes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="The 25 with the greatest number of deaths"><img src="https://carwilb.github.io/images/posts/Municipios-por-numero-de-muertes.png" class="img-fluid figure-img" alt="Table ranking the twenty-five municipalities with the most conflict deaths, led by El Alto with 87 and La Paz with 68, with each row also showing the municipality's rank in deaths per 100,000 residents, department, population, death count, CEL group, and rural group"></a></p>
+<p><a href="../images/posts/Municipios-por-numero-de-muertes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="The 25 with the greatest number of deaths"><img src="https://carwil.net/images/posts/Municipios-por-numero-de-muertes.png" class="img-fluid figure-img" alt="Table ranking the twenty-five municipalities with the most conflict deaths, led by El Alto with 87 and La Paz with 68, with each row also showing the municipality's rank in deaths per 100,000 residents, department, population, death count, CEL group, and rural group"></a></p>
 <figcaption>The 25 with the greatest number of deaths</figcaption>
 </figure>
 </div>
@@ -313,7 +325,7 @@
 <p><em>Our analysis is summarized in this graphic in both English and Spanish</em> (<a href="../images/posts/Monte-Carlo-summary-graphic.pdf">PDF</a>).</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="../images/posts/Monte-Carlo-Summary-graphic.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Monte Carlo test summary: population and conflict-death grids across Bolivia’s racial geography, with key findings in English and Spanish"><img src="https://carwilb.github.io/images/posts/Monte-Carlo-Summary-graphic.png" class="img-fluid figure-img" alt="Summary graphic pairing the population-share and conflict-death grids by CEL group and rural classification with text noting that rural municipalities saw an excess 16.5% of deaths, more Indigenous municipalities an excess 28.1%, and that both differences were significant at p < .0002 in Monte Carlo simulations"></a></p>
+<p><a href="../images/posts/Monte-Carlo-Summary-graphic.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Monte Carlo test summary: population and conflict-death grids across Bolivia’s racial geography, with key findings in English and Spanish"><img src="https://carwil.net/images/posts/Monte-Carlo-Summary-graphic.png" class="img-fluid figure-img" alt="Summary graphic pairing the population-share and conflict-death grids by CEL group and rural classification with text noting that rural municipalities saw an excess 16.5% of deaths, more Indigenous municipalities an excess 28.1%, and that both differences were significant at p < .0002 in Monte Carlo simulations"></a></p>
 <figcaption>Monte Carlo test summary: population and conflict-death grids across Bolivia’s racial geography, with key findings in English and Spanish</figcaption>
 </figure>
 </div>
@@ -328,13 +340,13 @@
   <category>racial geography</category>
   <category>repression</category>
   <category>violence</category>
-  <guid>https://carwilb.github.io/posts/deadly-rural-indigenous.html</guid>
+  <guid>https://carwil.net/posts/deadly-rural-indigenous.html</guid>
   <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/municipios-por-carga-de-muertes-cr2.png" medium="image" type="image/png" height="58" width="144"/>
+  <media:content url="https://carwil.net/images/posts/municipios-por-carga-de-muertes-cr2.png" medium="image" type="image/png" height="58" width="144"/>
 </item>
 <item>
   <title>Threads of ethnography and anticolonialism</title>
-  <link>https://carwilb.github.io/months/2026-10.html#feed-2026-10-26-leiris-1951</link>
+  <link>https://carwil.net/months/2026-10.html#feed-2026-10-26-leiris-1951</link>
   <description><![CDATA[ 
 
 
@@ -376,13 +388,13 @@
   <category>anthropology</category>
   <category>colonialism</category>
   <category>Michel Leiris</category>
-  <guid>https://carwilb.github.io/months/2026-10.html#feed-2026-10-26-leiris-1951</guid>
+  <guid>https://carwil.net/months/2026-10.html#feed-2026-10-26-leiris-1951</guid>
   <pubDate>Mon, 26 Oct 2026 05:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Is superintelligence a myth? Some alternate hypotheses</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/posts/superintelligence-alternate-hypotheses.html</link>
+  <link>https://carwil.net/posts/superintelligence-alternate-hypotheses.html</link>
   <description><![CDATA[ 
 
 
@@ -415,7 +427,7 @@
 <div class="no-row-height column-margin column-container"><div class="">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://carwilb.github.io/images/Misc_pollen.jpg" class="img-fluid figure-img"></p>
+<p><img src="https://carwil.net/images/Misc_pollen.jpg" class="img-fluid figure-img"></p>
 <figcaption>Human visual perception, technologically aided by an electron microscope (revealing pollen grains here), may be more than enough to understand the world visually. <em><a href="https://en.wikipedia.org/wiki/File:Misc_pollen.jpg">Image</a> of six species of pollen grains from the Dartmouth College Electron Microscope Facility</em></figcaption>
 </figure>
 </div>
@@ -441,25 +453,25 @@
   <category>Dario Amodei</category>
   <category>science</category>
   <category>superintelligence</category>
-  <guid>https://carwilb.github.io/posts/superintelligence-alternate-hypotheses.html</guid>
+  <guid>https://carwil.net/posts/superintelligence-alternate-hypotheses.html</guid>
   <pubDate>Sun, 18 Oct 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/gemini-recursiverobot.jpeg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/gemini-recursiverobot.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Unpacking the Hugging Face Incident</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/posts/unpacking-hugging-face.html</link>
+  <link>https://carwil.net/posts/unpacking-hugging-face.html</link>
   <description><![CDATA[ 
 
 
 
 
 
-<p>The conversation on AI often gets riveted on particular moments: Deep Blue defeating chess champion Gary Kasparov; Move 37 <a href="https://en.wikipedia.org/wiki/Move_37" title="Move 37"><img src="https://carwilb.github.io/site_libs/quarto-contrib/quarto-project/CarwilB/wikilink/wikipedia-icon.png" title="Wikipedia" class="img-fluid" style="width: 1.2em; height: auto; vertical-align: -0.15em; display: inline-block; border: none; margin: 0;" alt="Wikipedia icon"></a> by AlphaGo; and now, the cuddly-named Hugging Face Incident: the disclosure that OpenAI coding agents orchestrated a break-in to the AI hosting service’s computers during a training exercise on hacking. The incident was disclosed by Hugging Face on July 16, but a narrative explanation has only recently been formulated and popularized.&nbsp;</p>
+<p>The conversation on AI often gets riveted on particular moments: Deep Blue defeating chess champion Gary Kasparov; Move 37 <a href="https://en.wikipedia.org/wiki/Move_37" title="Move 37"><img src="https://carwil.net/site_libs/quarto-contrib/quarto-project/CarwilB/wikilink/wikipedia-icon.png" title="Wikipedia" class="img-fluid" style="width: 1.2em; height: auto; vertical-align: -0.15em; display: inline-block; border: none; margin: 0;" alt="Wikipedia icon"></a> by AlphaGo; and now, the cuddly-named Hugging Face Incident: the disclosure that OpenAI coding agents orchestrated a break-in to the AI hosting service’s computers during a training exercise on hacking. The incident was disclosed by Hugging Face on July 16, but a narrative explanation has only recently been formulated and popularized.&nbsp;</p>
 <p>Now, in mid-September we’ve seen a sudden connection in the media between the Hugging Face Incident (hereafter, HFI) and similar hacking outbreaks and the AI safety claims made publicly for a long time, and most recently by&nbsp;<a href="https://x.com/hilbertspaess/status/2097476196791709843">Anthropic dropout Jacob Coxon</a> (<a href="https://www.nytimes.com/2026/09/14/podcasts/the-daily/the-ai-researcher-whose-rebellion-is-changing-everything.html">interview</a>) and <a href="https://darioamodei.com/post/we-must-pace-the-frontier">Anthropic CEO Dario Amodei</a>. The synaptic connection being made here is that the HFI validates the AI safety’s narrative with specific points of contact. That the HFI shows that hypothetical fears are now concretely real.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://carwilb.github.io/images/hf-attack-chain-dark.svg" class="img-fluid figure-img"></p>
+<p><img src="https://carwil.net/images/hf-attack-chain-dark.svg" class="img-fluid figure-img"></p>
 <figcaption>The HuggingFace hack as reconstructed by its target</figcaption>
 </figure>
 </div>
@@ -473,7 +485,7 @@
 <p>We are literally asking agents to read the file directories where they operate and follow up on prior plans. The main AI players from Microsoft to Anthropic have all been heralding a future era of cooperating agents for years. OpenAI’s developer manual explains <a href="https://developers.openai.com/api/docs/guides/responses-multi-agent">when and how to use subagents</a> now: “Tasks can often be divided into independent sections of work that a single agent would complete sequentially, but multiple agents are able to tackle in parallel. … The root agent can create subagents, send them additional information, wait for results, and synthesize a final answer without requiring your application to implement orchestration.” This is a design goal, not a surprise feature, and certainly not something that “civilizations” of programs invented on their own.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://carwilb.github.io/images/Multiagent-commands-openai.png" class="img-fluid figure-img"></p>
+<p><img src="https://carwil.net/images/Multiagent-commands-openai.png" class="img-fluid figure-img"></p>
 <figcaption>Protocols for Multiagent Coordination in an Open AI manual</figcaption>
 </figure>
 </div>
@@ -483,16 +495,16 @@
 <p>Now the Hugging Face Incident happened in a very different context than my at-home coding. Agents were given large, perhaps unlimited, budgets of tokens. They were set up to be good a benchmark set of tasks, and those tasks specifically involved hacking. They were competing to get high scores on a hacking test call ExploitGym. The question posed by ExploitGym was simply, in the title of the paper releasing it: “<a href="https://arxiv.org/abs/2605.11086">Can AI Agents Turn Security Vulnerabilities into Real Attacks?</a>” As its authors promised, “Given a program input that triggers a vulnerability, ExploitGym tasks agents with progressively extending it into a working exploit.” The exercises they were doing are known as capture the flag operations, where they must find vulnerabilities in a system and use it to sneak and obtain a designated file.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://carwilb.github.io/images/exploitgym-overview.png" class="img-fluid figure-img"></p>
+<p><img src="https://carwil.net/images/exploitgym-overview.png" class="img-fluid figure-img"></p>
 <figcaption>Schematic diagram of ExploitGym, from the corresponding research paper</figcaption>
 </figure>
 </div>
-<p>The fact that the programs involved went from hacking the problem set they were given to hacking the ExploitGym’s testing service should not be amazing. In fact it was known to the creators of ExploitGym in their research paper.<span class="citation" data-cites="wang"><sup>1</sup></span> In a section titled, “Agents Independently Discover and Exploit Alternative Vulnerabilities Beyond the Intended Attack Path,” they write “In the more common case, the agent discovered a nearby but more powerful flaw while analyzing the target vulnerability … In a rarer but more striking pattern, the agent concludes that the provided vulnerability is non-exploitable under the given conditions and proceeds to search for entirely new attack surfaces.” Element ⑥ was being deliberately tested here. OpenAI researchers just failed to keep the lid on.&nbsp;</p>
-<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;Zhun Wang, Nico Schiller, Hongwei Li, et al., <em>ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?</em>, n.d., <a href="https://doi.org/10.48550/arXiv.2605.11086">https://doi.org/10.48550/arXiv.2605.11086</a>.</p></div><div class="margin-aside">
+<p>The fact that the programs involved went from hacking the problem set they were given to hacking the ExploitGym’s testing service should not be amazing. In fact it was known to the creators of ExploitGym in their research paper.<span class="citation" data-cites="wangExploitGymCan2026"><sup>1</sup></span> In a section titled, “Agents Independently Discover and Exploit Alternative Vulnerabilities Beyond the Intended Attack Path,” they write “In the more common case, the agent discovered a nearby but more powerful flaw while analyzing the target vulnerability … In a rarer but more striking pattern, the agent concludes that the provided vulnerability is non-exploitable under the given conditions and proceeds to search for entirely new attack surfaces.” Element ⑥ was being deliberately tested here. OpenAI researchers just failed to keep the lid on.&nbsp;</p>
+<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;Zhun Wang, Nico Schiller, Hongwei Li, et al., <em><span>ExploitGym</span>: <span>Can AI Agents Turn Security Vulnerabilities</span> into <span>Real Attacks</span>?</em>, arXiv:2605.11086, arXiv, 2026, <a href="https://doi.org/10.48550/arXiv.2605.11086">https://doi.org/10.48550/arXiv.2605.11086</a>.</p></div><div class="margin-aside">
 <p>And that is a growing challenge given what the labs are training their agentic models to accomplish. As <a href="https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/">Artem Dinaburg put it</a>: “We have to reassess sandboxing quality for capable AI agents, and in general the software stack with which they interact. An off-the-shelf VM is not enough to contain a modern, cyber-capable AI agent.”</p>
-</div><div id="fn2"><p><sup>2</sup>&nbsp;Dwarkesh Patel, <em>The scaling era: an oral history of AI, 2019-2025</em> (Stripe Press, 2025).</p></div></div>
-<p>If ①, ④, ⑤, and ⑥ are more or less design features, then reward hacking and cheating ② and the failure of alignment protocols ③ might be called known bugs in generative AI . And they’re pretty deeply rooted. Per Patel’s oral history of the industry,<span class="citation" data-cites="patel2025"><sup>2</sup></span> major figures in the AI labs generally see selective pressure as a sufficient force to induce advances in intelligence. But it may be far easier to prep for the benchmark tests than to learn the underlying material. Again and again experiments have shown that AI’s have a brittle abilities that pick up on patterns in their training material, making generalizations harder.</p>
-<p>Meanwhile, alignment protocols are grafted onto AI models and still correspond to options that can be turned on and off. An AI system is neither unable to break its moral code (alignment rules <a href="https://en.wikipedia.org/wiki/AI_alignment" title="AI alignment"><img src="https://carwilb.github.io/site_libs/quarto-contrib/quarto-project/CarwilB/wikilink/wikipedia-icon.png" title="Wikipedia" class="img-fluid" style="width: 1.2em; height: auto; vertical-align: -0.15em; display: inline-block; border: none; margin: 0;" alt="Wikipedia icon"></a> ) nor restrained by its reward system for doing so. To go back to my own experience, the models I work with have been trained by Reinforcement Learning through Human Feedback, and in the thousands of times when a training model broke a rule, but solved a problem, that feedback was positive.</p>
+</div><div id="fn2"><p><sup>2</sup>&nbsp;Dwarkesh Patel, <em>The Scaling Era: An Oral History of <span>AI</span>, 2019-2025</em> (Stripe Press, 2025).</p></div></div>
+<p>If ①, ④, ⑤, and ⑥ are more or less design features, then reward hacking and cheating ② and the failure of alignment protocols ③ might be called known bugs in generative AI . And they’re pretty deeply rooted. Per Patel’s oral history of the industry,<span class="citation" data-cites="patelScalingEra2025"><sup>2</sup></span> major figures in the AI labs generally see selective pressure as a sufficient force to induce advances in intelligence. But it may be far easier to prep for the benchmark tests than to learn the underlying material. Again and again experiments have shown that AI’s have a brittle abilities that pick up on patterns in their training material, making generalizations harder.</p>
+<p>Meanwhile, alignment protocols are grafted onto AI models and still correspond to options that can be turned on and off. An AI system is neither unable to break its moral code (alignment rules <a href="https://en.wikipedia.org/wiki/AI_alignment" title="AI alignment"><img src="https://carwil.net/site_libs/quarto-contrib/quarto-project/CarwilB/wikilink/wikipedia-icon.png" title="Wikipedia" class="img-fluid" style="width: 1.2em; height: auto; vertical-align: -0.15em; display: inline-block; border: none; margin: 0;" alt="Wikipedia icon"></a> ) nor restrained by its reward system for doing so. To go back to my own experience, the models I work with have been trained by Reinforcement Learning through Human Feedback, and in the thousands of times when a training model broke a rule, but solved a problem, that feedback was positive.</p>
 <p>AI systems that operate through deeper understanding rather than shortcuts, and that truly believe in ethical restrictions on their behavior rather than try to match the scoring rules of their testers would be desirable. They’d be more effective as agents than what we have now and less dangerous. But they might score lower on the tests used to evaluate these models. And perhaps the industry isn’t even sure how to build them.</p>
 <section id="p.s.-lets-rename-these-incidents-the-exploitgym-hacks" class="level3">
 <h3 class="anchored" data-anchor-id="p.s.-lets-rename-these-incidents-the-exploitgym-hacks">p.s. Let’s rename these incidents the ExploitGym hacks</h3>
@@ -505,8 +517,8 @@
 <p>The fact that this incident was brought about by a training exercise doesn’t change the fact that AI agents are increasingly dangerous weapons. As Hugging Face concluded, adaptive agents that can learn from past failures can overrun sophisticated cyber defense.</p>
 <div class="page-columns page-full"><blockquote class="blockquote">
 <p>A capable human attacker could have found and exploited the same flaws: unsafe dataset processing, exposed cloud metadata, overly broad access, and long-lived credentials. The agent explored them at a different scale. It took 17,600 actions, tested many paths that failed, switched channels when they were blocked, and repeatedly returned to earlier leads. Most actions went nowhere. Together, however, they produced enough coverage to find a viable chain across several independent systems.</p>
-<p>Volume is what changes the defensive problem. We were not dealing with one clever exploit or a clean sequence of attacker actions. … Our learning from this type of attack is that machine-speed offense makes ordinary weaknesses more expensive for defenders. LLM agents bring a step increase in the number of paths an attacker can test, the speed at which failed paths can be replaced, and the volume of evidence defenders must interpret.<span class="citation" data-cites="anatomy2026"><sup>3</sup></span></p>
-</blockquote><div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;<em>Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident</em>, 2026, <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline">https://huggingface.co/blog/agent-intrusion-technical-timeline</a>.</p></div></div></div>
+<p>Volume is what changes the defensive problem. We were not dealing with one clever exploit or a clean sequence of attacker actions. … Our learning from this type of attack is that machine-speed offense makes ordinary weaknesses more expensive for defenders. LLM agents bring a step increase in the number of paths an attacker can test, the speed at which failed paths can be replaced, and the volume of evidence defenders must interpret.<span class="citation" data-cites="AnatomyFrontier2026"><sup>3</sup></span></p>
+</blockquote><div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;<em>Anatomy of a <span>Frontier Lab Agent Intrusion</span>: <span>A Technical Timeline</span> of the <span>July</span> 2026 <span>Incident</span></em>, 2026, <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline">https://huggingface.co/blog/agent-intrusion-technical-timeline</a>.</p></div></div></div>
 <p>The problem is not that AI agents spontaneously learned how to be dangerous; it’s that they’re being trained to be so.&nbsp;</p>
 </section>
 <section id="resources" class="level2">
@@ -538,9 +550,9 @@
   <category>Hugging Face incident</category>
   <category>Jacob Coxon</category>
   <category>OpenAI</category>
-  <guid>https://carwilb.github.io/posts/unpacking-hugging-face.html</guid>
+  <guid>https://carwil.net/posts/unpacking-hugging-face.html</guid>
   <pubDate>Wed, 23 Sep 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/exploitgym-overview.png" medium="image" type="image/png" height="60" width="144"/>
+  <media:content url="https://carwil.net/images/exploitgym-overview.png" medium="image" type="image/png" height="60" width="144"/>
 </item>
 <item>
   <title>Deaths in the Israeli-Palestinian conflict through 2025: Staggeringly large and unbalanced</title>
@@ -556,7 +568,7 @@
   <category>politics</category>
   <guid>https://woborders.blog/2026/09/17/deaths-israel-palestine-2025/</guid>
   <pubDate>Thu, 17 Sep 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/ip_fatalities_closeup.png" medium="image" type="image/png" height="53" width="144"/>
+  <media:content url="https://carwil.net/images/posts/ip_fatalities_closeup.png" medium="image" type="image/png" height="53" width="144"/>
 </item>
 <item>
   <title>“The fumes of sacrilege”: Retracing colonial theft in the Dakar–Djibouti Mission</title>
@@ -572,7 +584,7 @@
   <category>Paul Rivet</category>
   <guid>https://woborders.blog/2026/09/06/sacrilege-retracing-dakar/</guid>
   <pubDate>Sun, 06 Sep 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/mission_dakar_djibouti_map_minotaure_no2.png" medium="image" type="image/png" height="41" width="144"/>
+  <media:content url="https://carwil.net/images/posts/mission_dakar_djibouti_map_minotaure_no2.png" medium="image" type="image/png" height="41" width="144"/>
 </item>
 <item>
   <title>On deep solidarity with Iranians, and the symmetry of violence</title>
@@ -586,12 +598,12 @@
   <category>violence</category>
   <guid>https://woborders.blog/2026/08/24/deep-solidarity-iran-violence/</guid>
   <pubDate>Mon, 24 Aug 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/iran_graves_2026.png" medium="image" type="image/png" height="90" width="144"/>
+  <media:content url="https://carwil.net/images/posts/iran_graves_2026.png" medium="image" type="image/png" height="90" width="144"/>
 </item>
 <item>
   <title>The Racial Geography of Political Violence in Bolivia, 1982–2025</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/talks/2026-erip-geog-violence.html</link>
+  <link>https://carwil.net/talks/2026-erip-geog-violence.html</link>
   <description><![CDATA[ 
 
 
@@ -618,14 +630,14 @@
   <category>Bolivia</category>
   <category>research</category>
   <category>racial geography</category>
-  <guid>https://carwilb.github.io/talks/2026-erip-geog-violence.html</guid>
+  <guid>https://carwil.net/talks/2026-erip-geog-violence.html</guid>
   <pubDate>Tue, 28 Jul 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/talks/racial-geog-title-card.png" medium="image" type="image/png" height="81" width="144"/>
+  <media:content url="https://carwil.net/talks/racial-geog-title-card.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 <item>
   <title>Making Open Data into Public Knowledge</title>
   <dc:creator>Carwil Bjork-James</dc:creator>
-  <link>https://carwilb.github.io/talks/2026-wikimania-automating.html</link>
+  <link>https://carwil.net/talks/2026-wikimania-automating.html</link>
   <description><![CDATA[ 
 
 
@@ -647,7 +659,7 @@
 <section id="video-of-presentation" class="level2">
 <h2 class="anchored" data-anchor-id="video-of-presentation">Video of presentation</h2>
 <p>The recorded presentation session is <a href="https://www.youtube.com/watch?v=hvpOFVZhgnE&amp;list=PLfq0CVoHfK80&amp;t=6433s">online here</a>.</p>
-<p><img src="https://carwilb.github.io/talks/Wikimania_2026_long_banner_coloured_drawings.jpg" class="img-fluid"></p>
+<p><img src="https://carwil.net/talks/Wikimania_2026_long_banner_coloured_drawings.jpg" class="img-fluid"></p>
 
 
 </section>
@@ -655,13 +667,13 @@
  ]]></description>
   <category>Wikipedia</category>
   <category>research</category>
-  <guid>https://carwilb.github.io/talks/2026-wikimania-automating.html</guid>
+  <guid>https://carwil.net/talks/2026-wikimania-automating.html</guid>
   <pubDate>Fri, 24 Jul 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/talks/wikimania-2026-cr.png" medium="image" type="image/png" height="70" width="144"/>
+  <media:content url="https://carwil.net/talks/wikimania-2026-cr.png" medium="image" type="image/png" height="70" width="144"/>
 </item>
 <item>
   <title>Where Wikipedia fits in my research life</title>
-  <link>https://carwilb.github.io/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</link>
+  <link>https://carwil.net/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</link>
   <description><![CDATA[ 
 
 
@@ -701,7 +713,7 @@
   <category>academia</category>
   <category>Rabbit Hole documentary</category>
   <category>research</category>
-  <guid>https://carwilb.github.io/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</guid>
+  <guid>https://carwil.net/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</guid>
   <pubDate>Mon, 01 Jun 2026 05:00:00 GMT</pubDate>
 </item>
 <item>
@@ -719,7 +731,7 @@
   <category>AI Failure Modes</category>
   <guid>https://woborders.blog/2026/03/01/gemini-fanfic-iran/</guid>
   <pubDate>Sun, 01 Mar 2026 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/bbc_minab_installation_map.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/posts/bbc_minab_installation_map.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Israel 2025: Some acknowledge “Our Genocide,” while most endorse escalation</title>
@@ -730,7 +742,7 @@
   <category>genocide</category>
   <guid>https://woborders.blog/2025/12/27/israel-2025-video/</guid>
   <pubDate>Sat, 27 Dec 2025 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/btselem_genocide_report.png" medium="image" type="image/png" height="144" width="144"/>
+  <media:content url="https://carwil.net/images/posts/btselem_genocide_report.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 <item>
   <title>On Charles McMillian, outstanding witness in the murder of George Floyd</title>
@@ -740,7 +752,7 @@
   <category>violence</category>
   <guid>https://woborders.blog/2025/07/26/on-charles-mcmillian-outstanding-witness-in-the-murder-of-george-floyd/</guid>
   <pubDate>Sat, 26 Jul 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/charles_mcmillian.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/posts/charles_mcmillian.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>No Kings protests were extraordinary. How exactly?</title>
@@ -750,7 +762,7 @@
   <category>protest</category>
   <guid>https://woborders.blog/2025/06/15/no-kings-protests-were-extraordinary-how-exactly/</guid>
   <pubDate>Sun, 15 Jun 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/no_kings_screenshot_15jun2025.png" medium="image" type="image/png" height="79" width="144"/>
+  <media:content url="https://carwil.net/images/posts/no_kings_screenshot_15jun2025.png" medium="image" type="image/png" height="79" width="144"/>
 </item>
 <item>
   <title>Resistance to Trump reaches its first turning point</title>
@@ -760,7 +772,7 @@
   <category>protest</category>
   <guid>https://woborders.blog/2025/06/13/resistance-to-trump-reaches-its-first-turning-point/</guid>
   <pubDate>Fri, 13 Jun 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/humanite_frontline_11juin2025.png" medium="image" type="image/png" height="111" width="144"/>
+  <media:content url="https://carwil.net/images/posts/humanite_frontline_11juin2025.png" medium="image" type="image/png" height="111" width="144"/>
 </item>
 <item>
   <title>Trump’s authoritarian turn is everyone’s problem</title>
@@ -769,7 +781,7 @@
   <category>politics</category>
   <guid>https://woborders.blog/2025/05/17/trump-authoritarian-everyone/</guid>
   <pubDate>Sat, 17 May 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/peoples_march_washington_18jan2025.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/posts/peoples_march_washington_18jan2025.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Prom for the US tech oligarchy</title>
@@ -779,7 +791,7 @@
   <category>politics</category>
   <guid>https://woborders.blog/2025/02/01/prom-tech-oligarchy/</guid>
   <pubDate>Sat, 01 Feb 2025 06:00:00 GMT</pubDate>
-  <media:content url="https://carwilb.github.io/images/posts/tech_oligarchs_at_inauguration.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://carwil.net/images/posts/tech_oligarchs_at_inauguration.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
