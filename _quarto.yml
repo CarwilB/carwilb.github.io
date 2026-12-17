@@ -16,6 +16,7 @@ project:
   post-render:
     - move-cite-links.py
     - fix-feed-rss.py
+    - add-og-url.py
     
 # The <title> suffix (with an en-dash) comes from website: title:;
 # pagetitle only supplies the page part.
