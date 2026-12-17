@@ -16,7 +16,7 @@ This page analyzes ICE detention during the first months of fiscal year 2026, co
 
 1.  **ICE FY 2026 annual detention statistics**, released February 12, 2026, with data through February 5, 2026. Published at the [ICE Detention Management Division](https://www.ice.gov/detain/detention-management), the spreadsheet covers 220 facilities.
 
-2.  **Deportation Data Project daily population data**, government data obtained by FOIA and [archived](https://deportationdata.org/data/processed/ice.html) by the [Deportation Data Project](https://deportationdata.org/). The dataset covers every ICE detention facility with reported daily counts from October 2022 through March 10, 2026.
+2.  **Deportation Data Project daily population data**, government data obtained by FOIA and [archived](https://deportationdata.org/data/processed/ice.html) by the [Deportation Data Project](https://deportationdata.org/). The dataset covers every ICE detention facility with reported daily counts from October 2022 through August 5, 2026.
 
 Significantly, both of these are government-generated datasets, provided more and less willingly (respectively) by Immigration and Customs Enforcement. Where doing comparisons below, we focus on the October 1, 2025 – February 12, 2026 period covered by the ICE FY 2026 spreadsheet. Where summarizing detention as a whole, and in drawing the sparkline graphs for each facility on the map, we go as far as the DDP allows.
 
@@ -107,7 +107,7 @@ The DDP covers `r nrow(ddp_fy26)` facility codes with at least one detainee duri
 
 ```{r}
 #| label: fig-daily-total
-#| fig-cap: "Total ICE detained population per day (DDP data, Jan 2025 – Mar 2026)"
+#| fig-cap: "Total ICE detained population per day (DDP data, Jan 2025 – Aug 2026)"
 #| fig-height: 4
 fy_breaks <- as.Date(c("2025-01-20", "2025-10-01", "2026-01-01"))
 fy_labels <- data.frame(
