@@ -55,8 +55,11 @@
   grid-template-columns: minmax(0, 1fr) 170px;
 }
 @media (max-width: 767.98px) {
+  /* minmax(0,…): a bare fr track's implicit minimum is the content's
+     min-content, so a wide image would blow the column out instead of
+     scrolling inside the .wide-image strip */
   .feed-item, .feed-item-post, .feed-item-post.feed-item-noimage {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.5rem;
   }
 }

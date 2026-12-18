@@ -1,11 +1,11 @@
 ---
-title: "Tag: opendata"
-tag-name: "opendata"
+title: "Tag: human rights"
+tag-name: "human rights"
 listing:
   - id: tag-listing
     contents: ["../micro/**/*.qmd", "../feed-pulls/*.yml"]
     include:
-      categories: opendata
+      categories: human rights
     type: custom
     template: ../_includes/feed-listing.ejs.md
     sort: "date desc"
@@ -19,4 +19,4 @@ format:
     css: ../_includes/feed.css
 ---
 
-Feed items tagged **opendata**, newest first.
+Feed items tagged **human rights**, newest first.

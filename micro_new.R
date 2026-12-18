@@ -6,7 +6,7 @@
 #
 # Interactive use:
 #   source("micro_new.R")
-#   micro_new("note", "my-comment-slug", tags = c("bolivia", "opendata"))
+#   micro_new("note", "my-comment-slug", tags = c("bolivia", "open data"))
 #   micro_new("quote", "reading-a-rivera", tags = "archives")
 #   # Pull of an external post (e.g. woborders.blog):
 #   micro_new("post", "icj-measures", tags = "icj", kicker = "Carwil without Borders",
@@ -24,7 +24,7 @@
 # archive index refreshed via sync_feed().
 #
 # Terminal use:
-#   Rscript micro_new.R note my-comment-slug bolivia,opendata
+#   Rscript micro_new.R note my-comment-slug bolivia,open data
 
 `%||%` <- function(a, b) if (is.null(a)) b else a
 

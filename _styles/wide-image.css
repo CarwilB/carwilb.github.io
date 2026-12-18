@@ -1,0 +1,58 @@
+/* Wide (panoramic) images in the manner of Wikipedia's {{Wide image}}
+   template, adapted for carwil.net:
+   - Wide screens (>= lg): the strip fills its container — no scroll.
+     On posts, combine with .column-page-right (Quarto then turns
+     main.content into the page grid), so the container is the text
+     column plus the right margin. On feed items and standalone micro
+     pages, the strip is emitted as a direct child of the row grid and
+     spans both columns (body + meta/rail).
+   - Narrow screens: the image shows at its pan width
+     (--wide-image-width, default 1600px) and the strip scrolls. */
+
+.wide-image {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch; /* momentum scrolling on iOS */
+  margin: 1.25rem 0 0.5rem;
+}
+.wide-image img {
+  /* Override Quarto's max-width: 100% cap so the image can run past
+     the container width on narrow screens (and scroll). */
+  max-width: none;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+/* Standalone micro pages: the strip lives inside .micro-main (the text
+   column of the chrome's 2-column grid). Extend it across the grid gap
+   and the rail column so it reads as wide as the feed version. The rail
+   content is short and top-aligned, so lower strips clear it. */
+@media (min-width: 768px) {
+  .micro-main .wide-image {
+    margin-right: calc(-11rem - 2rem);
+  }
+}
+
+/* Feed listing variant: the strip is wrapped in a lightbox anchor */
+.wide-image a.lightbox {
+  display: block;
+  text-decoration: none;
+}
+
+/* Wide screens: fit the (extended) container — no scrollbar */
+@media (min-width: 992px) {
+  .wide-image img { width: 100%; }
+}
+/* Narrow screens: show the image at its pan width and scroll */
+@media (max-width: 991.98px) {
+  .wide-image img { width: var(--wide-image-width, 1600px); }
+}
+
+/* Feed listing items: the strip is a direct child of .feed-item on its
+   own full-width row (text column + meta column), between the item
+   text and the jump/reference links — auto-placed there by grid
+   auto-flow from DOM order (body, meta, strip, tail). Standalone micro
+   pages get NO automatic strip; images go in the body via a plain
+   .wide-image fenced div (no column class — see micro-chrome.lua). */
+.feed-item > .wide-image {
+  grid-column: 1 / -1;
+}

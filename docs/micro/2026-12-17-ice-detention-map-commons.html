@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="dcterms.date" content="2026-12-17">
 
-<title>Tag: opendata – carwil.net</title>
+<title>Nationwide map of ICE detention facilities posted to Wikimedia Commons – carwil.net</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -36,8 +37,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
 <link href="../favicon.ico" rel="icon">
-<script src="../site_libs/quarto-listing/list.min.js"></script>
-<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -79,80 +78,153 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-tag-listing .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
-      
-      searchColumns: [],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-tag-listing'] = new List('listing-tag-listing', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  </script>
 <meta name="google-site-verification" content="oYAivVKE7UFgQ66hZw62En45B3ax7yay-PnLASmXZoM">
 <meta name="fediverse:creator" content="@Carwil@mastodon.online">
 <link rel="me" href="https://mastodon.online/@Carwil">
-
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
+<style>
+/* The feed description exists to give the listing the full
+   feed text; Quarto renders it in the title block as well,
+   which would duplicate the body on the standalone page.
+   The title block itself (title, date, categories — any
+   header material) is kept, with the top bar placed above
+   it by the script below. */
+.quarto-title-block .description { display: none; }
+/* The item title carries the feed accent (raspberry light,
+   terracotta dark) on the standalone page */
+h1.title { color: var(--feed-accent-strong); }
+/* Standalone chrome: horizontal top bar and right-hand rail */
+.micro-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--bs-border-color);
+  padding: 0.5rem 0 0.75rem;
+  margin: 0 0 1.75rem;
+  font-size: 0.95rem;
+}
+.micro-topbar-brand {
+  font-weight: 700;
+  color: var(--bs-body-color);
+  text-decoration: none;
+}
+.micro-topbar-nav {
+  display: flex;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+}
+.micro-topbar-nav a {
+  color: var(--bs-secondary-color);
+  text-decoration: none;
+}
+.micro-topbar-nav a:hover { color: var(--feed-accent-strong); }
+.micro-topbar-nav a.micro-topbar-current {
+  color: var(--feed-accent-strong);
+  font-weight: 700;
+}
+/* Quarto stamps page-columns page-full onto .micro-layout
+   (fullcontent processing), and the bundled page-grid rule
+   body.fullcontent:not(.floating):not(.docked) .page-columns
+   (specificity 0,4,1 — :not() args count) then overrides this
+   element's own 2-column template, throwing the rail into a
+   margin track. !important is the clean way to win. */
+.micro-layout,
+.micro-layout.page-columns.page-full {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 11rem !important;
+  gap: 2rem;
+  align-items: start;
+}
+.micro-meta {
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+}
+.micro-meta a {
+  color: var(--feed-accent-strong);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.micro-meta a:hover { text-decoration: underline; }
+.micro-meta .feed-meta-label { margin-top: 0.75rem; }
+.micro-meta .feed-meta-label:first-child { margin-top: 0; }
+.micro-meta .micro-posted { color: var(--bs-body-color); }
+/* Rail tags: uppercase grey, matching the meta labels, not
+   the bold accent pills the feed uses */
+.micro-meta .feed-tags {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+.micro-meta a.feed-tag {
+  background: none;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--bs-secondary-color);
+}
+.micro-meta a.feed-tag:hover {
+  color: var(--feed-accent-strong);
+  text-decoration: none;
+}
+@media (max-width: 767.98px) {
+  .micro-layout,
+  .micro-layout.page-columns.page-full {
+    /* minmax(0,…) not bare 1fr: a bare fr track's implicit
+       minimum is the content's min-content, so a wide image
+       would blow the column out instead of scrolling. */
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .micro-meta {
+    border-top: 1px solid var(--bs-border-color);
+    padding-top: 0.75rem;
   }
 }
-window.Quarto = {
-  typesetMath
-};
+</style>
+<script>
+// Quarto appends the title block (title, date, categories) to
+// the HTML after the body, where pandoc filters can't get ahead
+// of it — so move the top bar above it in the DOM instead.
+// Quarto's layout machinery also stamps page-columns page-full
+// onto .micro-layout and then manages it as a page grid
+// (rail squeezed into the ~70px margin track); strip those
+// classes so the chrome's own 2-column grid applies.
+document.addEventListener("DOMContentLoaded", function() {
+  var main = document.getElementById("quarto-document-content");
+  var bar = main && main.querySelector(".micro-topbar");
+  if (bar) main.insertBefore(bar, main.firstChild);
+  var lay = main && main.querySelector(".micro-layout");
+  if (lay) lay.classList.remove("page-columns", "page-full");
+});
 </script>
+
 
 <link rel="stylesheet" href="../_styles/site-palette.css">
 <link rel="stylesheet" href="../_styles/icon-links.css">
+<link rel="stylesheet" href="../_styles/wide-image.css">
+<link rel="stylesheet" href="../_includes/thread-nav.css">
 <link rel="stylesheet" href="../_includes/feed.css">
-<link rel="alternate" type="application/rss+xml" title="carwil.net" href="opendata.xml" data-external="1"><meta property="og:url" content="https://carwil.net/tags/opendata.html">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Tag: opendata">
-<meta property="og:description" content="">
+<meta property="og:url" content="https://carwil.net/micro/2026-12-17-ice-detention-map-commons.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nationwide map of ICE detention facilities posted to Wikimedia Commons">
+<meta property="og:image" content="https://carwil.net/posts/wiki-ice-coverage/coverage_map_screenshot.png">
 <meta property="og:site_name" content="carwil.net">
-<meta name="twitter:title" content="Tag: opendata">
-<meta name="twitter:description" content="">
-<meta name="twitter:card" content="summary">
+<meta property="og:image:alt" content="">
+<meta property="og:image:height" content="608">
+<meta property="og:image:width" content="1026">
+<meta name="twitter:title" content="Nationwide map of ICE detention facilities posted to Wikimedia Commons">
+<meta name="twitter:image" content="https://carwil.net/posts/wiki-ice-coverage/coverage_map_screenshot.png">
+<meta name="twitter:image:alt" content="">
+<meta name="twitter:image-height" content="608">
+<meta name="twitter:image-width" content="1026">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -331,14 +403,27 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Tag: opendata</h1>
-</div>
+<h1 class="title">Nationwide map of ICE detention facilities posted to Wikimedia Commons</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">ICE</div>
+    <div class="quarto-category">immigration</div>
+    <div class="quarto-category">Wikipedia</div>
+    <div class="quarto-category">Visualizations</div>
+    <div class="quarto-category">human rights</div>
+  </div>
+  </div>
 
 
 
 <div class="quarto-title-meta">
 
     
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 17, 2026</p>
+    </div>
+  </div>
   
     
   </div>
@@ -348,19 +433,69 @@ window.Quarto = {
 </header>
 
 
-<p>Feed items tagged <strong>opendata</strong>, newest first.</p>
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+<nav class="micro-topbar-nav">
+<a class="micro-topbar-current" href="../feed.html">Feed</a>
+<a href="../index.html#posts">Posts</a>
+<a href="../index.html#teaching-notes">Teaching Notes</a>
+<a href="../talks.html">Talks</a>
+<a href="../pubs.html">Publications</a>
+</nav>
+</header>
+<div class="micro-layout">
+<div class="micro-main">
+<p><span class="lead-accent">Mapping the immigration detention landscape across the past four presidents</span>, one sees almost as much continuity as change. <br><br> When those future Americans look, imagining they were always against this… we’ll have to ask how that opposition showed under Obama and Biden as well as Trump. <br><br> The pullback in immigration enforcement under Biden didn’t really happen until the pandemic, and the most troubling facilities stayed open amid continued patterns of neglect and abuse. The Trump II boom is real and ongoing.</p>
+<p>I’ve made these maps as part of a larger data project analyzing ICE detention, and supporting open knowledge about them. These maps will appear on Wikipedia articles like <a href="https://en.wikipedia.org/wiki/List_of_immigrant_detention_sites_in_the_United_States">List of immigrant detention sites in the United States</a>.</p>
+<section id="obama" class="level3">
+<h3 class="anchored" data-anchor-id="obama">Obama</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="../images/map_ice_detention_facilities_fy10-16.png" class="img-fluid" alt="Nationwide map of 208 ICE detention facilities in fiscal years 2010 through 2016, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+</section>
+<section id="trump-i" class="level3">
+<h3 class="anchored" data-anchor-id="trump-i">Trump I</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="../images/map_ice_detention_facilities_fy17-20.png" class="img-fluid" alt="Nationwide map of 247 ICE detention facilities in fiscal years 2017 through 2020, with no fiscal 2018 data published, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+</section>
+<section id="biden" class="level3">
+<h3 class="anchored" data-anchor-id="biden">Biden</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="../images/map_ice_detention_facilities_fy21-24.png" class="img-fluid" alt="Nationwide map of 173 ICE detention facilities in fiscal years 2021 through 2024, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+</section>
+<section id="trump-ii" class="level3">
+<h3 class="anchored" data-anchor-id="trump-ii">Trump II</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="../images/map_ice_detention_facilities_fy25-26.png" class="img-fluid" alt="Nationwide map of 244 ICE detention facilities in fiscal years 2025 and 2026, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
 
 
-
-
-<div class="quarto-listing quarto-listing-container-custom" id="listing-tag-listing">
-
-<div class="feed-items">
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
 
 </div>
-<div class="feed-empty d-none">No items match this filter.</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+<div class="feed-bloglink">
+<a class="feed-bloglink-thumb" href="../posts/wiki-ice-coverage/index.html"><img src="../posts/wiki-ice-coverage/coverage_map_screenshot.png" alt="" loading="lazy"></a>
+<div class="feed-bloglink-main">
+<div class="feed-kicker">Carwil.net</div>
+<div class="feed-bloglink-title"><a href="../posts/wiki-ice-coverage/index.html">ICE detention facilities in red on Wikipedia</a></div>
+<div class="feed-bloglink-dek">Mapping Wikipedia articles on immigration detention and how you can help complete the picture</div>
+</div></div>
+</section>
+</div>
+<div class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">17 Dec 2026</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/ice.html">ICE</a><a class="feed-tag micro-tag" href="../tags/immigration.html">immigration</a><a class="feed-tag micro-tag" href="../tags/wikipedia.html">Wikipedia</a><a class="feed-tag micro-tag" href="../tags/visualizations.html">Visualizations</a><a class="feed-tag micro-tag" href="../tags/human-rights.html">human rights</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-12.html">December 2026</a>
+</div>
+</div>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

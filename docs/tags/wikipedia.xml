@@ -10,7 +10,81 @@
 <atom:link href="https://carwil.net/tags/wikipedia.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Fri, 24 Jul 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Nationwide map of ICE detention facilities posted to Wikimedia Commons</title>
+  <link>https://carwil.net/months/2026-12.html#feed-2026-12-17-ice-detention-map-commons</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout">
+<div class="micro-main">
+<p><span class="lead-accent">Mapping the immigration detention landscape across the past four presidents</span>, one sees almost as much continuity as change. <br><br> When those future Americans look, imagining they were always against this… we’ll have to ask how that opposition showed under Obama and Biden as well as Trump. <br><br> The pullback in immigration enforcement under Biden didn’t really happen until the pandemic, and the most troubling facilities stayed open amid continued patterns of neglect and abuse. The Trump II boom is real and ongoing.</p>
+<p>I’ve made these maps as part of a larger data project analyzing ICE detention, and supporting open knowledge about them. These maps will appear on Wikipedia articles like <a href="https://en.wikipedia.org/wiki/List_of_immigrant_detention_sites_in_the_United_States">List of immigrant detention sites in the United States</a>.</p>
+<section id="obama" class="level3">
+<h3 class="anchored" data-anchor-id="obama">Obama</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="https://carwil.net/images/map_ice_detention_facilities_fy10-16.png" class="img-fluid" alt="Nationwide map of 208 ICE detention facilities in fiscal years 2010 through 2016, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+</section>
+<section id="trump-i" class="level3">
+<h3 class="anchored" data-anchor-id="trump-i">Trump I</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="https://carwil.net/images/map_ice_detention_facilities_fy17-20.png" class="img-fluid" alt="Nationwide map of 247 ICE detention facilities in fiscal years 2017 through 2020, with no fiscal 2018 data published, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+</section>
+<section id="biden" class="level3">
+<h3 class="anchored" data-anchor-id="biden">Biden</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="https://carwil.net/images/map_ice_detention_facilities_fy21-24.png" class="img-fluid" alt="Nationwide map of 173 ICE detention facilities in fiscal years 2021 through 2024, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+</section>
+<section id="trump-ii" class="level3">
+<h3 class="anchored" data-anchor-id="trump-ii">Trump II</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="https://carwil.net/images/map_ice_detention_facilities_fy25-26.png" class="img-fluid" alt="Nationwide map of 244 ICE detention facilities in fiscal years 2025 and 2026, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+<div class="feed-bloglink">
+<a class="feed-bloglink-thumb" href="../posts/wiki-ice-coverage/index.html"><img src="https://carwil.net/posts/wiki-ice-coverage/coverage_map_screenshot.png" alt="" loading="lazy"></a>
+<div class="feed-bloglink-main">
+<div class="feed-kicker">Carwil.net</div>
+<div class="feed-bloglink-title"><a href="../posts/wiki-ice-coverage/index.html">ICE detention facilities in red on Wikipedia</a></div>
+<div class="feed-bloglink-dek">Mapping Wikipedia articles on immigration detention and how you can help complete the picture</div>
+</div></div>
+</section>
+</div>
+<div class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">17 Dec 2026</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/ice.html">ICE</a><a class="feed-tag micro-tag" href="../tags/immigration.html">immigration</a><a class="feed-tag micro-tag" href="../tags/wikipedia.html">Wikipedia</a><a class="feed-tag micro-tag" href="../tags/visualizations.html">Visualizations</a><a class="feed-tag micro-tag" href="../tags/human-rights.html">human rights</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-12.html">December 2026</a>
+</div>
+</div>
+
+ ]]></description>
+  <category>ICE</category>
+  <category>immigration</category>
+  <category>Wikipedia</category>
+  <category>Visualizations</category>
+  <category>human rights</category>
+  <guid>https://carwil.net/months/2026-12.html#feed-2026-12-17-ice-detention-map-commons</guid>
+  <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Making Open Data into Public Knowledge</title>
   <dc:creator>Carwil Bjork-James</dc:creator>

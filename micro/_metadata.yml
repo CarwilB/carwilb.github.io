@@ -56,9 +56,16 @@ format:
             color: var(--feed-accent-strong);
             font-weight: 700;
           }
-          .micro-layout {
+          /* Quarto stamps page-columns page-full onto .micro-layout
+             (fullcontent processing), and the bundled page-grid rule
+             body.fullcontent:not(.floating):not(.docked) .page-columns
+             (specificity 0,4,1 — :not() args count) then overrides this
+             element's own 2-column template, throwing the rail into a
+             margin track. !important is the clean way to win. */
+          .micro-layout,
+          .micro-layout.page-columns.page-full {
             display: grid;
-            grid-template-columns: minmax(0, 1fr) 11rem;
+            grid-template-columns: minmax(0, 1fr) 11rem !important;
             gap: 2rem;
             align-items: start;
           }
@@ -101,7 +108,13 @@ format:
             text-decoration: none;
           }
           @media (max-width: 767.98px) {
-            .micro-layout { grid-template-columns: 1fr; }
+            .micro-layout,
+            .micro-layout.page-columns.page-full {
+              /* minmax(0,…) not bare 1fr: a bare fr track's implicit
+                 minimum is the content's min-content, so a wide image
+                 would blow the column out instead of scrolling. */
+              grid-template-columns: minmax(0, 1fr) !important;
+            }
             .micro-meta {
               border-top: 1px solid var(--bs-border-color);
               padding-top: 0.75rem;
@@ -112,9 +125,15 @@ format:
           // Quarto appends the title block (title, date, categories) to
           // the HTML after the body, where pandoc filters can't get ahead
           // of it — so move the top bar above it in the DOM instead.
+          // Quarto's layout machinery also stamps page-columns page-full
+          // onto .micro-layout and then manages it as a page grid
+          // (rail squeezed into the ~70px margin track); strip those
+          // classes so the chrome's own 2-column grid applies.
           document.addEventListener("DOMContentLoaded", function() {
             var main = document.getElementById("quarto-document-content");
             var bar = main && main.querySelector(".micro-topbar");
             if (bar) main.insertBefore(bar, main.firstChild);
+            var lay = main && main.querySelector(".micro-layout");
+            if (lay) lay.classList.remove("page-columns", "page-full");
           });
           </script>

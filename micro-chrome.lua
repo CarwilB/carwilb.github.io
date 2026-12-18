@@ -78,8 +78,11 @@ function Pandoc(doc)
   if page_title == "" then page_title = format_date(date) end
   doc.meta.pagetitle = page_title
 
+  -- The rail is a DIV, not an <aside>: Quarto's margin-note CSS places
+  -- every aside:not(.footnotes):not(.sidebar) into the page's margin
+  -- track with !important, which wrecks the micro layout.
   local parts = {
-    '<aside class="micro-meta">',
+    '<div class="micro-meta">',
     '<div class="feed-meta-label">Posted</div>',
     '<div class="micro-posted">' .. posted .. "</div>",
   }
@@ -98,7 +101,7 @@ function Pandoc(doc)
   parts[#parts + 1] = '<a href="/feed.html">The whole feed</a>'
   parts[#parts + 1] = '<a href="/months/' .. ym .. '.html">' ..
     MONTHS[tonumber(ym:sub(6, 7))] .. " " .. ym:sub(1, 4) .. "</a>"
-  parts[#parts + 1] = "</aside>"
+  parts[#parts + 1] = "</div>"
   local aside = table.concat(parts, "\n")
 
   -- Quote items keep the quotation in front matter (the feed reads it
@@ -161,6 +164,11 @@ function Pandoc(doc)
       pandoc.RawBlock("html", table.concat(card, "\n"))
   end
 
+  -- wide-image front matter is NOT rendered on the standalone page:
+  -- the strip belongs to the feed listing only. Include images in the
+  -- body with a plain `::: {.wide-image}` fenced div (no column class:
+  -- Quarto's layout post-processor would add page-columns to main and
+  -- break this chrome grid).
   local main = pandoc.Div(doc.blocks, pandoc.Attr("", { "micro-main" }, {}))
   doc.blocks = {
     pandoc.RawBlock("html", TOPBAR),

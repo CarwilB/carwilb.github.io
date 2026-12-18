@@ -3,7 +3,7 @@ title: "Unreported Detention: ICE Facilities in FY 2026"
 subtitle: "An analysis of ICE detention statistics not included in the February 2026 annual detention report"
 description: "Comparing the Deportation Data Project's daily detention counts with ICE's published FY 2026 annual statistics to identify unreported facilities and track population changes"
 author: "Carwil Bjork-James"
-date: last-modified
+date: "2026-09-04"
 execute:
   echo: false
   warning: false

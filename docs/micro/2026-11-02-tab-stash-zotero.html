@@ -124,9 +124,16 @@ h1.title { color: var(--feed-accent-strong); }
   color: var(--feed-accent-strong);
   font-weight: 700;
 }
-.micro-layout {
+/* Quarto stamps page-columns page-full onto .micro-layout
+   (fullcontent processing), and the bundled page-grid rule
+   body.fullcontent:not(.floating):not(.docked) .page-columns
+   (specificity 0,4,1 — :not() args count) then overrides this
+   element's own 2-column template, throwing the rail into a
+   margin track. !important is the clean way to win. */
+.micro-layout,
+.micro-layout.page-columns.page-full {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 11rem;
+  grid-template-columns: minmax(0, 1fr) 11rem !important;
   gap: 2rem;
   align-items: start;
 }
@@ -169,7 +176,13 @@ h1.title { color: var(--feed-accent-strong); }
   text-decoration: none;
 }
 @media (max-width: 767.98px) {
-  .micro-layout { grid-template-columns: 1fr; }
+  .micro-layout,
+  .micro-layout.page-columns.page-full {
+    /* minmax(0,…) not bare 1fr: a bare fr track's implicit
+       minimum is the content's min-content, so a wide image
+       would blow the column out instead of scrolling. */
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
   .micro-meta {
     border-top: 1px solid var(--bs-border-color);
     padding-top: 0.75rem;
@@ -180,16 +193,23 @@ h1.title { color: var(--feed-accent-strong); }
 // Quarto appends the title block (title, date, categories) to
 // the HTML after the body, where pandoc filters can't get ahead
 // of it — so move the top bar above it in the DOM instead.
+// Quarto's layout machinery also stamps page-columns page-full
+// onto .micro-layout and then manages it as a page grid
+// (rail squeezed into the ~70px margin track); strip those
+// classes so the chrome's own 2-column grid applies.
 document.addEventListener("DOMContentLoaded", function() {
   var main = document.getElementById("quarto-document-content");
   var bar = main && main.querySelector(".micro-topbar");
   if (bar) main.insertBefore(bar, main.firstChild);
+  var lay = main && main.querySelector(".micro-layout");
+  if (lay) lay.classList.remove("page-columns", "page-full");
 });
 </script>
 
 
 <link rel="stylesheet" href="../_styles/site-palette.css">
 <link rel="stylesheet" href="../_styles/icon-links.css">
+<link rel="stylesheet" href="../_styles/wide-image.css">
 <link rel="stylesheet" href="../_includes/thread-nav.css">
 <link rel="stylesheet" href="../_includes/feed.css">
 <meta property="og:url" content="https://carwil.net/micro/2026-11-02-tab-stash-zotero.html">
@@ -381,7 +401,7 @@ document.addEventListener("DOMContentLoaded", function() {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content page-columns page-full" id="quarto-document-content">
+<main class="content" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -427,7 +447,7 @@ document.addEventListener("DOMContentLoaded", function() {
 <a href="../pubs.html">Publications</a>
 </nav>
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.</p>
 <div class="feed-image-pair">
@@ -440,7 +460,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">2 Nov 2026, 11:13 am</div>
 <div class="feed-meta-label">Tags</div>
@@ -448,7 +468,7 @@ document.addEventListener("DOMContentLoaded", function() {
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-11.html">November 2026</a>
-</aside>
+</div>
 </div>
 
 </main> <!-- /main -->

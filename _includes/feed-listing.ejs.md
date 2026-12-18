@@ -87,7 +87,12 @@ for (const item of items) {
     ? parseInt(dateMatch[3], 10) + " " +
       MONTHS[parseInt(dateMatch[2], 10) - 1].slice(0, 3) + " " + dateMatch[1]
     : String(item.date || "");
-  const href = item.url || item.path || "#";
+  // A .qmd path means the listing gave no rendered url — link the
+  // rendered page instead of the source file.
+  const rawHref = item.url || item.path || "#";
+  const href = /\.qmd$/.test(String(rawHref))
+    ? String(rawHref).replace(/\.qmd$/, ".html")
+    : rawHref;
   const itemId = itemAnchor(item);
   const ym = dateMatch ? dateMatch[1] + "-" + dateMatch[2] : "";
   if (monthFilter && ym !== monthFilter) continue;
@@ -132,14 +137,16 @@ for (const item of items) {
   feedLastMonth = monthLabel;
 %>
 <% if (type === "post") { %>
-<div class="feed-item feed-item-post<% if (!item.image) { %> feed-item-noimage<% } %>" id="<%= itemId %>" data-feed-type="post" data-tags="<%= tagAttr %>" <%= metadataAttrs(item) %>>
-<% if (item.image) { %>
+<% // wide-image front matter: a borderless, horizontally scrolling
+   // panoramic strip (like Wikipedia's Wide image template) replaces
+   // the small cover thumbnail. %>
+<div class="feed-item feed-item-post<% if (!item.image || item["wide-image"]) { %> feed-item-noimage<% } %>" id="<%= itemId %>" data-feed-type="post" data-tags="<%= tagAttr %>" <%= metadataAttrs(item) %>>
+<% if (item.image && !item["wide-image"]) { %>
 <div class="feed-post-image"><a href="<%- href %>"><img src="<%- item.image %>"<% if (item["image-alt"]) { %> alt="<%= item["image-alt"] %>"<% } %> loading="lazy"></a></div>
 <% } %>
 <div class="feed-item-main">
 <div class="feed-kicker"><%= item.kicker || "Longer post" %></div>
 <h2 class="feed-post-title"><a href="<%- href %>"><%= item.title %></a></h2>
-```
 <%= item.description || "" %>
 ```{=html}
 <div class="feed-actions"><a href="<%- href %>">Read →</a><% if (item.subscribe) { %> <a href="<%- item.subscribe %>">Subscribe</a><% } %></div>
@@ -168,6 +175,13 @@ for (const item of items) {
 </div>
 <% } %>
 </div>
+<% // wide-image front matter: borderless panoramic strip on its own
+   // full-width row, after the post summary and meta. %>
+<% if (item["wide-image"]) { %>
+<div class="wide-image" style="--wide-image-width: <%= item["wide-image-width"] || 1600 %>px">
+<a class="lightbox" href="<%- item["wide-image"] %>" data-gallery="<%= itemId %>"<% if (item["wide-image-alt"]) { %> data-glightbox="title: <%= String(item["wide-image-alt"]).replace(/[;:]/g, " ") %>"<% } %>><img src="<%- item["wide-image"] %>"<% if (item["wide-image-alt"]) { %> alt="<%= item["wide-image-alt"] %>"<% } %> loading="lazy"></a>
+</div>
+<% } %>
 </div>
 <% } else { %>
 <div class="feed-item feed-item-<%= type %>" id="<%= itemId %>" data-feed-type="<%= type %>" data-tags="<%= tagAttr %>" <%= metadataAttrs(item) %>>
@@ -198,6 +212,9 @@ for (const item of items) {
 <a class="lightbox" href="<%- item.image2 %>" data-gallery="<%= itemId %>"<% if (item["image2-alt"]) { %> data-glightbox="title: <%= String(item["image2-alt"]).replace(/[;:]/g, " ") %>"<% } %>><img src="<%- item.image2 %>"<% if (item["image2-alt"]) { %> alt="<%= item["image2-alt"] %>"<% } %> loading="lazy"></a>
 </div>
 <% } %>
+<% if (!item["wide-image"]) { %><% if (showContinue) { %>
+<p class="feed-continue"><a href="<%- href %>">Continue reading →</a></p>
+<% } %>
 <% if (item["blog-url"]) { %>
 <div class="feed-bloglink">
 <% if (item["blog-image"]) { %><a class="feed-bloglink-thumb" href="<%- item["blog-url"] %>"><img src="<%- item["blog-image"] %>" alt="" loading="lazy"></a><% } %>
@@ -207,10 +224,7 @@ for (const item of items) {
 <% if (item["blog-dek"]) { %><div class="feed-bloglink-dek"><%= item["blog-dek"] %></div><% } %>
 </div>
 </div>
-<% } %>
-<% if (showContinue) { %>
-<p class="feed-continue"><a href="<%- href %>">Continue reading →</a></p>
-<% } %>
+<% } %><% } %>
 </div>
 <div class="feed-item-meta">
 <div class="feed-meta-label">Posted</div>
@@ -236,6 +250,29 @@ for (const item of items) {
 </div>
 <% } %>
 </div>
+<% // wide-image front matter: borderless panoramic strip on its own
+   // full-width row (text column + meta column), between the text and
+   // the jump/reference links. %>
+<% if (item["wide-image"]) { %>
+<div class="wide-image" style="--wide-image-width: <%= item["wide-image-width"] || 1600 %>px">
+<a class="lightbox" href="<%- item["wide-image"] %>" data-gallery="<%= itemId %>"<% if (item["wide-image-alt"]) { %> data-glightbox="title: <%= String(item["wide-image-alt"]).replace(/[;:]/g, " ") %>"<% } %>><img src="<%- item["wide-image"] %>"<% if (item["wide-image-alt"]) { %> alt="<%= item["wide-image-alt"] %>"<% } %> loading="lazy"></a>
+</div>
+<div class="feed-item-tail">
+<% if (showContinue) { %>
+<p class="feed-continue"><a href="<%- href %>">Continue reading →</a></p>
+<% } %>
+<% if (item["blog-url"]) { %>
+<div class="feed-bloglink">
+<% if (item["blog-image"]) { %><a class="feed-bloglink-thumb" href="<%- item["blog-url"] %>"><img src="<%- item["blog-image"] %>" alt="" loading="lazy"></a><% } %>
+<div class="feed-bloglink-main">
+<div class="feed-kicker"><%= item["blog-kicker"] || "Carwil without Borders" %></div>
+<div class="feed-bloglink-title"><a href="<%- item["blog-url"] %>"><%= item["blog-title"] %></a></div>
+<% if (item["blog-dek"]) { %><div class="feed-bloglink-dek"><%= item["blog-dek"] %></div><% } %>
+</div>
+</div>
+<% } %>
+</div>
+<% } %>
 </div>
 <% } %>
 <% } %>

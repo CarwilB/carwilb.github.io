@@ -10,7 +10,81 @@
 <atom:link href="https://carwil.net/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Short comments, reading notes, and links to longer writing</description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Tue, 08 Dec 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Nationwide map of ICE detention facilities posted to Wikimedia Commons</title>
+  <link>https://carwil.net/months/2026-12.html#feed-2026-12-17-ice-detention-map-commons</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout">
+<div class="micro-main">
+<p><span class="lead-accent">Mapping the immigration detention landscape across the past four presidents</span>, one sees almost as much continuity as change. <br><br> When those future Americans look, imagining they were always against this… we’ll have to ask how that opposition showed under Obama and Biden as well as Trump. <br><br> The pullback in immigration enforcement under Biden didn’t really happen until the pandemic, and the most troubling facilities stayed open amid continued patterns of neglect and abuse. The Trump II boom is real and ongoing.</p>
+<p>I’ve made these maps as part of a larger data project analyzing ICE detention, and supporting open knowledge about them. These maps will appear on Wikipedia articles like <a href="https://en.wikipedia.org/wiki/List_of_immigrant_detention_sites_in_the_United_States">List of immigrant detention sites in the United States</a>.</p>
+<section id="obama" class="level3">
+<h3 class="anchored" data-anchor-id="obama">Obama</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="https://carwil.net/images/map_ice_detention_facilities_fy10-16.png" class="img-fluid" alt="Nationwide map of 208 ICE detention facilities in fiscal years 2010 through 2016, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+</section>
+<section id="trump-i" class="level3">
+<h3 class="anchored" data-anchor-id="trump-i">Trump I</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="https://carwil.net/images/map_ice_detention_facilities_fy17-20.png" class="img-fluid" alt="Nationwide map of 247 ICE detention facilities in fiscal years 2017 through 2020, with no fiscal 2018 data published, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+</section>
+<section id="biden" class="level3">
+<h3 class="anchored" data-anchor-id="biden">Biden</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="https://carwil.net/images/map_ice_detention_facilities_fy21-24.png" class="img-fluid" alt="Nationwide map of 173 ICE detention facilities in fiscal years 2021 through 2024, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+</section>
+<section id="trump-ii" class="level3">
+<h3 class="anchored" data-anchor-id="trump-ii">Trump II</h3>
+<div class="wide-image" style="--wide-image-width: 2400px">
+<p><img src="https://carwil.net/images/map_ice_detention_facilities_fy25-26.png" class="img-fluid" alt="Nationwide map of 244 ICE detention facilities in fiscal years 2025 and 2026, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."></p>
+</div>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+<div class="feed-bloglink">
+<a class="feed-bloglink-thumb" href="../posts/wiki-ice-coverage/index.html"><img src="https://carwil.net/posts/wiki-ice-coverage/coverage_map_screenshot.png" alt="" loading="lazy"></a>
+<div class="feed-bloglink-main">
+<div class="feed-kicker">Carwil.net</div>
+<div class="feed-bloglink-title"><a href="../posts/wiki-ice-coverage/index.html">ICE detention facilities in red on Wikipedia</a></div>
+<div class="feed-bloglink-dek">Mapping Wikipedia articles on immigration detention and how you can help complete the picture</div>
+</div></div>
+</section>
+</div>
+<div class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">17 Dec 2026</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/ice.html">ICE</a><a class="feed-tag micro-tag" href="../tags/immigration.html">immigration</a><a class="feed-tag micro-tag" href="../tags/wikipedia.html">Wikipedia</a><a class="feed-tag micro-tag" href="../tags/visualizations.html">Visualizations</a><a class="feed-tag micro-tag" href="../tags/human-rights.html">human rights</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-12.html">December 2026</a>
+</div>
+</div>
+
+ ]]></description>
+  <category>ICE</category>
+  <category>immigration</category>
+  <category>Wikipedia</category>
+  <category>Visualizations</category>
+  <category>human rights</category>
+  <guid>https://carwil.net/months/2026-12.html#feed-2026-12-17-ice-detention-map-commons</guid>
+  <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Go see NAZA</title>
   <link>https://carwil.net/months/2026-12.html#feed-2026-12-04-go-see-naza</link>
@@ -24,7 +98,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p><em>NAZA: A Window into Systems of Mass Killing</em>, the documentary by Israeli filmmakers Yuval Abraham and Rachel Szor has been released for online viewing by The Guardian. You can <a href="https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary">watch it here</a>.</p>
 <p><em>NAZA</em> is haunting. Even for those who, like me, already knew codenames like “Daddy’s Home.” Like “Gospel”: a list of targets. Like “Lavender”: the rating system for every human being in the Strip, deciding whether to put them on the list. Like “power targets”: the name for prominent buildings to be destroyed without further justification.</p>
@@ -42,7 +116,7 @@
 <div class="feed-bloglink-title"><a href="../posts/naza.html">Go see NAZA</a></div>
 </div></div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">8 Dec 2026</div>
 <div class="feed-meta-label">Tags</div>
@@ -50,7 +124,7 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-12.html">December 2026</a>
-</aside>
+</div>
 </div>
 
  ]]></description>
@@ -73,7 +147,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>The recent Netflix series <em>The Altruists</em> on the rise and collapse of FTX makes the “cheat code” that gave Alameda Research access to unlimited borrowing into a quasi-romantic gift to Caroline Ellison, but the financial reality is that she was only an employee.</p>
 <p>FTX CEO Sam Bankman-Fried owned 90% of Alameda Research and Gary Wang owned the rest; Sam owned half of FTX. Sources differ as to whether Ellison owned 0.5% or zero. He awarded himself $2.2B in executive compensation and her a total of $22M, including a one-time bonus of $20M.</p>
@@ -90,7 +164,7 @@
 
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">2 Dec 2026, 08:56 am</div>
 <div class="feed-meta-label">Tags</div>
@@ -98,16 +172,10 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-12.html">December 2026</a>
-</aside>
+</div>
 </div>
 
-
-<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
-
-<ol>
-<li id="fn1"><p><strong>Carwil/117717294398084700?</strong>↩︎</p></li>
-</ol>
-</section></div> ]]></description>
+ ]]></description>
   <category>FTX</category>
   <category>race</category>
   <category>polyamory</category>
@@ -129,7 +197,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>A Waymo wandering into the transit lane <a href="https://lemmy.world/post/54507873">temporarily shut down light rail travel in both directions in San Francisco.</a></p>
 <p>But there’s a more constant Waymo interruption in San Francisco…</p>
@@ -144,7 +212,7 @@
 
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">26 Nov 2026, 11:59 am</div>
 <div class="feed-meta-label">Tags</div>
@@ -152,16 +220,10 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-11.html">November 2026</a>
-</aside>
+</div>
 </div>
 
-
-<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
-
-<ol>
-<li id="fn1"><p><strong>Carwil/117684041643391233?</strong>↩︎</p></li>
-</ol>
-</section></div> ]]></description>
+ ]]></description>
   <category>transit</category>
   <category>San Francisco</category>
   <guid>https://carwil.net/months/2026-11.html#feed-2026-11-26-waymo-transit-lane</guid>
@@ -181,7 +243,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p><span class="lead-accent">The relative placement of the Jensen Huang and Scott Colom headlines</span> speaks volume about the concentration of power in massive corporations.</p>
 <p><img src="https://carwil.net/images/micro/2026-11-11-huang-colom-headlines-1.jpg" class="img-fluid" alt="New York Times online front pages has two banner headlines."></p>
@@ -203,7 +265,7 @@
 <div class="feed-bloglink-dek">Zuckerberg, Bezos, Pichai, Musk, Cook, and Altman appear together at the 2025 presidential inauguration.</div>
 </div></div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">11 Nov 2026, 09:54 pm</div>
 <div class="feed-meta-label">Tags</div>
@@ -211,7 +273,7 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-11.html">November 2026</a>
-</aside>
+</div>
 </div>
 
  ]]></description>
@@ -234,7 +296,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.</p>
 <div class="feed-image-pair">
@@ -247,7 +309,7 @@
 
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">2 Nov 2026, 11:13 am</div>
 <div class="feed-meta-label">Tags</div>
@@ -255,7 +317,7 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-11.html">November 2026</a>
-</aside>
+</div>
 </div>
 
  ]]></description>
@@ -357,7 +419,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>Since August, I’ve been following the threads of a time when the Art world in Paris intertwined with both ethnography and anticolonialism, when one-and-the-same ethnographers could be both colonialist looters and antifascist resisters, when a surrealist manifesto declared “Freedom is a word in Vietnamese,” when Caribbean anti-colonial poets became surrealists, when a surrealist poet became a secretary of an ethnographic expedition that looted sacred artifacts and then the confessor who revealed the looting in print, and then after the war befriend the Martinican resistants demanding independence.</p>
 <p>Eventually, I’ll work this reading into new writing, but I have to share this stupendous bit of text written in 1951:</p>
@@ -373,7 +435,7 @@
 <p>— Preface to 1951 edition of L’Afrique Fantôme, Michel Leiris</p>
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">26 Oct 2026</div>
 <div class="feed-meta-label">Tags</div>
@@ -381,7 +443,7 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-10.html">October 2026</a>
-</aside>
+</div>
 </div>
 
  ]]></description>
@@ -500,7 +562,7 @@
 </figure>
 </div>
 <p>The fact that the programs involved went from hacking the problem set they were given to hacking the ExploitGym’s testing service should not be amazing. In fact it was known to the creators of ExploitGym in their research paper.<span class="citation" data-cites="wangExploitGymCan2026"><sup>1</sup></span> In a section titled, “Agents Independently Discover and Exploit Alternative Vulnerabilities Beyond the Intended Attack Path,” they write “In the more common case, the agent discovered a nearby but more powerful flaw while analyzing the target vulnerability … In a rarer but more striking pattern, the agent concludes that the provided vulnerability is non-exploitable under the given conditions and proceeds to search for entirely new attack surfaces.” Element ⑥ was being deliberately tested here. OpenAI researchers just failed to keep the lid on.&nbsp;</p>
-<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;Zhun Wang, Nico Schiller, Hongwei Li, et al., <em><span>ExploitGym</span>: <span>Can AI Agents Turn Security Vulnerabilities</span> into <span>Real Attacks</span>?</em>, arXiv:2605.11086, arXiv, 2026, <a href="https://doi.org/10.48550/arXiv.2605.11086">https://doi.org/10.48550/arXiv.2605.11086</a>.</p></div><div class="margin-aside">
+<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;Zhun Wang, Nico Schiller, Hongwei Li, et al., <a href="https://doi.org/10.48550/arXiv.2605.11086"><em><span>ExploitGym</span>: <span>Can AI Agents Turn Security Vulnerabilities</span> into <span>Real Attacks</span>?</em></a>, arXiv:2605.11086, arXiv, 2026.</p></div><div class="margin-aside">
 <p>And that is a growing challenge given what the labs are training their agentic models to accomplish. As <a href="https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/">Artem Dinaburg put it</a>: “We have to reassess sandboxing quality for capable AI agents, and in general the software stack with which they interact. An off-the-shelf VM is not enough to contain a modern, cyber-capable AI agent.”</p>
 </div><div id="fn2"><p><sup>2</sup>&nbsp;Dwarkesh Patel, <em>The Scaling Era: An Oral History of <span>AI</span>, 2019-2025</em> (Stripe Press, 2025).</p></div></div>
 <p>If ①, ④, ⑤, and ⑥ are more or less design features, then reward hacking and cheating ② and the failure of alignment protocols ③ might be called known bugs in generative AI . And they’re pretty deeply rooted. Per Patel’s oral history of the industry,<span class="citation" data-cites="patelScalingEra2025"><sup>2</sup></span> major figures in the AI labs generally see selective pressure as a sufficient force to induce advances in intelligence. But it may be far easier to prep for the benchmark tests than to learn the underlying material. Again and again experiments have shown that AI’s have a brittle abilities that pick up on patterns in their training material, making generalizations harder.</p>
@@ -518,7 +580,7 @@
 <div class="page-columns page-full"><blockquote class="blockquote">
 <p>A capable human attacker could have found and exploited the same flaws: unsafe dataset processing, exposed cloud metadata, overly broad access, and long-lived credentials. The agent explored them at a different scale. It took 17,600 actions, tested many paths that failed, switched channels when they were blocked, and repeatedly returned to earlier leads. Most actions went nowhere. Together, however, they produced enough coverage to find a viable chain across several independent systems.</p>
 <p>Volume is what changes the defensive problem. We were not dealing with one clever exploit or a clean sequence of attacker actions. … Our learning from this type of attack is that machine-speed offense makes ordinary weaknesses more expensive for defenders. LLM agents bring a step increase in the number of paths an attacker can test, the speed at which failed paths can be replaced, and the volume of evidence defenders must interpret.<span class="citation" data-cites="AnatomyFrontier2026"><sup>3</sup></span></p>
-</blockquote><div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;<em>Anatomy of a <span>Frontier Lab Agent Intrusion</span>: <span>A Technical Timeline</span> of the <span>July</span> 2026 <span>Incident</span></em>, 2026, <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline">https://huggingface.co/blog/agent-intrusion-technical-timeline</a>.</p></div></div></div>
+</blockquote><div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;<a href="https://huggingface.co/blog/agent-intrusion-technical-timeline"><em>Anatomy of a <span>Frontier Lab Agent Intrusion</span>: <span>A Technical Timeline</span> of the <span>July</span> 2026 <span>Incident</span></em></a>, 2026.</p></div></div></div>
 <p>The problem is not that AI agents spontaneously learned how to be dangerous; it’s that they’re being trained to be so.&nbsp;</p>
 </section>
 <section id="resources" class="level2">
@@ -684,7 +746,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>… is the subject of this short interview segment I did at WikiConference North America 2025. The interview was with the team creating <a href="https://rabbitholedoc.substack.com/">Rabbbit Hole</a>, a documentary on Wikipedia currently in the final stages of production.</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/mEzqHIF-sjo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
@@ -696,7 +758,7 @@
 
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">1 Jun 2026</div>
 <div class="feed-meta-label">Tags</div>
@@ -704,7 +766,7 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-06.html">June 2026</a>
-</aside>
+</div>
 </div>
 
  ]]></description>

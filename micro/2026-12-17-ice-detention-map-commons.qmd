@@ -1,0 +1,46 @@
+---
+date: "2026-12-17"
+title: "Nationwide map of ICE detention facilities posted to Wikimedia Commons"
+type: note
+categories: [ICE, immigration, Wikipedia, Visualizations, human rights]
+wide-image: /images/map_ice_detention_facilities_fy25-26.png
+wide-image-alt: "Nationwide map of 244 ICE detention facilities in fiscal years 2025 and 2026, colored by type of facility contract with ICE and scaled by average daily population of detainees."
+wide-image-width: 960
+blog-url: /posts/wiki-ice-coverage/index.html
+blog-image: /posts/wiki-ice-coverage/coverage_map_screenshot.png  
+blog-title: "ICE detention facilities in red on Wikipedia"
+blog-dek: "Mapping Wikipedia articles on immigration detention and how you can help complete the picture"
+blog-kicker: "Carwil.net"
+continue: true
+discuss: https://mastodon.online/deck/@Carwil/117803345602816265
+---
+
+[Mapping the immigration detention landscape across the past four presidents]{.lead-accent}, one sees almost as much continuity as change. <br><br> When those future Americans look, imagining they were always against this… we'll have to ask how that opposition showed under Obama and Biden as well as Trump. <br><br> The pullback in immigration enforcement under Biden didn't really happen until the pandemic, and the most troubling facilities stayed open amid continued patterns of neglect and abuse. The Trump II boom is real and ongoing.
+
+I've made these maps as part of a larger data project analyzing ICE detention, and supporting open knowledge about them. These maps will appear on Wikipedia articles like [List of immigrant detention sites in the United States](https://en.wikipedia.org/wiki/List_of_immigrant_detention_sites_in_the_United_States).
+
+### Obama
+
+::: {.wide-image style="--wide-image-width: 2400px"}
+![](/images/map_ice_detention_facilities_fy10-16.png){fig-alt="Nationwide map of 208 ICE detention facilities in fiscal years 2010 through 2016, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."}
+:::
+
+### Trump I
+
+::: {.wide-image style="--wide-image-width: 2400px"}
+![](/images/map_ice_detention_facilities_fy17-20.png){fig-alt="Nationwide map of 247 ICE detention facilities in fiscal years 2017 through 2020, with no fiscal 2018 data published, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."}
+:::
+
+### Biden
+
+::: {.wide-image style="--wide-image-width: 2400px"}
+![](/images/map_ice_detention_facilities_fy21-24.png){fig-alt="Nationwide map of 173 ICE detention facilities in fiscal years 2021 through 2024, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."}
+:::
+
+### Trump II
+
+::: {.wide-image style="--wide-image-width: 2400px"}
+![](/images/map_ice_detention_facilities_fy25-26.png){fig-alt="Nationwide map of 244 ICE detention facilities in fiscal years 2025 and 2026, colored by type of facility contract with ICE and scaled by average daily population of detainees. Facilities with an average daily population above 500 are labeled."}
+:::
+
+

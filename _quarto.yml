@@ -119,6 +119,7 @@ format:
     css:
       - _styles/site-palette.css
       - _styles/icon-links.css
+      - _styles/wide-image.css
     mainfont: "Source Sans Pro"
     code-copy: true
     code-overflow: wrap
@@ -137,5 +138,6 @@ filters:
   - include-files.lua
   - thread-nav.lua
   - micro-chrome.lua
+  - uncite-urls.lua
 
 
