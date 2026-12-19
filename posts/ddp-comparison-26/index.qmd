@@ -484,10 +484,11 @@ monthly_by_type <- monthly_unmatched |>
 
 ggplot(monthly_by_type, aes(x = month, y = daily_avg, fill = type_grouped)) +
   geom_col() +
-  scale_y_continuous(labels = comma) +
+  scale_y_pop() +
   scale_x_date(date_labels = "%b %Y", date_breaks = "1 month") +
   scale_fill_manual(values = type_colors_vera, na.value = "#999999") +
   theme_ice() +
+  theme(axis.text.x = element_text(size = rel(0.8))) +
   labs(x = NULL, y = "Average daily population", fill = "Facility type")
 ```
 

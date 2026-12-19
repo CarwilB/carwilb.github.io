@@ -730,5 +730,25 @@
   {
     "listing": "/threads/bolivia-municipal-data.html",
     "items": []
+  },
+  {
+    "listing": "/tags/ice.html",
+    "items": [
+      "/micro/2026-12-17-ice-detention-map-commons.html"
+    ]
+  },
+  {
+    "listing": "/tags/borders.html",
+    "items": []
+  },
+  {
+    "listing": "/tags/dhs.html",
+    "items": []
+  },
+  {
+    "listing": "/tags/immigration.html",
+    "items": [
+      "/micro/2026-12-17-ice-detention-map-commons.html"
+    ]
   }
 ]
