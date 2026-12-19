@@ -3,7 +3,11 @@ title: "Unreported Detention: ICE Facilities in FY 2026"
 subtitle: "An analysis of ICE detention statistics not included in the July 2026 annual detention report"
 description: "Comparing the Deportation Data Project's daily detention counts with ICE's published FY 2026 annual statistics to identify unreported facilities and track population changes"
 author: "Carwil Bjork-James"
-date: "2026-09-04"
+date: "2026-12-18"
+format:
+  html:
+    toc: true
+    toc-depth: 4
 execute:
   echo: false
   warning: false
@@ -16,21 +20,26 @@ This page analyzes ICE detention in fiscal year 2026, comparing two data sources
 
 1.  **ICE FY 2026 annual detention statistics**, first released February 12, 2026 and updated July 20, 2026, with data through July 9, 2026. Published at the [ICE Detention Management Division](https://www.ice.gov/detain/detention-management), the July spreadsheet covers 208 facilities. The February releases listed 220, and 36 facilities that appeared in February were removed by the July update (see the roster-churn table below).
 
-2.  **Deportation Data Project daily population data**, government data obtained by FOIA and [archived](https://deportationdata.org/data/processed/ice.html) by the [Deportation Data Project](https://deportationdata.org/). The dataset covers every ICE detention facility with reported daily counts from October 2022 through August 5, 2026.
+2.  **Deportation Data Project daily population data**, government data obtained by FOIA and [archived](https://deportationdata.org/data/processed/ice.html) by the [Deportation Data Project](https://deportationdata.org/). The dataset covers every ICE detention facility with reported daily counts from October 2022 through August 5, 2026. DDP's 20260806 release no longer publishes the daily-population file, so it is recreated from DDP's detention-stints records following DDP's published methodology.
 
 Significantly, both of these are government-generated datasets, provided more and less willingly (respectively) by Immigration and Customs Enforcement. Where doing comparisons below, we focus on the October 1, 2025 – July 9, 2026 period covered by the ICE FY 2026 spreadsheet. Where summarizing detention as a whole, and in drawing the sparkline graphs for each facility on the map, we go as far as the DDP allows.
 
-As with [FY 2025](../ddp-comparison/index.qmd), the DDP data reveals a substantial unreported detention population — facilities where ICE holds people that do not appear in the published annual statistics. Over this period, the unreported population reached a peak of 4,958 individuals on a single day (January 15, 2026). Medical facilities, which accounted for about 68 detainees per day in FY 2025, have been excluded from this dataset.
+As with [FY 2025](../ddp-comparison/index.qmd), the DDP data reveals a substantial unreported detention population — facilities where ICE holds people that do not appear in the published annual statistics. Over this period, the unreported population reached a peak of 4,958 individuals on a single day (January 15, 2026). Medical facilities, which accounted for about 68 detainees per day in FY 2025, have been excluded from this analysis.
 
 In FY 2026, Hold Rooms and other Staging facilities account for the largest share of the unreported population — an average of 1,739 detainees per day — and the July roster's removal of the Florida Soft-Sided Facility (the "Alligator Alcatraz" tent camp) accounts for most of the rest. For comparison, hold facilities in FY 2025 had an average daily population of about 1,163 detainees, with an average of 1,986 in the final 60 days.
 
 This analysis is partial in that a small handful of "Unclassified" facilities may have ICE matches which are still being added manually, but you can see in Figure 4 that this is a negligible part of the total.
+
+::: {.callout-note}
+This analysis previously used DDP's 20260330 daily-population release (data through March 10, 2026). DDP retroactively revised some records in the 20260806 release, so the two data states differ slightly within the comparison window. We have archived our original through-March analysis.
+:::
 
 ```{r}
 #| label: load-packages
 library(dplyr)
 library(tidyr)
 library(ggplot2)
+library(ggrepel)
 library(scales)
 library(knitr)
 library(kableExtra)
@@ -55,6 +64,28 @@ peak_fy26          <- readRDS("data/peak_fy26_w_sparklines.rds")
 roster_drops       <- readRDS("data/roster_drops_fy26.rds")
 daily_unmatched_feb <- readRDS("data/daily_unmatched_feb_fy26.rds")
 monthly_dropped    <- readRDS("data/monthly_dropped_fy26.rds")
+cats               <- readRDS("data/fy26_snapshot_categories.rds")
+```
+
+```{r}
+#| label: plot-theme
+# Shared plot aesthetics: white background, solid black axis lines,
+# y-axis flush to zero with a little headroom for annotations.
+theme_ice <- function(...) {
+  theme_classic(...) +
+    theme(
+      panel.background = element_blank(),
+      axis.line        = element_line(color = "black", linewidth = 0.5)
+    )
+}
+
+scale_y_pop <- function(...) {
+  scale_y_continuous(
+    labels = comma,
+    expand = expansion(mult = c(0, 0.05)),
+    ...
+  )
+}
 ```
 
 ```{r}
@@ -130,6 +161,7 @@ scale_y_continuous(
   expand = expansion(mult = c(0, 0.05)) # Removes the bottom gap, keeps 5% padding at top
 ) + 
   scale_x_date(date_labels = "%b %Y", date_breaks = "3 month") +
+  theme_ice() +
   labs(x = NULL, y = "Total detained population")
 ```
 
@@ -186,15 +218,31 @@ tibble(
 
 ```{r}
 #| label: fig-scatter
-#| fig-cap: "FY26 ADP comparison by facility (log scale). Dashed line = perfect agreement."
+#| fig-cap: "FY26 ADP comparison by facility (log scale). Dashed line = perfect agreement. Labeled: facilities where the DDP mean exceeds the ICE ADP by more than 20 detainees per day."
 #| fig-height: 5
 both_nonzero <- matched |> filter(ice_adp > 0, ddp_adp > 0)
+
+# Shorten the two longest labels so the annotation band stays legible
+scatter_label <- function(x) {
+  x <- if_else(x == "Adams County Detention Center (Mississippi)",
+               "Adams County Detention Center (MS)", x)
+  if_else(x == "Central Louisiana ICE Processing Center (CLIPC)", "CLIPC", x)
+}
 
 ggplot(both_nonzero, aes(x = ice_adp, y = ddp_adp)) +
   geom_abline(slope = 1, intercept = 0, linetype = "dashed", alpha = 0.5) +
   geom_point(alpha = 0.6) +
+  ggrepel::geom_text_repel(
+    data = both_nonzero |> filter(diff > 20),
+    aes(label = paste0(scatter_label(canonical_name), " (+", round(diff), ")")),
+    size = 2.4, min.segment.length = 0, max.overlaps = Inf,
+    nudge_x = -0.3, nudge_y = 0.3, box.padding = 0.7, point.padding = 0.2,
+    force = 3, force_pull = 0, max.time = 10, max.iter = 50000,
+    segment.color = "grey60", seed = 42
+  ) +
   scale_x_log10(labels = comma) +
   scale_y_log10(labels = comma) +
+  theme_ice() +
   labs(x = "ICE FY26 ADP (annual stats)", y = "DDP mean daily population (same period)")
 ```
 
@@ -234,162 +282,20 @@ if (nrow(ice_only) > 0) {
 
 **`r sum(!ddp_fy26_keyed$in_ice_fy26)`** of `r nrow(ddp_fy26)` DDP facility codes do not appear in the ICE FY 2026 annual statistics. These are facilities where ICE holds detainees but which are excluded from the published spreadsheet.
 
-### By facility type
-
-Facility types are drawn from the Vera Institute's classification system. "Dedicated" facilities are purpose-built or contractually dedicated to ICE detention. "Non-Dedicated" are county jails and other facilities that also hold ICE detainees. "Hold/Staging" are short-term ERO processing rooms. "Federal" includes BOP prisons and USMS facilities.
-
-```{r}
-#| label: tbl-unmatched-types
-#| tbl-cap: "DDP facilities not in ICE FY26, by facility type and ADP class"
-unmatched_fy26 |>
-  group_by(type_grouped, peak_class) |>
-  summarise(
-    Facilities = n(),
-    `Period ADP` = round(sum(ddp_adp)),
-    .groups = "drop"
-  ) |>
-  arrange(desc(`Period ADP`)) |>
-  kable(col.names = c("Facility type", "Peak class", "Facilities", "Period ADP"))
-```
-
-The `r nrow(unmatched_fy26)` unmatched facilities account for an average daily population of **`r format(round(sum(unmatched_fy26$ddp_adp)), big.mark = ",")`** over the October 2025 – July 9, 2026 period. `r sum(unmatched_fy26$peak_class == "Peak < 2")` facilities never had more than one detainee at a time, collectively contributing `r round(sum(unmatched_fy26$ddp_adp[unmatched_fy26$peak_class == "Peak < 2"]), 1)` ADP.
-
-### Daily population in unmatched facilities
-
-```{r}
-#| label: fig-daily-unmatched
-#| fig-cap: "Daily detained population in facilities not in ICE FY26 annual statistics"
-#| fig-height: 4
-ggplot(daily_unmatched, aes(x = date, y = total_pop)) +
-  geom_line(linewidth = 0.4) +
-  geom_vline(xintercept = as.Date("2026-01-20"), linetype = "dashed", alpha = 0.4) +
-  annotate("text", x = as.Date("2026-01-22"),
-           y = max(daily_unmatched$total_pop) * 0.95,
-           label = "Inauguration", hjust = 0, size = 2.8) +
-  scale_y_continuous(labels = comma) +
-  scale_x_date(date_labels = "%b %Y", date_breaks = "1 month") +
-  labs(x = NULL, y = "Detained population (unmatched facilities)")
-```
-
-```{r}
-#| label: fig-monthly-by-type
-#| fig-cap: "Average daily population in unmatched facilities, by month and type"
-#| fig-height: 5
-monthly_by_type <- monthly_unmatched |>
-  group_by(month, type_grouped) |>
-  summarise(daily_avg = sum(n_detained) / n_distinct(date), .groups = "drop")
-
-ggplot(monthly_by_type, aes(x = month, y = daily_avg, fill = type_grouped)) +
-  geom_col() +
-  scale_y_continuous(labels = comma) +
-  scale_x_date(date_labels = "%b %Y", date_breaks = "1 month") +
-  scale_fill_manual(values = type_colors_vera, na.value = "#999999") +
-  labs(x = NULL, y = "Average daily population", fill = "Facility type")
-```
-
-### Facilities dropped from the ICE roster
-
-ICE revises the FY26 facility roster with each spreadsheet release. The July 2026 release — the basis of the comparison above — removed 36 facilities that were still listed in the February releases: 29 that survived through the February 12 roster, plus 7 that had already been dropped from that release after appearing in the February 2 release. These sites are counted among the unmatched facilities above, and DDP daily counts show that detention continued at nearly all of them after their removal from the published roster.
-
-```{r}
-#| label: tbl-roster-drops
-#| tbl-cap: "Facilities in the February 2026 ICE rosters absent from the July 2026 roster"
-ddp_end <- max(daily_totals_fy26$date)
-
-roster_drops |>
-  transmute(
-    Facility = facility_name,
-    City     = facility_city,
-    State    = facility_state,
-    `ICE ADP (Feb report)` = round(ice_adp, 1),
-    `DDP ADP (same window)` = round(feb_ddp_adp, 1),
-    `Last DDP day > 1` = case_when(
-      is.na(last_day)     ~ "never > 1",
-      last_day == ddp_end ~ paste0(format(last_day, "%b %e, %Y"), "\u2020"),
-      .default = format(last_day, "%b %e, %Y")
-    )
-  ) |>
-  kable()
-```
-
-† Detention above one detainee continued through August 5, 2026, the final day of the DDP dataset. Dona Ana County and Daviess County never held more than one detainee on a single day.
-
-The most consequential removal is the Florida Soft-Sided Facility at the "Alligator Alcatraz" site in the Everglades, which ICE listed in February with an average daily population of 1,350 but dropped entirely by July; DDP records show an average of 1,176 detainees per day there through July 9. Leavenworth US Penitentiary, JTF Camp Six at Guantánamo Bay, and the Miami Staging Facility were also removed, along with a number of jails holding ICE detainees under intermittent contracts. The Guantánamo Migrant Operations Center, which ICE listed in February with an average of 6.4 detainees per day, saw its last day with more than one detainee on May 7, 2026.
-
-The daily-count records show that detention continued at these sites after their removal: 35 of the 36 still held ICE detainees over the October 2025 – July 9, 2026 window, and six were still holding more than one detainee on the final day of the DDP dataset.
-
-```{r}
-#| label: fig-monthly-dropped
-#| fig-cap: "Average daily population in no-longer-reported facilities, by month and type"
-#| fig-height: 5
-monthly_dropped_by_type <- monthly_dropped |>
-  group_by(month, type_grouped) |>
-  summarise(daily_avg = sum(n_detained) / n_distinct(date), .groups = "drop")
-
-ggplot(monthly_dropped_by_type, aes(x = month, y = daily_avg, fill = type_grouped)) +
-  geom_col() +
-  scale_y_continuous(labels = comma) +
-  scale_x_date(date_labels = "%b '%y", date_breaks = "1 month") +
-  scale_fill_manual(values = type_colors_vera, na.value = "#999999") +
-  labs(x = NULL, y = "Average daily population", fill = "Facility type")
-```
-
-### Unmatched population under the February and July rosters
-
-```{r}
-#| label: fig-daily-unmatched-plus-drops
-#| fig-cap: "Daily detained population in facilities not in the ICE FY26 annual statistics. Blue: facilities absent from the July 2026 roster, including the dropped facilities of Table @tbl-roster-drops. Light grey: facilities absent from the February 12 roster — the unreported population as it stood under the February releases."
-#| fig-height: 4
-ggplot() +
-  geom_line(data = daily_unmatched_feb, aes(x = date, y = total_pop),
-            color = "grey65", linewidth = 0.4) +
-  geom_line(data = daily_unmatched, aes(x = date, y = total_pop),
-            color = "#1f77b4", linewidth = 0.5) +
-  geom_vline(xintercept = as.Date("2026-01-20"), linetype = "dashed", alpha = 0.4) +
-  annotate("text", x = as.Date("2026-01-22"),
-           y = max(daily_unmatched$total_pop) * 0.95,
-           label = "Inauguration", hjust = 0, size = 2.8) +
-  scale_y_continuous(labels = comma) +
-  scale_x_date(date_labels = "%b %Y", date_breaks = "2 months") +
-  labs(x = NULL, y = "Detained population (unmatched facilities)")
-```
-
-### Peak population by facility
-
-```{r}
-#| label: tbl-peak-top20
-#| tbl-cap: "Top 20 unmatched facilities by peak detained population (Oct 2025 – Jul 9 2026)"
-peak_fy26 |>
-  arrange(desc(peak_pop)) |>
-  head(20) |>
-  select(detention_facility, facility_city, facility_state,
-         type_grouped, peak_pop, peak_date, mean_pop) |>
-  mutate(mean_pop = round(mean_pop)) |>
-  kable(col.names = c("Facility", "City", "State", "Type",
-                      "Peak pop.", "Peak date", "Mean ADP"))
-```
-
-```{r}
-#| label: fig-peak-dist
-#| fig-cap: "Distribution of peak population among unmatched facilities (log scale, peak > 0)"
-#| fig-height: 4
-peak_fy26 |>
-  filter(peak_pop > 0) |>
-  ggplot(aes(x = peak_pop)) +
-  geom_histogram(bins = 40) +
-  scale_x_log10(labels = comma) +
-  labs(x = "Peak detained population", y = "Facilities")
-```
-
-## Map of unmatched facilities
+### Map of unmatched facilities
 
 ::: column-screen-inset-right
 ```{r}
 #| label: fig-map
-#| fig-cap: "DDP facilities not in the July 2026 ICE FY26 annual statistics, sized by peak population (Oct 2025 – Jul 9 2026). Blue-outlined circles mark facilities dropped from the roster after the February releases."
+#| fig-cap: "DDP facilities not in the July 2026 ICE FY26 annual statistics, sized by peak population (Oct 2025 – Jul 9 2026). Blue-outlined circles mark facilities dropped from the July roster after appearing in earlier FY26 releases."
 #| fig-height: 7
+# Facilities dropped from the roster after appearing in earlier FY26 releases
+# carry a dagger in the peak table below and blue outlines on this map.
+dropped_ids <- bind_rows(cats$keepers, cats$quiet_drops)$canonical_id
+peak_fy26 <- peak_fy26 |> mutate(dropped = canonical_id %in% dropped_ids)
+
 map_data <- peak_fy26 |>
-  mutate(dropped = canonical_id %in% roster_drops$canonical_id) |>
+  mutate(dropped = canonical_id %in% dropped_ids) |>
   filter(peak_pop > 0, !is.na(latitude), !is.na(longitude))
 
 map_sf <- st_as_sf(map_data, coords = c("longitude", "latitude"), crs = 4326)
@@ -495,3 +401,264 @@ leaflet(map_sf) |>
   )
 ```
 :::
+
+### Peak population by facility
+
+```{r}
+#| label: tbl-peak-top20
+#| tbl-cap: "Top 20 unmatched facilities by peak detained population (Oct 2025 – Jul 9 2026)"
+peak_fy26 |>
+  arrange(desc(peak_pop)) |>
+  head(20) |>
+  transmute(
+    Facility = paste0(detention_facility, if_else(dropped, " †", "")),
+    City     = facility_city,
+    State    = facility_state,
+    Type     = type_grouped,
+    `Peak pop.` = round(peak_pop),
+    `Peak date` = peak_date,
+    `Mean ADP`  = round(mean_pop)
+  ) |>
+  kable()
+```
+
+† Appeared in at least one earlier FY26 release but dropped from the July 2026 roster; see the roster-churn analysis below.
+
+```{r}
+#| label: fig-peak-dist
+#| fig-cap: "Distribution of peak population among unmatched facilities (log scale, peak > 0)"
+#| fig-height: 4
+peak_fy26 |>
+  filter(peak_pop > 0) |>
+  ggplot(aes(x = peak_pop)) +
+  geom_histogram(bins = 40, fill = "steelblue") +
+  scale_x_log10(labels = comma) +
+  scale_y_pop() +
+  theme_ice() +
+  labs(x = "Peak detained population", y = "Facilities")
+```
+
+
+
+### By facility type
+
+Facility types are drawn from the Vera Institute's classification system. "Dedicated" facilities are purpose-built or contractually dedicated to ICE detention. "Non-Dedicated" are county jails and other facilities that also hold ICE detainees. "Hold/Staging" are short-term ERO processing rooms. "Federal" includes BOP prisons and USMS facilities.
+
+```{r}
+#| label: tbl-unmatched-types
+#| tbl-cap: "DDP facilities not in ICE FY26, by facility type and ADP class"
+unmatched_fy26 |>
+  group_by(type_grouped, peak_class) |>
+  summarise(
+    Facilities = n(),
+    `Period ADP` = round(sum(ddp_adp)),
+    .groups = "drop"
+  ) |>
+  arrange(desc(`Period ADP`)) |>
+  kable(col.names = c("Facility type", "Peak class", "Facilities", "Period ADP"))
+```
+
+The `r nrow(unmatched_fy26)` unmatched facilities account for an average daily population of **`r format(round(sum(unmatched_fy26$ddp_adp)), big.mark = ",")`** over the October 2025 – July 9, 2026 period. `r sum(unmatched_fy26$peak_class == "Peak < 2")` facilities never had more than one detainee at a time, collectively contributing `r round(sum(unmatched_fy26$ddp_adp[unmatched_fy26$peak_class == "Peak < 2"]), 1)` ADP.
+
+### Daily population in unmatched facilities
+
+```{r}
+#| label: fig-daily-unmatched
+#| fig-cap: "Daily detained population in facilities not in ICE FY26 annual statistics"
+#| fig-height: 4
+ggplot(daily_unmatched, aes(x = date, y = total_pop)) +
+  geom_line(linewidth = 0.4) +
+  scale_y_pop(limits = c(0, NA)) +
+  scale_x_date(date_labels = "%b %Y", date_breaks = "1 month") +
+  theme_ice() +
+  labs(x = NULL, y = "Detained population (unmatched facilities)")
+```
+
+```{r}
+#| label: fig-monthly-by-type
+#| fig-cap: "Average daily population in unmatched facilities, by month and type"
+#| fig-height: 5
+monthly_by_type <- monthly_unmatched |>
+  group_by(month, type_grouped) |>
+  summarise(daily_avg = sum(n_detained) / n_distinct(date), .groups = "drop")
+
+ggplot(monthly_by_type, aes(x = month, y = daily_avg, fill = type_grouped)) +
+  geom_col() +
+  scale_y_continuous(labels = comma) +
+  scale_x_date(date_labels = "%b %Y", date_breaks = "1 month") +
+  scale_fill_manual(values = type_colors_vera, na.value = "#999999") +
+  theme_ice() +
+  labs(x = NULL, y = "Average daily population", fill = "Facility type")
+```
+
+### Facilities dropped from the ICE roster
+
+ICE revises the FY26 facility roster with each spreadsheet release. The July 2026 release — the basis of the comparison above — removed 36 facilities that were still listed in the February releases: 29 that survived through the February 12 roster, plus 7 that had already been dropped from that release after appearing in the February 2 release. These sites are counted among the unmatched facilities above, and DDP daily counts show that detention continued at nearly all of them after their removal from the published roster.
+
+```{r}
+#| label: tbl-roster-drops
+#| tbl-cap: "Facilities in the February 2026 ICE rosters absent from the July 2026 roster"
+ddp_end <- max(daily_totals_fy26$date)
+
+roster_drops |>
+  transmute(
+    Facility = facility_name,
+    City     = facility_city,
+    State    = facility_state,
+    `ICE ADP (Feb report)` = round(ice_adp, 1),
+    `DDP ADP (thru Feb)` = round(feb_ddp_adp, 1),
+    `DDP ADP (Feb–last)` = if_else(is.na(post_feb_ddp_adp), "\u2014",
+                                        as.character(round(post_feb_ddp_adp, 1))),
+    `Last DDP day > 1` = case_when(
+      is.na(last_day)     ~ "never > 1",
+      last_day == ddp_end ~ paste0(format(last_day, "%b %e, %Y"), "\u2020"),
+      .default = format(last_day, "%b %e, %Y")
+    )
+  ) |>
+  kable()
+```
+
+† Detention above one detainee continued through August 5, 2026, the final day of the DDP dataset; for these facilities the February–last average runs through that date. Dona Ana County and Daviess County never held more than one detainee on a single day, so no February–last average is shown. The two DDP columns average the daily population DDP records: the first over the February report's window (October 1 – February 5), the second from February 6 through the date in the final column.
+
+The most consequential removal is the Florida Soft-Sided Facility at the "Alligator Alcatraz" site in the Everglades, which ICE listed in February with an average daily population of 1,350 but dropped entirely by July; DDP records show the camp still averaged 1,177 detainees per day from February 6 through June 15, its last day above one detainee. Leavenworth US Penitentiary, JTF Camp Six at Guantánamo Bay, and the Miami Staging Facility were also removed, along with a number of jails holding ICE detainees under intermittent contracts. The Guantánamo Migrant Operations Center, which ICE listed in February with an average of 6.4 detainees per day, saw its last day with more than one detainee on May 7, 2026.
+
+The daily-count records show that detention continued at these sites after their removal: 35 of the 36 still held ICE detainees over the October 2025 – July 9, 2026 window, and six were still holding more than one detainee on the final day of the DDP dataset.
+
+The July roster did not only lose facilities: it also added 11 that the February releases did not list, together averaging 275 detainees per day, led by the Midwest Regional Reception Center in Leavenworth, Kansas, and the Central Valley Annex in McFarland, California. Our analysis below shows that several of these facilities were holding detainees for months before any report named them.
+
+### The intermediate releases and the reporting blackout
+
+Five further FY26 releases — November 20, December 3, December 22, January 8, and April 9 — were recovered from the Wayback Machine and sit between the February and July spreadsheets compared above. They are deliberately not wired into the pipeline import, but a presence matrix over all eight snapshots dates every roster change. Across the sequence, 44 facilities appeared in at least one report but not in July: the 36 of Table @tbl-roster-drops that the February reports still listed, seven that had already left the roster before the February releases, and Western Virginia Regional Jail — listed in the fall reports, omitted from both February releases, restored in April, and dropped again by July. The publication series itself has stopped: ICE's once-biweekly updates slowed dramatically this year and have stopped altogether since July 20. So as of this writing (December 2026) the published roster has been frozen for five months.
+
+#### Facilities first listed in July
+
+Five facilities appear in no FY26 release before July 20. DDP daily counts show most were holding detainees long before ICE named them:
+
+```{r}
+#| label: tbl-new-in-july
+#| tbl-cap: "Facilities first listed in the July 2026 release, with their DDP detainee histories"
+#| tbl-colwidths: [2.2, 0.5, 0.8, 1.1, 1, 1, 0.7, 2.2]
+
+fmt_first_day <- function(d) {
+  if_else(d <= as.Date("2022-10-01"), "Oct 2022 (series start)", format(d, "%b %e, %Y"))
+}
+
+cats$new_in_july |>
+  transmute(
+    Facility = canonical_name,
+    State    = facility_state,
+    `ICE ADP (Jul)` = round(ice_adp, 1),
+    `First DDP detainees` = fmt_first_day(first_ddp_day),
+    `DDP ADP (Oct–Jul)` = round(ddp_adp_fy26, 1),
+    `DDP ADP (in use)` = round(ddp_adp_in_use, 1),
+    `DDP peak` = ddp_peak_all,
+    `Reports skipped` = skipped_by
+  ) |>
+  kable()
+```
+
+"DDP ADP (Oct–Jul)" averages all days of the comparison window; "in use" averages only the days DDP recorded detainees. Central Valley Annex is the significant case: DDP has recorded detainees there since February 2024, it averaged 265 detainees per day on days in use over the comparison window (84 per day across all days), and it peaked at 502 — while every published FY26 report omitted it. Charlotte County Jail (Florida) held detainees on 63 days of the window (peak 82) starting in July 2025. The other three jails — Cache County (Utah), Randall County (Texas), and Garvin County (Oklahoma) — average fewer than two detainees per day and appear in the DDP series from its start.
+
+#### Facilities first listed in April
+
+```{r}
+#| label: tbl-april-adds
+#| tbl-cap: "Facilities first listed in the April 2026 release, with their DDP detainee histories"
+#| tbl-colwidths: [2.2, 0.5, 0.9, 0.9, 1.1, 1, 1, 0.7, 2]
+cats$april_adds |>
+  transmute(
+    Facility = canonical_name,
+    State    = facility_state,
+    `ICE ADP (Apr)` = round(ice_adp_apr, 1),
+    `ICE ADP (Jul)` = round(ice_adp, 1),
+    `First DDP detainees` = fmt_first_day(first_ddp_day),
+    `DDP ADP (Oct–Jul)` = round(ddp_adp_fy26, 1),
+    `DDP peak` = ddp_peak_all,
+    `Reports skipped` = skipped_by
+  ) |>
+  kable()
+```
+
+Three of the four are substantial. Midwest Regional Reception Center (Leavenworth, Kansas) is genuinely new — DDP's first detainees there are March 12, 2026, and its population peaked at 456 before the April report named it. Flagler County Jail (Florida) has been in the DDP data since February 2024 and peaked at 105; Liberty County Jail (Florida) first held detainees in December 2025 and peaked at 124. (A fourth April addition, Western Virginia Regional Jail, was itself dropped again by July.) In addition, six small jails listed in the February 2 report but dropped from the February 12 report returned by July — Floyd County (Georgia) and Washington County (Arkansas) with the April release; Fayette County (Kentucky), Franklin County (Pennsylvania), Lubbock County (Texas), and Rockingham County (Virginia) only in July.
+
+#### Dropped but still holding detainees
+
+```{r}
+#| label: tbl-keepers
+#| tbl-cap: "Facilities removed from the ICE roster that kept holding detainees (DDP average above 2 per day after removal)"
+#| tbl-colwidths: [2.4, 0.5, 0.9, 0.9, 1.1, 1.1, 1.1]
+cats$keepers |>
+  transmute(
+    Facility = canonical_name,
+    State    = facility_state,
+    `Last listed` = format(last_report, "%b %e"),
+    `Dropped from` = format(dropped_from, "%b %e"),
+    `DDP ADP after drop` = round(ddp_adp_post, 1),
+    `DDP peak after drop` = ddp_peak_post,
+    `Last day > 1` = format(last_day_above1, "%b %e, %Y")
+  ) |>
+  kable()
+```
+
+Post-drop averages run from the day after the first report that omitted the facility through August 5, 2026, the end of the DDP data. The staging sites are the starkest: San Diego District Staging averaged 23 detainees per day after April 9, and the Kansas City Holdroom, dropped after February 2, peaked at 129. Measured by peak rather than average, 19 of the 44 ever exceeded 2 detainees after their removal from the roster, and 9 exceeded 10.
+
+#### Quietly dropped: the detainees who left the books
+
+The other 37 dropped facilities went quiet after removal: 36 with a post-drop DDP average at or below 2 per day, plus Daviess County Detention, which has no DDP records in the window at all. Summing each facility's final reported year-to-date average, **roughly 1,860 detainees per day left the published books** between the first FY26 releases and the July roster. In these cases, dropping the facilities from the registry hides those detainees held beforehand from the annual total.
+
+```{r}
+#| label: tbl-quiet-largest
+#| tbl-cap: "Largest facilities dropped from the ICE roster that went quiet afterward"
+#| tbl-colwidths: [2.6, 0.5, 0.9, 1.2, 1.1, 1.1]
+cats$quiet_drops |>
+  slice_head(n = 10) |>
+  transmute(
+    Facility = canonical_name,
+    State    = facility_state,
+    `Last listed` = format(last_report, "%b %e"),
+    `FYTD ADP (last report)` = round(last_reported_adp, 1),
+    `DDP peak after drop` = ddp_peak_post,
+    `Last day > 1` = case_when(
+      is.na(last_day_above1) ~ "never > 1",
+      .default = format(last_day_above1, "%b %e, %Y")
+    )
+  ) |>
+  kable()
+```
+
+These ten are the top of a list of 37. While these facilities had a long-term average of less than 2 detainees per day, twelve of the 37 had post-drop spikes above 2 detainees — Brooks County Detention Center (Texas), dropped after January 8 with a final reported average of 21, peaked at 88 afterward. Twenty-five of the 37 seem to have effectively ceased detention activity.
+
+```{r}
+#| label: fig-monthly-dropped
+#| fig-cap: "Average daily population in no-longer-reported facilities, by month and type"
+#| fig-height: 5
+monthly_dropped_by_type <- monthly_dropped |>
+  group_by(month, type_grouped) |>
+  summarise(daily_avg = sum(n_detained) / n_distinct(date), .groups = "drop")
+
+ggplot(monthly_dropped_by_type, aes(x = month, y = daily_avg, fill = type_grouped)) +
+  geom_col() +
+  geom_vline(xintercept = as.Date("2026-03-01"), linetype = "dotted") +
+  scale_y_continuous(labels = comma) +
+  scale_x_date(date_labels = "%b '%y", date_breaks = "1 month") +
+  scale_fill_manual(values = type_colors_vera, na.value = "#999999") +
+  theme_ice() +
+  labs(x = NULL, y = "Average daily population", fill = "Facility type")
+```
+
+### Unmatched population under the February and July rosters
+
+```{r}
+#| label: fig-daily-unmatched-plus-drops
+#| fig-cap: "Daily detained population in facilities not in the ICE FY26 annual statistics. Blue: facilities absent from the July 2026 roster, including the dropped facilities of @tbl-roster-drops. Light grey: facilities absent from the February 12 roster — the unreported population as it stood under the February releases."
+#| fig-height: 4
+ggplot() +
+  geom_line(data = daily_unmatched_feb, aes(x = date, y = total_pop),
+            color = "grey65", linewidth = 0.4) +
+  geom_line(data = daily_unmatched, aes(x = date, y = total_pop),
+            color = "#1f77b4", linewidth = 0.5) +
+  scale_y_pop(limits = c(0, NA)) +
+  scale_x_date(date_labels = "%b %Y", date_breaks = "2 months") +
+  theme_ice() +
+  labs(x = NULL, y = "Detained population (unmatched facilities)")
+```
