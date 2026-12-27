@@ -20,6 +20,12 @@
 # Bluesky permalink where conversation about the item is happening) to
 # any item type; pass a vector for more than one.
 #
+# Mastodon posting: micro_new(..., mastodon = TRUE) queues the item
+# (`mastodon: queue`); mastodon_flush() posts every queued item to
+# @Carwil@mastodon.online (needs MASTODON_POST_TOKEN in ~/.Renviron) and
+# records the status URL back on the item. micro_toot(file) posts one
+# item; micro_toot(file, dry_run = TRUE) previews the toot text.
+#
 # Every new item also gets its thread/tag/month archive pages and the
 # archive index refreshed via sync_feed().
 #
@@ -50,7 +56,8 @@ micro_new <- function(type = c("note", "quote", "post"),
                       thread = NULL,
                       image = NULL,
                       description = NULL,
-                      discuss = NULL) {
+                      discuss = NULL,
+                      mastodon = FALSE) {
   type <- match.arg(type)
   date_chr <- format(as.Date(date), "%Y-%m-%d")
   if (is.null(slug)) slug <- paste0(type, "-", gsub("-", "", date_chr))
@@ -98,7 +105,8 @@ micro_new <- function(type = c("note", "quote", "post"),
         if (!is.null(subscribe)) paste0("subscribe: ", subscribe),
         categories,
         thread_line,
-        discuss_line
+        discuss_line,
+        if (mastodon) "mastodon: queue"
       )
     }
     writeLines(lines[!vapply(lines, is.null, logical(1))], path)
@@ -128,6 +136,7 @@ micro_new <- function(type = c("note", "quote", "post"),
       categories,
       thread_line,
       discuss_line,
+      if (mastodon) "mastodon: queue",
       if (type == "quote") c(
         "quote: |",
         "  Paste the quotation here. Markdown is allowed, including **bold**.",
@@ -525,6 +534,299 @@ bluesky_thread <- function(post_url,
   message("Imported ", length(posts), "-post thread as ", path)
   if (interactive()) file.edit(path)
   invisible(path)
+}
+
+# ---- Mastodon posting ----------------------------------------------------------
+#
+# Post a micro item to Mastodon (mastodon.online, @Carwil) and record the
+# status URL back into the item. Posting needs a write-scoped app token in
+# ~/.Renviron as MASTODON_POST_TOKEN (MASTODON_TOKEN stays read-only).
+#
+# Queue workflow:
+#   micro_new("note", "my-slug", tags = "transit", mastodon = TRUE)
+#     ...edit the note; then:
+#   mastodon_flush()                 # posts every item still marked
+#                                    # `mastodon: queue`
+# or post one item directly:
+#   micro_toot("micro/2026-12-27-my-slug.qmd")
+#   micro_toot("my-slug", dry_run = TRUE)   # preview the toot text
+#
+# On posting, the item gets `mastodon: <status-url>`; if it has no
+# `discuss:` yet, the status URL becomes its Discuss link. Text is taken
+# from the item's `description:` when present (direct-to-feed items),
+# otherwise from the body; markdown is converted to plain text and items
+# over ~475 chars are posted as a self-reply thread. `image:`/`image2:`
+# front matter is attached as media with its alt text. The item's tags
+# are appended as hashtags (spaces removed; `hashtags = FALSE` to skip).
+# Echoing: your Mastodon->Bluesky bridge echoes posts unless the text
+# contains «, so `echo = FALSE` adds one to suppress the echo.
+
+MASTODON_INSTANCE <- "https://mastodon.online"
+
+mastodon_write_token <- function() {
+  tok <- Sys.getenv("MASTODON_POST_TOKEN")
+  if (!nzchar(tok)) {
+    stop("No Mastodon posting token. Create an app with read+write scope ",
+         "at https://mastodon.online/settings/applications/new and store ",
+         "the token in ~/.Renviron as MASTODON_POST_TOKEN.")
+  }
+  tok
+}
+
+mastodon_call <- function(path, method = "GET", token = NULL,
+                          form = NULL, multipart = NULL) {
+  req <- httr2::request(paste0(MASTODON_INSTANCE, path)) |>
+    httr2::req_method(method)
+  if (!is.null(token)) {
+    req <- httr2::req_headers(req, Authorization = paste("Bearer", token))
+  }
+  if (!is.null(form)) req <- do.call(httr2::req_body_form, c(list(req), form))
+  if (!is.null(multipart)) {
+    req <- do.call(httr2::req_body_multipart, c(list(req), multipart))
+  }
+  httr2::resp_body_json(httr2::req_perform(req))
+}
+
+# Mastodon counts a URL as 23 characters no matter its length; approximate
+# that for splitting so links don't eat a whole toot's budget.
+toot_nchar <- function(x) {
+  nchar(gsub("https?://[^\\s)]+", strrep("x", 23), x, perl = TRUE))
+}
+
+# Markdown -> plain text for a toot: image embeds drop out (attached as
+# media instead), [text](url) becomes "text (url)" (or just the URL when
+# the text is the URL), {attrs} and emphasis marks are stripped,
+# hashtags/mentions stay as typed.
+md_to_toot <- function(md) {
+  x <- md
+  x <- gsub("!\\[[^\\]]*\\]\\([^)]*\\)(\\{[^}]*\\})?", "", x, perl = TRUE)  # images
+  x <- gsub("(?m)^\\s*/images/\\S+\\s*$", "", x, perl = TRUE)               # bare paths
+  x <- gsub("<(https?://[^>]+)>", "\\1", x)                                  # autolinks
+  x <- gsub("\\{\\.[a-zA-Z-]+[^}]*\\}", "", x)                               # {.attr}
+  links <- regmatches(x, gregexpr("\\[[^\\]]+\\]\\([^)\\s]+\\)", x, perl = TRUE))[[1]]
+  for (h in links) {
+    t <- sub("^\\[([^\\]]+)\\].*$", "\\1", h, perl = TRUE)
+    u <- sub("^\\[[^\\]]+\\]\\(([^)\\s]+)\\)$", "\\1", h, perl = TRUE)
+    repl <- if (trimws(t) == trimws(u)) u else paste0(t, " (", u, ")")
+    x <- sub(h, repl, x, fixed = TRUE)
+  }
+  x <- gsub("\\[([^\\]]+)\\](?!\\()", "\\1", x, perl = TRUE)  # leftover [text]
+  x <- gsub("(?m)^#{1,6} +", "", x, perl = TRUE)              # headings
+  x <- gsub("(?m)^> ?", "", x, perl = TRUE)                   # blockquotes
+  x <- gsub("\\*\\*|__", "", x)
+  x <- gsub("(?<!\\*)\\*(?!\\*)", "", x, perl = TRUE)
+  x <- gsub("`", "", x, fixed = TRUE)
+  x <- gsub("[ \t]+\n", "\n", x)
+  x <- gsub("\n{3,}", "\n\n", x)
+  trimws(x)
+}
+
+# Split toot text into chunks under `limit` chars (URLs counted as 23):
+# first at paragraph boundaries, then sentences, then word wraps.
+toot_split <- function(text, limit = 475) {
+  paras <- trimws(unlist(strsplit(text, "\n[ \t]*\n+")))
+  paras <- paras[nzchar(paras)]
+  pieces <- unlist(lapply(paras, function(p) {
+    if (toot_nchar(p) <= limit) return(p)
+    sents <- regmatches(p, gregexpr(
+      "[^.!?]+[.!?]+[\"”’')]*\\s*|[^.!?]+$", p, perl = TRUE))[[1]]
+    sents <- if (!length(sents) || all(!nzchar(trimws(sents)))) p else trimws(sents)
+    out <- character()
+    for (s in sents[nzchar(sents)]) {
+      if (toot_nchar(s) <= limit) {
+        out <- c(out, s)
+        next
+      }
+      words <- strsplit(s, "\\s+")[[1]]
+      cur <- ""
+      for (w in words) {
+        cand <- if (!nzchar(cur)) w else paste(cur, w)
+        if (toot_nchar(cand) <= limit || !nzchar(cur)) cur <- cand else {
+          out <- c(out, cur)
+          cur <- w
+        }
+      }
+      if (nzchar(cur)) out <- c(out, cur)
+    }
+    out
+  }))
+  chunks <- character()
+  cur <- character()
+  for (p in pieces) {
+    trial <- c(cur, p)
+    if (toot_nchar(paste(trial, collapse = "\n\n")) <= limit) {
+      cur <- trial
+    } else {
+      if (length(cur)) chunks <- c(chunks, paste(cur, collapse = "\n\n"))
+      cur <- p
+    }
+  }
+  if (length(cur)) chunks <- c(chunks, paste(cur, collapse = "\n\n"))
+  chunks
+}
+
+# Low-level poster: text -> one status, or a self-reply thread when the
+# text needs several. `images` are uploaded to /api/v2/media first (alt
+# text from `alts`) and attached to the first status. Returns the root
+# status (its $url is the thread's public permalink).
+mastodon_post <- function(text,
+                          images = character(),
+                          alts = character(),
+                          visibility = c("public", "unlisted", "private"),
+                          language = "en",
+                          number = TRUE,
+                          sleep = 1) {
+  visibility <- match.arg(visibility)
+  token <- mastodon_write_token()
+  numbered <- number
+  chunks <- toot_split(text, limit = if (numbered) 465 else 475)
+  if (length(chunks) > 1 && numbered) {
+    chunks <- paste0(chunks, "\n\n(", seq_along(chunks), "/", length(chunks), ")")
+  }
+  if (!length(chunks)) stop("Nothing to post: the text is empty after conversion.")
+
+  ids <- character()
+  for (i in seq_along(images)) {
+    mp <- list(file = curl::form_file(images[i]))
+    if (i <= length(alts) && !is.na(alts[i]) && nzchar(alts[i])) {
+      mp$description <- alts[i]
+    }
+    m <- mastodon_call("/api/v2/media", "POST", token, multipart = mp)
+    ids <- c(ids, m$id)
+    Sys.sleep(1)  # v2 media processes asynchronously; give it a moment
+  }
+
+  root <- NULL
+  prev <- NULL
+  for (i in seq_along(chunks)) {
+    form <- list(status = chunks[i], visibility = visibility, language = language)
+    if (!is.null(prev)) form$in_reply_to_id <- prev$id
+    if (i == 1 && length(ids)) {
+      form <- c(form, stats::setNames(as.list(ids),
+                                      rep("media_ids[]", length(ids))))
+    }
+    prev <- mastodon_call("/api/v1/statuses", "POST", token, form = form)
+    if (is.null(root)) root <- prev
+    message("Posted ", i, "/", length(chunks), ": ", prev$url)
+    Sys.sleep(sleep)
+  }
+  invisible(list(url = root$url, id = root$id, statuses = length(chunks)))
+}
+
+# Pull a `field: |` block scalar out of front-matter lines (used for
+# direct-to-feed descriptions).
+fm_block <- function(fm, field) {
+  i <- grep(paste0("^", field, ":\\s*\\|"), fm)[1]
+  if (is.na(i)) return(NULL)
+  j <- i + 1
+  out <- character()
+  while (j <= length(fm) && (grepl("^\\s", fm[j]) || !nzchar(trimws(fm[j])))) {
+    out <- c(out, sub("^  ", "", fm[j]))
+    j <- j + 1
+  }
+  paste(out, collapse = "\n")
+}
+
+# Insert or replace a single-line front-matter field within `lines`
+# (front matter only, i.e. before its closing ---).
+fm_set <- function(lines, field, value) {
+  stops <- which(lines == "---")
+  end <- stops[2]
+  pat <- paste0("^", field, ":")
+  hit <- grep(pat, lines[2:(end - 1)])
+  new_line <- paste0(field, ": \"", value, "\"")
+  if (length(hit)) {
+    lines[2 + hit[1] - 1] <- new_line
+  } else {
+    lines <- c(lines[seq_len(end - 1)], new_line, lines[end:length(lines)])
+  }
+  lines
+}
+
+# Post one micro item to Mastodon. `file` may be a path, a slug, or a
+# partial file name under micro/. With `dry_run = TRUE`, returns the
+# toot text and media without posting. The status URL is written back as
+# `mastodon:` and, when the item has no Discuss link yet, as `discuss:`.
+micro_toot <- function(file, echo = TRUE, hashtags = TRUE, dry_run = FALSE, ...) {
+  path <- file
+  if (!file.exists(path)) {
+    exact <- file.path("micro", paste0(sub("[.]qmd$", "", file), ".qmd"))
+    if (file.exists(exact)) {
+      path <- exact
+    } else {
+      cand <- list.files("micro", pattern = file, full.names = TRUE)
+      if (length(cand) != 1L) {
+        stop("No single micro item matches: ", file)
+      }
+      path <- cand
+    }
+  }
+  lines <- readLines(path, warn = FALSE)
+  end <- which(lines == "---")[2]
+  fm <- lines[2:(end - 1)]
+  body <- trimws(paste(lines[(end + 1):length(lines)], collapse = "\n"))
+
+  text <- fm_block(fm, "description") %||% body
+  if (!nzchar(trimws(text))) stop("No text to post in ", path)
+
+  imgs <- c(fm_value(fm, "image"), fm_value(fm, "image2"))
+  imgs <- imgs[!is.na(imgs) & nzchar(imgs)]
+  alts <- c(fm_value(fm, "image-alt"), fm_value(fm, "image2-alt"))
+  alts <- alts[!is.na(alts)]
+  local_imgs <- sub("^/", "", imgs)
+
+  out_text <- md_to_toot(text)
+  # Append the item's tags as hashtags (spaces removed) so the toot is
+  # discoverable; e.g. "Media and Technology" -> #MediaandTechnology.
+  if (hashtags) {
+    cats <- fm_categories(fm)
+    if (length(cats)) {
+      tags <- unique(paste0("#", gsub("[^\\p{L}\\p{N}-]+", "",
+                                       gsub("\\s+", "", cats), perl = TRUE)))
+      out_text <- paste0(out_text, "\n\n", paste(tags, collapse = " "))
+    }
+  }
+  if (!echo && !grepl("«", out_text, fixed = TRUE)) {
+    out_text <- paste0(out_text, " «")
+  }
+
+  if (dry_run) {
+    return(list(path = path, chunks = toot_split(out_text), images = local_imgs,
+                alts = alts))
+  }
+
+  res <- mastodon_post(out_text, images = local_imgs, alts = alts, ...)
+  lines <- fm_set(lines, "mastodon", res$url)
+  if (!length(grep("^discuss:", lines[2:(which(lines == "---")[2] - 1)]))) {
+    lines <- fm_set(lines, "discuss", res$url)
+  }
+  writeLines(lines, path)
+  sync_feed()
+  message("Posted ", path, " -> ", res$url)
+  invisible(res)
+}
+
+# Post every micro item still queued (`mastodon: queue` in its front
+# matter). Queue an item with micro_new(..., mastodon = TRUE) or add the
+# line by hand.
+mastodon_flush <- function(echo = TRUE, dry_run = FALSE) {
+  paths <- list.files("micro", pattern = "[.]qmd$", full.names = TRUE)
+  queued <- character()
+  for (p in paths) {
+    lines <- readLines(p, warn = FALSE)
+    end <- which(lines == "---")[2]
+    if (is.na(end)) next
+    if (identical(fm_value(lines[2:(end - 1)], "mastodon"), "queue")) {
+      queued <- c(queued, p)
+    }
+  }
+  if (!length(queued)) {
+    message("No queued items.")
+    return(invisible(character()))
+  }
+  message("Posting ", length(queued), " queued item(s).")
+  for (p in queued) micro_toot(p, echo = echo, dry_run = dry_run)
+  invisible(queued)
 }
 
 # ---- Feed pull -> editable micro note ----------------------------------------
@@ -1019,11 +1321,16 @@ feed_guide <- function(render = TRUE) {
 if (sys.nframe() == 0) {
   args <- commandArgs(trailingOnly = TRUE)
   if (length(args) == 0) {
-    stop("Usage: Rscript micro_new.R <note|quote|post> [slug] [tag1,tag2,...]")
+    stop("Usage: Rscript micro_new.R <note|quote|post> [slug] [tag1,tag2,...]\n",
+         "       Rscript micro_new.R toot <slug-or-file>   # post to Mastodon")
   }
-  micro_new(
-    type = args[1],
-    slug = if (length(args) >= 2) args[2],
-    tags = if (length(args) >= 3) strsplit(args[3], ",")[[1]] else character()
-  )
+  if (args[1] == "toot") {
+    micro_toot(args[2])
+  } else {
+    micro_new(
+      type = args[1],
+      slug = if (length(args) >= 2) args[2],
+      tags = if (length(args) >= 3) strsplit(args[3], ",")[[1]] else character()
+    )
+  }
 }

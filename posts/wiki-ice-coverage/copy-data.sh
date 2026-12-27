@@ -13,8 +13,8 @@ DEST="$(dirname "$0")/data"
 
 mkdir -p "$DEST"
 
-cp "$SRC/wiki-link-coverage-fy25-26.rds" "$DEST/"
-cp "$SRC/facilities-geocoded-all.csv"    "$DEST/"
+cp "$SRC/wiki_link_coverage_fy25_26.rds" "$DEST/"
+cp "$SRC/facilities_geocoded_all.csv"    "$DEST/"
 
 echo "Copied 2 data files to $DEST/"
 ls -lh "$DEST/"

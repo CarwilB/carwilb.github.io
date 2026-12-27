@@ -100,6 +100,33 @@ bluesky_thread("https://bsky.app/profile/carwil.bsky.social/post/3n23l4ymeys2c",
 
 Real items made this way: [2026-11-26-waymo-transit-lane] (Mastodon), [2026-11-11-huang-colom-headlines] (Bluesky, then hand-edited: `image-side: right` and a woborders `blog-*` card).
 
+## Posting a micro item to Mastodon — `micro_toot()` / `mastodon_flush()`
+
+```{r}
+#| eval: false
+micro_toot(file, echo = TRUE, dry_run = FALSE, ...)
+mastodon_flush(echo = TRUE, dry_run = FALSE)
+```
+
+Post a micro item to @Carwil@mastodon.online and record the status URL back on the item (`mastodon: <url>`, plus `discuss:` if the item has none). Needs a write-scoped token in `~/.Renviron` as `MASTODON_POST_TOKEN` (`MASTODON_TOKEN` stays read-only).
+
+- Text comes from `description:` when present (direct-to-feed items), otherwise the body; markdown is converted to plain text (links become `text (url)`, images drop out and `image:`/`image2:` are attached as media with alt text).
+- The item's tags are appended as hashtags, spaces removed (`Media and Technology` → `#MediaandTechnology`); `hashtags = FALSE` skips them.
+- Text over ~475 characters posts as a self-reply thread, chunks numbered (n/m); URLs count as 23 chars.
+- Queue workflow: `micro_new(..., mastodon = TRUE)` marks the item `mastodon: queue`; `mastodon_flush()` posts every queued item (run after reviewing them).
+- `dry_run = TRUE` returns the toot chunks and media without posting.
+- `echo = FALSE` appends « to the text, which stops the Bluesky echo.
+
+```{r}
+#| eval: false
+micro_new("note", "my-slug", tags = "transit", mastodon = TRUE)  # create + queue
+micro_toot("my-slug", dry_run = TRUE)                            # preview
+mastodon_flush()                                                 # post the queue
+# or post one item directly:
+micro_toot("micro/2026-12-27-my-slug.qmd")
+# from a terminal: Rscript micro_new.R toot <slug-or-file>
+```
+
 ## `local_pull()` — card for a page already on carwil.net
 
 ```{r}

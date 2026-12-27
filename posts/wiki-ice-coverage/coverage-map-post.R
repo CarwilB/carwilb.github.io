@@ -21,10 +21,10 @@ source("add-carto-tiles.R")
 # ── Load data from local files ───────────────────────────────────────────────
 
 # One row per FY25-FY26 union facility: ADP, page status, facility type
-wc <- readRDS("data/wiki-link-coverage-fy25-26.rds")
+wc <- readRDS("data/wiki_link_coverage_fy25_26.rds")
 
 # Unified geocoded coordinates (Google Maps / Vera / Marshall Project)
-geo_all <- read_csv("data/facilities-geocoded-all.csv", show_col_types = FALSE)
+geo_all <- read_csv("data/facilities_geocoded_all.csv", show_col_types = FALSE)
 
 # ── Color palette: facility type (from facilities-map.R) ────────────────────
 

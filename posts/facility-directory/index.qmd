@@ -23,7 +23,7 @@ facility_tbl <- readRDS("data/facility_tbl.rds")
 # Wikipedia article links: drawn from the wiki-coverage dataset built by the
 # ice-detention pipeline (same data behind the wiki-ice-coverage post).
 # has_page covers articles and redirects; both are linkable Wikipedia pages.
-wiki_coverage <- readRDS("../wiki-ice-coverage/data/wiki-link-coverage-fy25-26.rds")
+wiki_coverage <- readRDS("../wiki-ice-coverage/data/wiki_link_coverage_fy25_26.rds")
 facility_tbl <- facility_tbl |>
   left_join(
     wiki_coverage |> select(canonical_id, has_page, link_target),

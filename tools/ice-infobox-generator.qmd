@@ -39,7 +39,7 @@ facility_crosswalk    <- tar_read(facility_crosswalk)
 
 # Live Wikipedia page status per facility, verified against the live API by
 # the coverage target (R/wiki-coverage.R). Drives the blue/red split below.
-wiki_coverage <- readRDS("data/wiki-link-coverage-fy25-26.rds")
+wiki_coverage <- readRDS("data/wiki_link_coverage_fy25_26.rds")
 ```
 
 ```{r}

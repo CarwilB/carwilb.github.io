@@ -24,7 +24,7 @@ library(dplyr)
 # One row per FY25-FY26 union facility with its FY26 ADP and the status of
 # its Wikipedia article. Produced by the ice-detention targets pipeline
 # (wiki_link_coverage target, R/wiki-coverage.R); copied here by copy-data.sh.
-wc <- readRDS("data/wiki-link-coverage-fy25-26.rds")
+wc <- readRDS("data/wiki_link_coverage_fy25_26.rds")
 
 total_adp <- sum(wc$adp)
 covered <- sum(wc$adp[wc$has_page]) / total_adp

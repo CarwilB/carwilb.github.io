@@ -30,7 +30,7 @@ In FY 2026, Hold Rooms and other Staging facilities account for the largest shar
 
 This analysis is partial in that a small handful of "Unclassified" facilities may have ICE matches which are still being added manually, but you can see in Figure 4 that this is a negligible part of the total.
 
-::: {.callout-note}
+::: callout-note
 This analysis previously used DDP's 20260330 daily-population release (data through March 10, 2026). DDP retroactively revised some records in the 20260806 release, so the two data states differ slightly within the comparison window. We have archived our original through-March analysis.
 :::
 
@@ -83,6 +83,7 @@ scale_y_pop <- function(...) {
   scale_y_continuous(
     labels = comma,
     expand = expansion(mult = c(0, 0.05)),
+    limits = c(0, NA),
     ...
   )
 }
@@ -155,11 +156,7 @@ ggplot(daily_totals_fy26, aes(x = date, y = total_pop)) +
   geom_text(data = fy_labels,
             aes(x = x, y = max(daily_totals_fy26$total_pop) * 1.03, label = label),
             inherit.aes = FALSE, size = 2.8, lineheight = 0.9) +
-scale_y_continuous(
-  labels = comma, 
-  limits = c(0, NA), # Force start at 0, allow NA to automatically set the max
-  expand = expansion(mult = c(0, 0.05)) # Removes the bottom gap, keeps 5% padding at top
-) + 
+  scale_y_pop() + 
   scale_x_date(date_labels = "%b %Y", date_breaks = "3 month") +
   theme_ice() +
   labs(x = NULL, y = "Total detained population")
@@ -438,8 +435,6 @@ peak_fy26 |>
   labs(x = "Peak detained population", y = "Facilities")
 ```
 
-
-
 ### By facility type
 
 Facility types are drawn from the Vera Institute's classification system. "Dedicated" facilities are purpose-built or contractually dedicated to ICE detention. "Non-Dedicated" are county jails and other facilities that also hold ICE detainees. "Hold/Staging" are short-term ERO processing rooms. "Federal" includes BOP prisons and USMS facilities.
@@ -468,7 +463,7 @@ The `r nrow(unmatched_fy26)` unmatched facilities account for an average daily p
 #| fig-height: 4
 ggplot(daily_unmatched, aes(x = date, y = total_pop)) +
   geom_line(linewidth = 0.4) +
-  scale_y_pop(limits = c(0, NA)) +
+  scale_y_pop() +
   scale_x_date(date_labels = "%b %Y", date_breaks = "1 month") +
   theme_ice() +
   labs(x = NULL, y = "Detained population (unmatched facilities)")
@@ -488,7 +483,7 @@ ggplot(monthly_by_type, aes(x = month, y = daily_avg, fill = type_grouped)) +
   scale_x_date(date_labels = "%b %Y", date_breaks = "1 month") +
   scale_fill_manual(values = type_colors_vera, na.value = "#999999") +
   theme_ice() +
-  theme(axis.text.x = element_text(size = rel(0.8))) +
+  theme(axis.text.x = element_text(size = rel(0.7))) +
   labs(x = NULL, y = "Average daily population", fill = "Facility type")
 ```
 
@@ -640,7 +635,7 @@ monthly_dropped_by_type <- monthly_dropped |>
 ggplot(monthly_dropped_by_type, aes(x = month, y = daily_avg, fill = type_grouped)) +
   geom_col() +
   geom_vline(xintercept = as.Date("2026-03-01"), linetype = "dotted") +
-  scale_y_continuous(labels = comma) +
+  scale_y_pop() +
   scale_x_date(date_labels = "%b '%y", date_breaks = "1 month") +
   scale_fill_manual(values = type_colors_vera, na.value = "#999999") +
   theme_ice() +
@@ -658,7 +653,7 @@ ggplot() +
             color = "grey65", linewidth = 0.4) +
   geom_line(data = daily_unmatched, aes(x = date, y = total_pop),
             color = "#1f77b4", linewidth = 0.5) +
-  scale_y_pop(limits = c(0, NA)) +
+  scale_y_pop() +
   scale_x_date(date_labels = "%b %Y", date_breaks = "2 months") +
   theme_ice() +
   labs(x = NULL, y = "Detained population (unmatched facilities)")

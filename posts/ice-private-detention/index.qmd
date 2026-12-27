@@ -1,0 +1,860 @@
+---
+title: "Private operators dominate ICE detention"
+subtitle: "Large private facilities house four out of five ICE detainees"
+description: "Classifying every ICE detention facility by operator — privately run for-profit companies vs. government-operated — with an interactive map of the private operators' footprint."
+author: "Carwil Bjork-James"
+date: 2026-12-19
+image: map-us-fy25-26-private.png
+format:
+  html:
+    toc: true
+    css: ../../_styles/private-detention-tables.css
+execute:
+  echo: false
+  warning: false
+---
+
+ICE's public records categorize facilities by type (e.g., "Dedicated Migrant Detention Center," "Jail/Prison," "Federal Prison"), but the variety of contracts hides the overall truth: most lage detention centers are by private companies, whether contracting directly with ICE or not. This page identifies the privately run facilities and their operators using a combination of ICE's published statistics, the 10-K filings of the two largest private operators (GEO Group and CoreCivic), and other public records. The classification has been verified against news reports and contract announcements.
+
+Of the 65,802 people detained at the beginning of August, more than five out every six were held in large private detention centers. Three corporations carry out the bulk of the imprisoning: the GEO Group (24,040), CoreCivic (17,393), and LaSalle Corrections (6,431).
+
+This page classifies every facility in ICE's published detention statistics for fiscal years 2024, 2025, and 2026 by **operator** (privately run for-profit companies vs. government-operated) and by facility type, then breaks down detainees by average daily population (ADP) size band. A final section breaks the privately run facilities down by operator, and an interactive map shows the private operators' national footprint.
+
+ICE's public records categorize facilities by type (e.g., "Dedicated Migrant Detention Center," "Jail/Prison," "Federal Prison"), but the variety of contracts hides the overall truth: most lage detention centers are by private companies, whether contracting directly with ICE or not. This page identifies the privately run facilities and their operators using a combination of ICE's published statistics, the 10-K filings of the two largest private operators (GEO Group and CoreCivic), and other public records. The classification is verified against news reports and contract announcements.
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+library(stringdist)
+library(stringr)
+```
+
+```{r}
+#| label: classification
+#| message: false
+p <- bind_rows(
+  readRDS("data/facilities_panel.rds") |> filter(fiscal_year != "FY26"),
+  readRDS("data/facilities_panel_interim.rds") |> filter(fiscal_year == "FY26")
+)
+roster <- readRDS("data/facility_roster.rds")
+w <- readRDS("data/facilities-fy25-26-wiki.rds")
+w24 <- readRDS("data/facilities-fy21-24-wiki.rds")
+geo <- readRDS("data/geo_facilities_10k_2025.rds")
+cc <- readRDS("data/corecivic_facilities_10k_2025.rds")
+lasalle <- readr::read_csv("data/prea-facility-time-series.csv", show_col_types = FALSE)
+
+key <- function(x) str_to_lower(x) |> str_replace_all("[^a-z0-9]", "")
+best_match <- function(nm, st, pool) {
+  cand <- pool |> filter(facility_state == st)
+  if (!nrow(cand)) return(NA_real_)
+  d1 <- stringdist(key(nm), key(cand$canonical_name), method = "osa")
+  d2 <- stringdist(key(nm), key(paste(cand$canonical_name, cand$facility_city)), method = "osa")
+  d <- pmin(d1, d2)
+  i <- which.min(d)
+  if (d[i] <= 6) cand$canonical_id[i] else NA_real_
+}
+strip_st <- function(x) str_replace(x, ",\\s*[A-Z]{2}\\s*$", "")
+st_of <- function(x) str_extract(x, "([A-Z]{2})\\s*$")
+
+# GEO Group 10-K rows: fuzzy match on facility name (with city) within state,
+# then manual fills for the facilities ICE/GEO names differently.
+geo_all <- geo |> mutate(nm = strip_st(facility_clean), st = st_of(facility_clean))
+geo_all$id <- map2_dbl(geo_all$nm, geo_all$st, ~best_match(.x, .y, roster))
+geo_manual <- c(
+  "Aurora/CE Processing Center Aurora" = 101,
+  "Broward Transitional Center Deerfield Beach" = 36,
+  "D. Ray James Correctional Facility Folkston" = 139,
+  "Delaney Hall Facility" = 125,
+  "Moshannon Valley Correctional Facility Philipsburg" = 248,
+  "North Florida Detention Facility Sanderson" = 14,
+  "Karnes County Detention Facility Karnes City" = 188,
+  "Rio Grande Processing Center Laredo" = 312,
+  "Coastal Bend Detention Center" = 84,
+  "East Hidalgo Detention Center" = 115,
+  "Val Verde County Detention Facility Del Rio" = 371,
+  "Robert A. Deyton Detention Facility Lovejoy" = 318
+)
+miss <- is.na(geo_all$id)
+geo_all$id[miss] <- geo_manual[geo_all$nm[miss]]
+
+# CoreCivic 10-K rows: same approach; the 10-K spells out state names.
+sn <- tibble(name = state.name, abbr = state.abb) |>
+  bind_rows(tibble(name = "District of Columbia", abbr = "DC"))
+cc_all <- cc |>
+  mutate(nm = facility_clean, st = sn$abbr[match(facility_state, sn$name)])
+cc_all$id <- map2_dbl(cc_all$nm, cc_all$st, ~best_match(.x, .y, roster))
+cc_manual <- c(
+  "Adams County Correctional Center" = 3,
+  "Citrus County Detention Facility" = 1091,
+  "West Tennessee Detention Facility" = 387,
+  "T. Don Hutto Residential Center" = 356
+)
+miss <- is.na(cc_all$id)
+cc_all$id[miss] <- cc_manual[cc_all$nm[miss]]
+
+corp_ids <- unique(c(geo_all$id, cc_all$id, lasalle$canonical_id))
+corp_ids <- corp_ids[!is.na(corp_ids)]
+
+# Management column: FY25-26 union first, FY21-24 union for the rest.
+mgmt <- bind_rows(
+  w |> select(canonical_id, management),
+  w24 |> filter(!canonical_id %in% w$canonical_id) |> select(canonical_id, management)
+)
+mgmt_private_rx <- regex(
+  "GEO Group|The GEO Group|CoreCivic|Corrections Corporation of America|LaSalle|Management & Training|Akima|Ahtna|Acquisition Logistics|Amentum|Asset Protection & Security|Community Education Centers|Emerald",
+  ignore_case = TRUE
+)
+priv <- mgmt |>
+  mutate(
+    mgmt_private = !is.na(management) & str_detect(management, mgmt_private_rx),
+    private = mgmt_private | canonical_id %in% corp_ids | canonical_id %in% c(221, 401, 38, 134, 197, 313, 404)
+  ) |>
+  select(canonical_id, private)
+stopifnot(!any(duplicated(priv$canonical_id)))
+
+# Manual operator assignments verified against news/contract sources:
+# 221 Louisiana ICE Processing = Angola Camp 57, LaSalle-run (Aug 2025 contract);
+# 401 Dilley Processing SAF = line item on the CoreCivic-operated Dilley campus
+# (Detention Reports operator column + CoreCivic FY2025 10-K; corrected from
+# GEO 2026-12-24);
+# 38/197/313/134 (Buffalo, Krome North, Port Isabel, Florence SPCs) = Akima
+# since 2014/2014/2022/2018 (Alaska Public; GAO B-420677; USAspending);
+# 404 Guantánamo Migrant Operations Center = Akima Infrastructure Protection
+# (ICE MOC contract 70CDCR24D00000008, Aug 2024; GAO-27-108665; Durbin
+# congressional oversight report 2026). Camp Six (176) is DoD-run — not flipped.
+assign_operator <- function(cid, management) {
+  case_when(
+    cid %in% geo_all$id[!is.na(geo_all$id)] ~ "GEO Group",
+    cid %in% cc_all$id[!is.na(cc_all$id)] ~ "CoreCivic",
+    cid %in% lasalle$canonical_id[!is.na(lasalle$canonical_id)] ~ "LaSalle Corrections",
+    cid == 221 ~ "LaSalle Corrections",
+    cid == 401 ~ "CoreCivic",
+    cid %in% c(38, 197, 313, 134) ~ "Akima",
+    cid == 404 ~ "Akima",
+    cid == 108 ~ "Amentum Services",
+    !is.na(management) & str_detect(management, regex("GEO", TRUE)) ~ "GEO Group",
+    !is.na(management) & str_detect(management, regex("CoreCivic|Corrections Corporation", TRUE)) ~ "CoreCivic",
+    !is.na(management) & str_detect(management, regex("LaSalle", TRUE)) ~ "LaSalle Corrections",
+    !is.na(management) & str_detect(management, "Management & Training") ~ "Management & Training Corporation",
+    !is.na(management) & str_detect(management, regex("Akima", TRUE)) ~ "Akima",
+    !is.na(management) & str_detect(management, regex("Ahtna", TRUE)) ~ "Ahtna",
+    !is.na(management) & str_detect(management, regex("Acquisition Logistics", TRUE)) ~ "Acquisition Logistics LLC",
+    !is.na(management) & str_detect(management, regex("Asset Protection", TRUE)) ~ "Asset Protection & Security Services",
+    !is.na(management) & str_detect(management, regex("Community Education Centers", TRUE)) ~ "Community Education Centers",
+    !is.na(management) & str_detect(management, regex("Emerald", TRUE)) ~ "Emerald Correctional Management",
+    TRUE ~ NA_character_
+  )
+}
+
+# First day with detainees in DDP daily data, per canonical (legacy codes are
+# excluded so a revived facility is not dated by its predecessor's stray rows).
+# Precomputed in the ice-detention pipeline from the DDP daily population data
+# and the unified DETLOC lookup; regenerate with export-post-data.R in this
+# directory.
+first_day_can <- readRDS("data/first-day-canonical.rds")
+
+# Outlined on the maps: facilities opened or reopened after January 20, 2025.
+# Two cases: (a) dormant through FY25 — ADP below 2 in both FY24 and FY25; (b)
+# first-time facilities with no meaningful ICE-reported population before FY25
+# and no DDP-recorded detainees before the inauguration (e.g. Camp East
+# Montana, whose partial FY25 average is already substantial).
+act <- p |>
+  select(canonical_id, fiscal_year, adp) |>
+  summarise(adp = sum(adp, na.rm = TRUE), .by = c(canonical_id, fiscal_year)) |>
+  pivot_wider(names_from = fiscal_year, values_from = adp) |>
+  # Only facilities reported in FY25 or FY26 (the union the maps show) can be
+  # newly opened or revived; earlier-only facilities would otherwise read 0/0.
+  filter(!is.na(FY25) | !is.na(FY26)) |>
+  transmute(
+    canonical_id,
+    before_fy24 = rowSums(across(all_of(paste0("FY", c(10:17, 19:24)))), na.rm = TRUE),
+    fy24 = replace_na(FY24, 0),
+    fy25 = replace_na(FY25, 0)
+  ) |>
+  left_join(first_day_can, by = "canonical_id") |>
+  transmute(
+    canonical_id,
+    reactivated = (fy24 < 2 & fy25 < 2) |
+      (before_fy24 < 2 & fy25 >= 2 &
+         (is.na(first_day) | first_day >= as.Date("2025-01-20")))
+  )
+
+dat <- p |>
+  filter(fiscal_year %in% c("FY24", "FY25", "FY26")) |>
+  left_join(priv, by = "canonical_id") |>
+  left_join(select(mgmt, canonical_id, mg = management), by = "canonical_id") |>
+  mutate(
+    private = !is.na(private) & private,
+    # The Kansas City hold room carries ICE's private (CDF) contract type but
+    # is run by a municipal government in Kansas: fold it into the jails.
+    category = if_else(
+      private, "Privately run",
+      if_else(facility_type_wiki == "Private Migrant Detention Center",
+              "Jail/Prison", facility_type_wiki)
+    ),
+    operator = assign_operator(canonical_id, mg),
+    band = cut(adp, c(-Inf, 10, 100, Inf),
+               labels = c("<10", "10-99", "100+"), right = FALSE)
+  )
+stopifnot(!any(is.na(dat$operator[dat$private])), !any(is.na(dat$band)))
+```
+
+```{r}
+#| label: table-helpers
+#| include: false
+library(reactable)
+bands <- c("<10", "10-99", "100+")
+cat_levels <- c(
+  "Privately run", "Dedicated Migrant Detention Center",
+  "ICE Migrant Detention Center", "ICE Short-Term Migrant Detention Center",
+  "Jail/Prison", "Federal Prison",
+  "Family Detention Center", "Military Detention Center",
+  "State Migrant Detention Center", "Other"
+)
+op_levels <- c(
+  "GEO Group", "CoreCivic", "LaSalle Corrections",
+  "Management & Training Corporation", "Akima",
+  "Other for-profit"
+)
+
+# Short category definitions shown under the bold category names in the
+# category tables (mirroring the map key).
+cat_defs <- c(
+  "Privately run" = "operated by for-profit prison corporations",
+  "Jail/Prison" = "a government-owned facility ICE uses under an Intergovernmental Service Agreement (IGSA) or a U.S. Marshals Service agreement",
+  "Dedicated Migrant Detention Center" = "an IGSA facility of which ICE generally has exclusive use",
+  "ICE Migrant Detention Center" = "owned by ICE and generally operated by contract detention staff",
+  "ICE Short-Term Migrant Detention Center" = "an ICE holding area for stays of up to 12–16 hours",
+  "Federal Prison" = "operated by the Federal Bureau of Prisons",
+  "Family Detention Center" = "holds family units — adults with children — together",
+  "Military Detention Center" = "a Department of Defense facility used for immigration detention",
+  "State Migrant Detention Center" = "operated by a state government",
+  "Other" = "facilities that fit none of the above categories"
+)
+
+# Exact-color swatches shown to the left of the three main operators in the
+# operator tables (the map's operator palette). Values are CSS classes defined
+# in private-detention-tables.css (background-image, like the facility
+# directory's icons) because reactable cells can't rely on <img> paths here.
+# "Other for-profit" gets none: its table meaning (single-facility operators
+# only) is narrower than the map's.
+op_swatches <- c(
+  "GEO Group" = "swatch-geo",
+  "CoreCivic" = "swatch-corecivic",
+  "LaSalle Corrections" = "swatch-lasalle"
+)
+
+det_cell <- function(adp, pct) {
+  sprintf("%s<br>(%.1f%%)", formatC(round(adp), format = "d", big.mark = ","), pct)
+}
+
+# One row per category/operator: facility counts per band, detainee cells
+# combining ADP and share of all detainees, plus a bolded totals row whose
+# detainee cells show band sums (no shares).
+grid_wide <- function(t, key, levels, total_label) {
+  t <- t |> rename(grp = all_of(key)) |>
+    mutate(det = det_cell(adp, det_share))
+  agg <- t |> group_by(grp) |> summarise(n = sum(n), adp = sum(adp), .groups = "drop")
+  bsum <- t |> group_by(band) |> summarise(n = sum(n), adp = sum(adp), .groups = "drop")
+  wide <- t |>
+    select(grp, band, n, det) |>
+    complete(grp = levels, band = bands) |>
+    filter(grp %in% agg$grp) |>
+    mutate(n = coalesce(n, 0L), det = coalesce(det, "0<br>(0.0%)")) |>
+    pivot_wider(names_from = band, values_from = c(n, det),
+                names_glue = "{band}_{.value}") |>
+    left_join(select(agg, grp, total_adp = adp), by = "grp")
+  if (!is.null(levels)) wide <- wide |> mutate(grp = factor(grp, c(levels, total_label)))
+  fmt_adp <- function(x) formatC(round(x), format = "d", big.mark = ",")
+  total <- tibble(
+    grp = factor(total_label, c(levels, total_label)),
+    `<10_n` = bsum$n[bsum$band == "<10"],
+    `10-99_n` = bsum$n[bsum$band == "10-99"],
+    `100+_n` = bsum$n[bsum$band == "100+"],
+    `<10_det` = fmt_adp(bsum$adp[bsum$band == "<10"]),
+    `10-99_det` = fmt_adp(bsum$adp[bsum$band == "10-99"]),
+    `100+_det` = fmt_adp(bsum$adp[bsum$band == "100+"]),
+    total_adp = sum(agg$adp)
+  )
+  bind_rows(wide, total) |> arrange(grp)
+}
+
+grid_reactable <- function(df, key_name, total_label, extra = NULL,
+                           defs = NULL, swatches = NULL) {
+  cols <- list(
+    grp = colDef(
+      name = key_name, align = "left", minWidth = 220, html = TRUE,
+      cell = function(value) {
+        v <- as.character(value)
+        lab <- ""
+        if (!is.null(swatches)) {
+          sw <- unname(swatches[v])
+          if (!is.na(sw)) {
+            lab <- paste0(
+              lab,
+              "<span class=\"swatch ", sw, "\" role=\"img\"",
+              " aria-label=\"operator color\"></span> "
+            )
+          }
+        }
+        cls <- if (v == "Privately run") " class=\"cat-priv\"" else ""
+        lab <- paste0(lab, "<strong", cls, ">", v, "</strong>")
+        if (!is.null(defs)) {
+          d <- unname(defs[v])
+          if (!is.na(d)) {
+            lab <- paste0(lab, "<br><span class=\"cat-def\">", d, "</span>")
+          }
+        }
+        lab
+      }
+    ),
+    `<10_n` = colDef(name = "<10", format = colFormat(digits = 0), width = 52),
+    `10-99_n` = colDef(name = "10–99", format = colFormat(digits = 0), width = 58),
+    `100+_n` = colDef(name = "≥100", format = colFormat(digits = 0), width = 56),
+    `<10_det` = colDef(name = "<10", html = TRUE, width = 72),
+    `10-99_det` = colDef(name = "10–99", html = TRUE, width = 72),
+    `100+_det` = colDef(name = "≥100", html = TRUE, width = 72),
+    total_adp = colDef(name = "Total ADP", width = 75,
+                       format = colFormat(digits = 0, separators = TRUE))
+  )
+  if (!is.null(extra)) {
+    cols[[extra]] <- colDef(name = "Share of private detainees", width = 188)
+  }
+  reactable(df,
+    columns = cols,
+    columnGroups = list(
+      colGroup(name = "Facilities", columns = c("<10_n", "10-99_n", "100+_n")),
+      colGroup(name = "Detainees (share)",
+               columns = c("<10_det", "10-99_det", "100+_det"))
+    ),
+    sortable = FALSE, searchable = FALSE, filterable = FALSE,
+    pagination = FALSE, compact = TRUE, wrap = FALSE,
+    theme = reactableTheme(
+      tableBodyStyle = list(fontSize = "12px"),
+      headerStyle = list(fontSize = "12px")
+    ),
+    rowClass = JS(sprintf(
+      "function(rowInfo) {
+         var g = rowInfo.row.grp;
+         if (g === '%s') return 'hl-total';
+         var m = { 'GEO Group': 'hl-geo', 'CoreCivic': 'hl-corecivic',
+                   'LaSalle Corrections': 'hl-lasalle' };
+         return m[g] || '';
+       }",
+      total_label))
+  )
+}
+```
+
+## Facilities and detainees by category and size
+
+```{r}
+#| label: tables-data
+#| include: false
+tab <- dat |>
+  group_by(fiscal_year, category, band) |>
+  summarise(n = n(), adp = sum(adp), .groups = "drop") |>
+  group_by(fiscal_year) |>
+  mutate(fac_share = 100 * n / sum(n), det_share = 100 * adp / sum(adp)) |>
+  ungroup()
+op_tab <- dat |>
+  filter(private) |>
+  mutate(
+    operator = if_else(
+      operator %in% c("Acquisition Logistics LLC", "Amentum Services", "Asset Protection & Security Services",
+                      "Community Education Centers", "Emerald Correctional Management"),
+      "Other for-profit", operator
+    )
+  ) |>
+  group_by(fiscal_year, operator, band) |>
+  summarise(n = n(), adp = sum(adp), .groups = "drop") |>
+  group_by(fiscal_year) |>
+  mutate(fac_share = 100 * n / sum(n), det_share = 100 * adp / sum(adp)) |>
+  ungroup()
+```
+::: {.panel-tabset}
+### Fiscal year 2024
+
+```{r}
+#| label: cat-fy24
+grid_wide(tab |> filter(fiscal_year == "FY24"), "category", cat_levels, "All facilities") |>
+  grid_reactable("Category", "All facilities", defs = cat_defs)
+```
+
+### Fiscal year 2025
+
+```{r}
+#| label: cat-fy25
+grid_wide(tab |> filter(fiscal_year == "FY25"), "category", cat_levels, "All facilities") |>
+  grid_reactable("Category", "All facilities", defs = cat_defs)
+```
+
+### Fiscal year 2026
+
+```{r}
+#| label: cat-fy26
+grid_wide(tab |> filter(fiscal_year == "FY26"), "category", cat_levels, "All facilities") |>
+  grid_reactable("Category", "All facilities", defs = cat_defs)
+```
+:::
+
+## The privately run facilities by operator
+
+The operator tables use the same format; the final column re-expresses each operator's detainees as a share of that year's privately run total, so the operator rows decompose the "Privately run" row of the category tables above. Rows are tinted in each operator's map color.
+
+| Operator | Description |
+|:--|:--|
+| **The GEO Group, Inc.** {{< wikilink "GEO Group" >}} | publicly traded corporation (NYSE: GEO) and operator of 95 detention and reentry facilities worldwide, including idle facilities; based in Boca Raton, Florida. |
+| **CoreCivic** {{< wikilink "CoreCivic" >}} | publicly traded corporation (NYSE: CXW) and operator of 44 correctional and detention facilities and 20 residential reentry centers; based in Brentwood, Tennessee. |
+| **LaSalle Corrections** {{< wikilink "LaSalle Corrections" >}} | privately held brand of interrelated companies; family-run prison firm founded in Louisiana in 1997, operating prisons across the South. The FY2025–26 counts include Louisiana ICE Processing, which LaSalle has operated since the end of August 2025. |
+| **Management & Training Corporation** | privately held operator; it operates the Imperial Regional Detention Facility in Calexico, CA, directly for ICE and four other large facilities with local partners. |
+| **Akima** | Alaska Native corporation (owned by NANA Regional Corporation) running the day-to-day operations of four nominally ICE-run service processing centers: Buffalo (Batavia) SPC and Krome North SPC (both since 2014), Florence SPC (since 2018), and Port Isabel (since 2022). These contracts previously belonged to Ahtna, another Alaska Native corporation, and to Asset Protection & Security Services (Florence). A separate Akima subsidiary, Akima Infrastructure Protection, has held the ICE contract for the Guantánamo Bay Migrant Operations Center since August 2024; the adjacent Camp Six, repurposed for immigration detention in 2025, remains a Department of Defense facility. |
+| **Other for-profit** | collects the single-facility operators: Camp East Montana (Fort Bliss), run by Amentum Services (successor to Acquisition Logistics LLC under the task order transferred in March 2026). |
+
+::: {.panel-tabset}
+### Fiscal year 2024
+
+```{r}
+#| label: op-fy24
+d <- grid_wide(op_tab |> filter(fiscal_year == "FY24"), "operator", op_levels, "All privately run")
+den <- sum(d$total_adp[d$grp != "All privately run"])
+d$priv <- sprintf("%.1f%%", 100 * d$total_adp / den)
+d$priv[d$grp == "All privately run"] <- "100.0%"
+grid_reactable(d, "Operator", "All privately run", extra = "priv", swatches = op_swatches)
+```
+
+### Fiscal year 2025
+
+```{r}
+#| label: op-fy25
+d <- grid_wide(op_tab |> filter(fiscal_year == "FY25"), "operator", op_levels, "All privately run")
+den <- sum(d$total_adp[d$grp != "All privately run"])
+d$priv <- sprintf("%.1f%%", 100 * d$total_adp / den)
+d$priv[d$grp == "All privately run"] <- "100.0%"
+grid_reactable(d, "Operator", "All privately run", extra = "priv", swatches = op_swatches)
+```
+
+### Fiscal year 2026
+
+```{r}
+#| label: op-fy26
+d <- grid_wide(op_tab |> filter(fiscal_year == "FY26"), "operator", op_levels, "All privately run")
+den <- sum(d$total_adp[d$grp != "All privately run"])
+d$priv <- sprintf("%.1f%%", 100 * d$total_adp / den)
+d$priv[d$grp == "All privately run"] <- "100.0%"
+grid_reactable(d, "Operator", "All privately run", extra = "priv", swatches = op_swatches)
+```
+::: 
+
+## Map: privately run facilities highlighted
+
+The interactive map shows every facility in the FY25–FY26 union: the 244 FY2026 facilities tabulated above (including the February-snapshot facilities ICE dropped by July) plus 3 county jails that appear only in FY2025 (Alamance County, Bourbon County, and Western Virginia Regional). 
+
+Clicking any facility opens an infobox with its operator or type, its ADP and fiscal-year population history as a bar sparkline (ICE annual statistics in gray, Deportation Data Project daily population in blue where the two differ), its DDP peak, and — when a facility first held detainees on or after January 20, 2025 — the date of that first day. 
+
+:::{.column-screen-inset-right}
+```{r}
+#| label: private-map
+#| warning: false
+library(leaflet)
+library(scales)
+library(htmltools)
+source("add-carto-tiles.R")
+
+# Operator / facility-type palette from render_private_static_map() in the
+# ice-detention pipeline (static-facility-map.R): four red shades for the
+# private operators; the standard facility-type palette, lightly desaturated
+# and lightened, for government-operated facilities.
+private_static_palette <- function() {
+  c(
+    "GEO Group" = "#67000d",
+    "CoreCivic" = "#cb181d",
+    "LaSalle Corrections" = "#ef3b2c",
+    "Other for-profit" = "#fb6a4a",
+    "Jail/Prison" = "#9AA7BA",
+    "Private Migrant Detention Center" = "#D49091",
+    "Dedicated Migrant Detention Center" = "#A9C4A9",
+    "ICE Migrant Detention Center" = "#AA96AE",
+    "ICE Short-Term Migrant Detention Center" = "#E8B7A7",
+    "Family Detention Center" = "#B4968D",
+    "Juvenile Detention Center" = "#82766F",
+    "Federal Prison" = "#E1BCCD",
+    "State Migrant Detention Center" = "#E1CBB0",
+    "Military Detention Center" = "#BAD2C8",
+    "Other" = "#9DB9AD"
+  )
+}
+pal <- private_static_palette()
+u <- w
+geo_csv <- read_csv("data/facilities_geocoded_all.csv", show_col_types = FALSE)
+mgmt2 <- mgmt |> mutate(op = assign_operator(canonical_id, management))
+
+# Popup infobox apparatus from the expanded map (ice-detention-map-expanded):
+# yearly ICE vs. DDP population sparkbars, source badge, peak, first/last year.
+ep_panel <- readRDS("data/expanded_panel.rds")
+
+year_order <- c("FY10", "FY11", "FY12", "FY13", "FY14", "FY15", "FY16",
+                "FY17", "FY19", "FY20", "FY21", "FY22", "FY23", "FY24",
+                "FY25", "FY26")
+
+latest_adp <- ep_panel |>
+  filter(!is.na(adp), adp > 0) |>
+  arrange(canonical_id, desc(fiscal_year)) |>
+  distinct(canonical_id, .keep_all = TRUE) |>
+  transmute(canonical_id, latest_adp = round(adp), adp_fy = fiscal_year)
+
+peak_tbl <- ep_panel |>
+  group_by(canonical_id) |>
+  summarise(
+    ddp_peak = suppressWarnings(max(peak_population, na.rm = TRUE)),
+    .groups = "drop"
+  ) |>
+  mutate(ddp_peak = if_else(is.finite(ddp_peak), ddp_peak, NA_real_))
+peak_fy_tbl <- ep_panel |>
+  filter(!is.na(peak_population), peak_population > 0) |>
+  group_by(canonical_id) |>
+  slice_max(peak_population, n = 1, with_ties = FALSE) |>
+  ungroup() |>
+  transmute(canonical_id, peak_fy = fiscal_year)
+detloc_tbl <- ep_panel |>
+  filter(!is.na(detloc)) |>
+  arrange(canonical_id, desc(fiscal_year)) |>
+  distinct(canonical_id, .keep_all = TRUE) |>
+  transmute(canonical_id, detloc)
+
+# First/last fiscal years with a recorded population. Zero-population rows (a
+# facility code present in DDP data but empty before the facility opened) are
+# excluded, so first_seen reflects the first year detainees were actually held.
+span_tbl <- ep_panel |>
+  filter(!is.na(adp), adp > 0) |>
+  mutate(fy_n = as.integer(str_remove(fiscal_year, "FY"))) |>
+  summarise(
+    first_seen = fiscal_year[which.min(fy_n)],
+    last_seen = fiscal_year[which.max(fy_n)],
+    .by = canonical_id
+  )
+
+map_df <- u |>
+  distinct(canonical_id, facility_name, facility_city, facility_state,
+           facility_type_wiki, adp) |>
+  left_join(priv, by = "canonical_id") |>
+  left_join(select(mgmt2, canonical_id, op), by = "canonical_id") |>
+  left_join(act, by = "canonical_id") |>
+  left_join(latest_adp, by = "canonical_id") |>
+  left_join(peak_tbl, by = "canonical_id") |>
+  left_join(peak_fy_tbl, by = "canonical_id") |>
+  left_join(first_day_can, by = "canonical_id") |>
+  left_join(span_tbl, by = "canonical_id") |>
+  left_join(detloc_tbl, by = "canonical_id")
+stopifnot(!any(is.na(map_df$op[!is.na(map_df$private) & map_df$private])))
+map_df <- map_df |>
+  mutate(
+    private = !is.na(private) & private,
+    map_cat = if_else(
+      private,
+      case_when(
+        op == "GEO Group" ~ "GEO Group",
+        op == "CoreCivic" ~ "CoreCivic",
+        op == "LaSalle Corrections" ~ "LaSalle Corrections",
+        TRUE ~ "Other for-profit"
+      ),
+      if_else(facility_type_wiki == "Private Migrant Detention Center",
+              "Jail/Prison", facility_type_wiki)
+    ),
+    reactivated = coalesce(reactivated, FALSE)
+  ) |>
+  inner_join(select(geo_csv, canonical_id, lat, lon), by = "canonical_id") |>
+  filter(!is.na(lat), !is.na(lon)) |>
+  mutate(
+    radius = rescale(sqrt(adp), to = c(3, 25)),
+    fill_color = unname(pal[map_cat])
+  )
+
+# ── Sparkbar SVG (from facilities-map-post.R in ice-detention-map-expanded) ──
+
+make_expanded_sparkbar <- function(rows, chart_width = 270,
+                                    bar_height = 11, gap = 2) {
+  # rows: tibble with columns fiscal_year, adp, ice_adp, ddp_adp, data_source.
+  # One row per fiscal year: gray base bar up to min(ice_adp, ddp_adp), blue
+  # extension where DDP > ICE, light-grey extension where ICE > DDP.
+  rows <- rows |> arrange(match(fiscal_year, year_order))
+
+  all_vals <- c(
+    rows$ice_adp[!is.na(rows$ice_adp)],
+    rows$ddp_adp[!is.na(rows$ddp_adp)]
+  )
+  max_val <- if (length(all_vals) > 0 && any(all_vals > 0, na.rm = TRUE))
+    max(all_vals, na.rm = TRUE) else 0
+  if (max_val == 0) return("")
+
+  max_val <- max(max_val, 20)
+
+  label_width     <- 36
+  val_label_width <- nchar(format(round(max_val), big.mark = ",")) * 6 + 8
+  bar_area        <- chart_width - label_width - val_label_width
+
+  px <- function(v) if (v > 0) max(2, v / max_val * bar_area) else 0
+
+  bars <- pmap_chr(rows, \(fiscal_year, adp, ice_adp, ddp_adp, data_source, ...) {
+    y <- (match(fiscal_year, rows$fiscal_year) - 1) * (bar_height + gap)
+
+    ice <- coalesce(ice_adp, 0)
+    ddp <- coalesce(ddp_adp, 0)
+    has_both <- str_starts(data_source, "ice_ddp")
+
+    lbl <- sprintf(
+      '<text x="%d" y="%.1f" font-size="9" font-family="sans-serif" fill="#333" text-anchor="end" dominant-baseline="central">%s</text>',
+      label_width - 3, y + bar_height / 2, fiscal_year
+    )
+
+    if (has_both) {
+      base   <- min(ice, ddp)
+      w_base <- px(base)
+      w_ice  <- px(ice)
+      w_ddp  <- px(ddp)
+
+      rect_base <- if (w_base > 0) sprintf(
+        '<rect x="%d" y="%.1f" width="%.1f" height="%d" fill="#6b6b6b" rx="1"/>',
+        label_width, y, w_base, bar_height
+      ) else ""
+      rect_ext <- if (ddp > ice && w_ddp > w_base) sprintf(
+        '<rect x="%.1f" y="%.1f" width="%.1f" height="%d" fill="#4682b4" rx="1"/>',
+        label_width + w_base, y, w_ddp - w_base, bar_height
+      ) else ""
+      rect_red <- if (ice > ddp && w_ice > w_base) sprintf(
+        '<rect x="%.1f" y="%.1f" width="%.1f" height="%d" fill="#d0d0d0" rx="1"/>',
+        label_width + w_base, y, w_ice - w_base, bar_height
+      ) else ""
+
+      primary_val <- max(ice, ddp)
+      w_primary   <- w_ice
+      val_lbl <- if (primary_val > 0) sprintf(
+        '<text x="%.1f" y="%.1f" font-size="8" font-family="sans-serif" fill="#333" dominant-baseline="central">%s</text>',
+        label_width + max(w_primary, w_ddp) + 3, y + bar_height / 2,
+        format(round(primary_val), big.mark = ",")
+      ) else ""
+
+      paste0(lbl, rect_base, rect_ext, rect_red, val_lbl)
+
+    } else {
+      v   <- if (data_source == "ddp_only") ddp else ice
+      col <- if (data_source == "ddp_only") "#4682b4" else "#6b6b6b"
+      w   <- px(v)
+
+      rect <- if (w > 0) sprintf(
+        '<rect x="%d" y="%.1f" width="%.1f" height="%d" fill="%s" rx="1"/>',
+        label_width, y, w, bar_height, col
+      ) else ""
+
+      val_lbl <- if (v > 0) sprintf(
+        '<text x="%.1f" y="%.1f" font-size="8" font-family="sans-serif" fill="#333" dominant-baseline="central">%s</text>',
+        label_width + w + 3, y + bar_height / 2,
+        format(round(v), big.mark = ",")
+      ) else ""
+
+      paste0(lbl, rect, val_lbl)
+    }
+  })
+
+  n_rows       <- nrow(rows)
+  total_height <- n_rows * (bar_height + gap)
+
+  sprintf(
+    '<svg width="%d" height="%d" xmlns="http://www.w3.org/2000/svg">%s</svg>',
+    chart_width, total_height, paste0(bars, collapse = "")
+  )
+}
+
+build_popup_html <- function(row, prows) {
+  sources <- unique(prows$data_source)
+  has_ice <- any(sources %in% c("ice_only", "ice_ddp_agree",
+                                "ice_ddp_diverge_high", "ice_ddp_diverge_low"))
+  has_ddp <- any(sources %in% c("ddp_only", "ice_ddp_agree",
+                                "ice_ddp_diverge_high", "ice_ddp_diverge_low"))
+
+  source_badge <- if (has_ice && has_ddp) {
+    '<span style="background:#e8f0e8;border-radius:3px;padding:1px 4px;font-size:10px;color:#2a5a2a;">ICE + DDP</span>'
+  } else if (has_ddp) {
+    '<span style="background:#e8eef8;border-radius:3px;padding:1px 4px;font-size:10px;color:#1a3a6a;">DDP only</span>'
+  } else {
+    '<span style="background:#f0f0f0;border-radius:3px;padding:1px 4px;font-size:10px;color:#444;">ICE stats only</span>'
+  }
+
+  ddp_note <- if (!has_ddp && has_ice) {
+    '<br><span style="color:#999;font-size:10px;">Not found in DDP daily data</span>'
+  } else if (has_ddp && !has_ice) {
+    '<br><span style="color:#999;font-size:10px;">Absent from ICE annual statistics</span>'
+  } else ""
+
+  status_html <- if (!is.na(row$last_seen) && row$last_seen == "FY26") {
+    '<span style="color:#2a7;font-weight:bold;">Active</span>'
+  } else {
+    '<span style="color:#a55;">Closed</span>'
+  }
+
+  detloc_html <- if (!is.na(row$detloc)) {
+    sprintf('<span style="color:#888;font-size:10px;">DETLOC: %s</span>', row$detloc)
+  } else ""
+
+  cat_line <- sprintf(
+    '<b style="color:%s;">%s: %s</b>', row$fill_color,
+    if (row$private) "Operator" else "Type", htmlEscape(row$map_cat)
+  )
+
+  adp_line <- if (!is.na(row$latest_adp) && row$latest_adp > 0) {
+    sprintf('<br><b>ADP: %s</b> (%s)',
+            format(row$latest_adp, big.mark = ","), row$adp_fy)
+  } else {
+    '<br><span style="color:#999;">No ADP data</span>'
+  }
+
+  peak_line <- if (!is.na(row$ddp_peak) && row$ddp_peak > 0) {
+    sprintf('<br>DDP peak: %s (%s)',
+            format(as.integer(row$ddp_peak), big.mark = ","),
+            row$peak_fy %||% "")
+  } else ""
+
+  first_line <- if (!is.na(row$first_day) &&
+                    row$first_day >= as.Date("2025-01-20")) {
+    sprintf('<br><b>First held detainees: %s %s, %s</b>',
+            format(row$first_day, "%B"),
+            sub("^0", "", format(row$first_day, "%d")),
+            format(row$first_day, "%Y"))
+  } else ""
+
+  chart <- make_expanded_sparkbar(prows)
+
+  chart_legend <- if (has_ice && has_ddp) {
+    '<div style="font-size:9px;color:#666;margin-top:2px;">
+     <span style="display:inline-block;width:10px;height:8px;background:#6b6b6b;margin-right:3px;vertical-align:middle;"></span>ICE&nbsp;
+     <span style="display:inline-block;width:10px;height:8px;background:#4682b4;margin-left:6px;margin-right:3px;vertical-align:middle;"></span>DDP higher&nbsp;
+     <span style="display:inline-block;width:10px;height:8px;background:#d0d0d0;border:1px solid #bbb;margin-left:6px;margin-right:3px;vertical-align:middle;box-sizing:border-box;"></span>DDP lower</div>'
+  } else ""
+
+  chart_section <- if (nchar(chart) > 0) {
+    sprintf(
+      '<div style="margin-top:6px;border-top:1px solid #ddd;padding-top:4px;">
+       <span style="font-size:10px;color:#666;">Population by fiscal year</span>%s<br>%s</div>',
+      chart_legend, chart
+    )
+  } else ""
+
+  sprintf(
+    '<div style="min-width:290px;font-family:sans-serif;font-size:12px;">
+     <b style="font-size:13px;">%s</b> %s<br>
+     %s, %s<br>
+     %s<br>
+     <span style="color:#666;">%s | First: %s | Last: %s</span>
+     %s %s %s%s%s%s</div>',
+    htmlEscape(row$facility_name),
+    source_badge,
+    htmlEscape(coalesce(row$facility_city, "")),
+    htmlEscape(coalesce(row$facility_state, "")),
+    cat_line,
+    status_html,
+    coalesce(row$first_seen, "?"),
+    coalesce(row$last_seen, "?"),
+    adp_line,
+    peak_line,
+    first_line,
+    ddp_note,
+    if (nchar(detloc_html) > 0) paste0("<br>", detloc_html) else "",
+    chart_section
+  )
+}
+
+panel_split <- ep_panel |>
+  filter(canonical_id %in% map_df$canonical_id) |>
+  split(~canonical_id)
+
+popup_html <- map_chr(seq_len(nrow(map_df)), \(i) {
+  row <- as.list(map_df[i, ])
+  prows <- panel_split[[as.character(row$canonical_id)]]
+  if (is.null(prows)) prows <- tibble()
+  build_popup_html(row, prows)
+})
+
+# One group per governance side; reactivated facilities are drawn last with a
+# gold stroke. No hover tooltips (labels disabled by design).
+add_facilities <- function(map, d, pop, group) {
+  a <- d$reactivated
+  map |>
+    addCircleMarkers(
+      data = d[!a, ], lng = ~lon, lat = ~lat, radius = ~radius,
+      color = "#333", weight = 0.8, fillColor = ~fill_color, fillOpacity = 0.85,
+      popup = pop[!a], group = group
+    ) |>
+    addCircleMarkers(
+      data = d[a, ], lng = ~lon, lat = ~lat, radius = ~radius,
+      color = "#ffd700", weight = 2.0, fillColor = ~fill_color, fillOpacity = 0.85,
+      popup = pop[a], group = group
+    )
+}
+
+d_priv <- map_df[map_df$private, ]
+d_pub <- map_df[!map_df$private, ]
+popup_priv <- popup_html[map_df$private]
+popup_pub <- popup_html[!map_df$private]
+
+legend_keys <- intersect(
+  c("GEO Group", "CoreCivic", "LaSalle Corrections", "Other for-profit",
+    "Jail/Prison", "Dedicated Migrant Detention Center",
+    "ICE Migrant Detention Center", "ICE Short-Term Migrant Detention Center",
+    "Federal Prison", "State Migrant Detention Center",
+    "Military Detention Center", "Other"),
+  unique(map_df$map_cat)
+)
+
+private_map <- leaflet(width = "100%", height = 620) |>
+  fitBounds(lng1 = -125, lat1 = 17.5, lng2 = -65, lat2 = 49.5) |>
+  addCartoTiles("CartoDB.Positron") |>
+  add_facilities(d_priv, popup_priv, "Privately run") |>
+  add_facilities(d_pub, popup_pub, "Government-run") |>
+  addLegend(
+    position = "bottomright",
+    colors = unname(pal[legend_keys]),
+    labels = legend_keys,
+    title = "Operator / facility type",
+    opacity = 0.9
+  ) |>
+  addLayersControl(
+    overlayGroups = c("Privately run", "Government-run"),
+    options = layersControlOptions(collapsed = FALSE)
+  )
+private_map
+```
+:::
+
+### Map key
+
+Circle area is proportional to a facility's average daily population (ADP). Privately run facilities appear in four shades of red, darkest to lightest; government-operated facilities keep the muted facility-type palette. The type descriptions shorten ICE's published definitions of its facility contract types.
+
+| Symbol | Category | Description |
+|:---:|:----------|:--------------------------------------|
+| ![](/images/swatch-private-group.svg) | **Privately run** | operated by for-profit prison corporations. |
+| ![](/images/swatch-private-geo.svg) | **The GEO Group, Inc.** | publicly traded corporation (NYSE: GEO) and operator of 95 detention and reentry facilities worldwide, including idle facilities; based in Boca Raton, Florida. |
+| ![](/images/swatch-private-corecivic.svg) | **CoreCivic** | publicly traded corporation (NYSE: CXW) and operator of 44 correctional and detention facilities and 20 residential reentry centers; based in Brentwood, Tennessee. |
+| ![](/images/swatch-private-lasalle.svg) | **LaSalle Corrections** | privately held brand of interrelated companies; family-run prison firm founded in Louisiana in 1997, operating prisons across the South. |
+| ![](/images/swatch-private-other.svg) | **Other for-profit company** | smaller for-profit operators such as Management & Training Corporation, and Akima alongside single-facility companies. |
+| ![](/images/swatch-muted-jail.svg) | **Jail / prison** (IGSA / USMS IGA, plus government-run CDFs) | a government-owned facility ICE uses under an Intergovernmental Service Agreement (IGSA) or a U.S. Marshals Service agreement (USMS IGA). |
+| ![](/images/swatch-muted-digsa.svg) | **Dedicated Migrant Detention Center** (DIGSA) | an IGSA facility of which ICE generally has exclusive use. |
+| ![](/images/swatch-muted-spc.svg) | **ICE Migrant Detention Center** (SPC) | owned by ICE and generally operated by contract detention staff. |
+| ![](/images/swatch-muted-staging.svg) | **ICE Short-Term Migrant Detention Center** (Staging) | an ICE holding area for stays of up to 12–16 hours, generally with no sleeping quarters or showers. |
+| ![](/images/swatch-muted-bop.svg) | **Federal Prison** (BOP) | operated by the Federal Bureau of Prisons. |
+| ![](/images/swatch-muted-state.svg) | **State Migrant Detention Center** | operated by a state government. |
+| ![](/images/swatch-muted-military.svg) | **Military Detention Center** | a Department of Defense facility used for immigration detention. |
+| ![](/images/swatch-muted-other.svg) | **Other** | facilities that fit none of the above categories. |
+| ![](/images/swatch-gold-outline.svg) | **Gold outline** | opened or reopened since January 20, 2025. |
+
+ICE publishes its contract-type definitions in its [ERO Detention Facilities: Authorized Over 72-Hour Facility List](https://www.ice.gov/doclib/detention/Over72HourFacilities.xlsx); the staging definition is from [TRAC's ICE Detention data documentation](https://tracreports.org/phptools/immigration/newdetention/about_data.html). ICE publishes no definition for the state, military, and other categories; those descriptions are ours.
+
+A static print version of this map is [available here](map-us-fy25-26-private.png).
+
+## Data and method
+
+- ICE reports its facility populations in two ways, through periodic public reports on its website, and through reports released under Freedom of Information Act litigation. Data here comes from the former, public reports, but because of uneven reporting, we have had to stitch FY2026 together from three snapshots: July 20, 2025; February 12, 2026; and February 2, 2026. Dozens of facilities appear on some but not all of these data sheets. Altogether, ICE reported 109 facilities in FY2024, 189 in FY2025, and 244 in FY2026. 
+- Facility types are classified into: Jail/Prison, Dedicated Migrant Detention Center, ICE Migrant Detention Center, ICE Short-Term Migrant Detention Center, Private Migrant Detention Center, Federal Prison, Family, Military, State, Other.
+- In this report, **privately run** means operated by a for-profit company under contract to ICE. Operators are identified from the management column of the ICE list article data, cross-checked against corporate and contract sources: the GEO Group FY2025 Annual Report (10-K) facility table, the CoreCivic FY2025 10-K facility table, LaSalle Corrections' PREA annual reports and per-facility surveys, and federal contract records and news reporting for the contractor-operated service processing centers. A small number of of nonprofit or quasi-public operators are treated as government-operated, including the Central Falls Detention Facility Corporation (Wyatt Detention Center) and the Peumansend Creek Regional Jail Authority (Caroline DF). The Kansas City hold room is categorized under ICE's private (CDF) contract type but is run by a municipal government in Kansas, so we treat it as a public jail.
+- On the map, facilities opened or reopened since January 20, 2025 carry a gold outline. This includes facilities either dormant through the inauguration (with ADP below 2 in both FY2024 and early FY2025), or first-time facilities with no ICE-recorded population before FY2025 and no DDP-recorded detainees before the inauguration.
+- In the tables, the three facility columns show the **number of facilities** in each size band. Each detainee cell shows the band's ADP with its share of **all** detainees that year in parentheses — across the whole grid (all categories and bands), these shares sum to 100%. The right-hand column gives each category's total ADP.

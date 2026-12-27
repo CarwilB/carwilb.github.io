@@ -1,0 +1,16 @@
+prea_name,canonical_id,canonical_name,in_annual_reports,adp_cy2021,adp_cy2022,adp_cy2023,adp_cy2024,adp_cy2025,notes
+Fannin County,NA,NA,TRUE,476,480,594,559,578,NA
+Fort Worth City Jail,NA,NA,FALSE,34,38,41,NA,NA,Dropped from the annual-report facility set after CY2023.
+Irwin County,175,Irwin County Detention Center,TRUE,361,354,531,213,336,NA
+Jackson Parrish,178,Jackson Parish Correctional Center,TRUE,470,557,667,846,1127,NA
+Jefferson County,NA,NA,TRUE,304,304,309,311,337,Jefferson County Downtown Jail; no roster match (our Jefferson County Jails are ID/IL).
+LaSalle Parrish,207,Lasalle Correctional Center Olla,TRUE,497,667,703,658,697,CY2023 survey says 703; the 2024 annual report's CY2023 column says 793. Survey value kept.
+Limestone County,215,Limestone County Detention Center,TRUE,650,599,643,656,875,NA
+Parker County,NA,NA,TRUE,345,429,401,447,458,Parker County Jail; no roster match.
+Prairieland Det,302,Prairieland Detention Center,TRUE,300,378,558,558,601,NA
+Richwood Parrish,310,Richwood Correctional Center,TRUE,424,418,418,776,1025,CY2023 survey form is defective (ADP cell filled '18 days'); CY2023 value taken from the 2024 annual report (418).
+River Parrish,314,River Correctional Center,TRUE,262,301,344,514,563,CY2023 survey says 344; the 2024 annual report's CY2023 column says 301 (equals the CY2022 survey value — likely a copy-forward error in the report). Survey value kept.
+Rolling Plains,321,Rolling Plains Detention Center,TRUE,325,350,443,491,472,NA
+San Luis Det,329,San Luis Regional Detention Center,TRUE,572,655,542,362,529,CY2023 survey shows Male 464 / Female 78 with the Total cell unpopulated; 542 = 464+78 and matches the annual report.
+West Texas Det,385,West Texas Detention Facility,TRUE,1066,994,993,1006,958,NA
+Winn Parrish,391,Winn Correctional Center,TRUE,451,776,1003,1411,1431,NA

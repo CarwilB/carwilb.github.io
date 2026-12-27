@@ -1,0 +1,112 @@
+/*
+   Transparent tables + private-operator highlighting for the
+   ice-private-detention post.
+
+   Reactable's background is removed so the page background shows through
+   in both themes. Row highlight tints use the operator colors of the
+   map palette (GEO #67000d, CoreCivic #cb181d, LaSalle #ef3b2c,
+   Other #fb6a4a). Dark-mode text and border tones follow
+   facility-directory-dark.css; reactable injects its theme as
+   runtime-generated rules, so !important is needed to win the cascade.
+*/
+
+.Reactable,
+.Reactable table,
+.Reactable .rt-th,
+.Reactable .rt-td {
+  background-color: transparent !important;
+}
+
+/* Row highlights (classes applied via reactable rowClass). The three main
+   operators get tinted rows; "Privately run" is highlighted as red text
+   (.cat-priv, set in the name cell), and "Other for-profit" stays
+   uncolored — its table meaning is narrower than the map's. */
+.Reactable .cat-priv {
+  color: #cb181d;
+}
+.Reactable .hl-geo {
+  background-color: rgba(103, 0, 13, 0.10) !important;
+}
+.Reactable .hl-corecivic {
+  background-color: rgba(203, 24, 29, 0.09) !important;
+}
+.Reactable .hl-lasalle {
+  background-color: rgba(239, 59, 44, 0.10) !important;
+}
+.Reactable .hl-total {
+  font-weight: 600;
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Category/operator name cells: bold name over a dimmed one-line definition */
+.Reactable .cat-def {
+  font-weight: 400;
+  font-size: 10.5px;
+  color: #666;
+}
+
+/* Exact-color operator swatches (left of the operator names), drawn as
+   background images like the facility directory's icons. Paths are relative
+   to this stylesheet (_styles/ -> ../images/), so they resolve in both
+   local preview and the deployed site. */
+.Reactable .swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: -2px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.Reactable .swatch-geo {
+  background-image: url("../images/swatch-private-geo.svg");
+}
+.Reactable .swatch-corecivic {
+  background-image: url("../images/swatch-private-corecivic.svg");
+}
+.Reactable .swatch-lasalle {
+  background-image: url("../images/swatch-private-lasalle.svg");
+}
+/* The table is built with wrap = FALSE; let the name column wrap so its
+   definition line fits (it is always the first column). */
+.Reactable .rt-td:first-child,
+.Reactable .rt-th:first-child {
+  white-space: normal !important;
+}
+
+/* Dark theme (Quarto toggles body.quarto-dark); reactable is not
+   restyled by Quarto's dark theme, so retint here with transparent
+   backgrounds instead of facility-directory's opaque chrome. */
+body.quarto-dark .Reactable {
+  color: #dee2e6 !important;
+}
+body.quarto-dark .Reactable .rt-th,
+body.quarto-dark .Reactable .rt-td {
+  background-color: transparent !important;
+  border-color: #3d444d !important;
+  color: #dee2e6 !important;
+}
+body.quarto-dark .Reactable .rt-th {
+  color: #adb5bd !important;
+}
+body.quarto-dark .Reactable .cat-def {
+  color: #98a2ac;
+}
+body.quarto-dark .Reactable .rt-tr-highlight {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+}
+body.quarto-dark .Reactable .cat-priv {
+  color: #ff8a8a;
+}
+body.quarto-dark .Reactable .hl-geo {
+  background-color: rgba(140, 29, 40, 0.45) !important;
+}
+body.quarto-dark .Reactable .hl-corecivic {
+  background-color: rgba(203, 24, 29, 0.35) !important;
+}
+body.quarto-dark .Reactable .hl-lasalle {
+  background-color: rgba(239, 59, 44, 0.28) !important;
+}
+body.quarto-dark .Reactable .hl-total {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+}

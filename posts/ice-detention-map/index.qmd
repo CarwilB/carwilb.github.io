@@ -24,23 +24,30 @@ facilities_map
 ```
 :::
 
-### Facility types
+### Map key
 
-| Color        | Type                                              |
-|--------------|---------------------------------------------------|
-| Brown        | Family Detention Center                           |
-| Green        | Dedicated Migrant Detention Center (DIGSA)        |
-| Pink         | Federal Prison (BOP)                              |
-| Blue         | Jail (IGSA / USMS IGA)                            |
-| Purple       | ICE Migrant Detention Center (SPC)                |
-| Orange       | ICE Short-Term Migrant Detention Center (Staging) |
-| Dark Brown   | Juvenile Detention Center                         |
-| Teal (light) | Military Detention Center                         |
-| Red          | Private Migrant Detention Center (CDF)            |
-| Gold         | State Migrant Detention Center                    |
-| Teal (dark)  | Other                                             |
+Circle color indicates facility type; circle area is proportional to a facility's average daily population (ADP). The descriptions are ICE's published definitions of its facility contract types.
 
-Please note that multipe facilities not listed as "private" are subcontracted by these government entities to private prison corporations.
+| Symbol | Facility type | Description |
+|:---:|:----------|:--------------------------------------|
+| ![](/images/swatch-circle-jail.svg) | **Jail** (IGSA / USMS IGA) | A facility owned by a state or political subdivision of a state. ICE uses beds at the facility pursuant to an Intergovernmental Service Agreement with the state or political subdivision (IGSA), or as a rider on a U.S. Marshals Service Intergovernmental Agreement with the same government (USMS IGA). |
+| ![](/images/swatch-circle-cdf.svg) | **Private Migrant Detention Center** (CDF) | A facility that is owned and operated by a private entity and with which ICE contracts directly for immigration detention services. |
+| ![](/images/swatch-circle-digsa.svg) | **Dedicated Migrant Detention Center** (DIGSA) | An IGSA facility of which ICE generally has exclusive use. |
+| ![](/images/swatch-circle-spc.svg) | **ICE Migrant Detention Center** (SPC) | A facility owned by ICE and generally operated by contract detention staff. |
+| ![](/images/swatch-circle-staging.svg) | **ICE Short-Term Migrant Detention Center** (Staging) | A special ICE holding area or staging location that under current ICE detention standards is allowed to temporarily house people for up to 12 or 16 hours. These types of units generally have no sleeping quarters or shower facilities. |
+| ![](/images/swatch-circle-family.svg) | **Family Detention Center** (FAMILY) | A facility holding families in ICE custody. |
+| ![](/images/swatch-circle-juvenile.svg) | **Juvenile Detention Center** | A facility holding minors in ICE custody. |
+| ![](/images/swatch-circle-bop.svg) | **Federal Prison** (BOP) | A facility fully operated under management of the Bureau of Prisons. |
+| ![](/images/swatch-circle-state.svg) | **State Migrant Detention Center** | A facility operated by a state government. |
+| ![](/images/swatch-circle-military.svg) | **Military Detention Center** | A Department of Defense facility used for immigration detention. |
+| ![](/images/swatch-circle-other.svg) | **Other** | Facilities that fit none of the above categories. |
+| ![](/images/swatch-circle-closed.svg) | **Closed facility** | Closed facilities appear in desaturated shades of the same colors, sized by their peak historical ADP. |
+| ![](/images/swatch-circle-centroid.svg) | **Population-weighted center** | The geographic center of all facilities, weighted by ADP, for each fiscal year. |
+| ![](/images/swatch-line-centroid.svg) | **Centroid track** | The path of the population-weighted center across fiscal years. |
+
+ICE publishes definitions for its contract types in its [ERO Detention Facilities: Authorized Over 72-Hour Facility List](https://www.ice.gov/doclib/detention/Over72HourFacilities.xlsx); the staging definition is from [TRAC's ICE Detention data documentation](https://tracreports.org/phptools/immigration/newdetention/about_data.html). ICE publishes no definitions for the family, juvenile, state, military, and other categories; those descriptions are ours.
+
+Please note that multiple facilities not listed as "private" are subcontracted by these government entities to private prison corporations.
 
 ### Data sources
 

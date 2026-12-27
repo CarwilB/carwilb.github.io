@@ -494,9 +494,10 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/ddp-comparison-26/index.html",
       "/posts/facility-directory/index.html",
       "/posts/wiki-ice-coverage/index.html",
+      "/posts/ice-private-detention/index.html",
+      "/posts/ddp-comparison-26/index.html",
       "/posts/deadly-rural-indigenous.html",
       "/posts/superintelligence-alternate-hypotheses.html",
       "/posts/naza.html",
@@ -750,6 +751,12 @@
     "listing": "/tags/immigration.html",
     "items": [
       "/micro/2026-12-17-ice-detention-map-commons.html"
+    ]
+  },
+  {
+    "listing": "/tags/gadi-eisenkot.html",
+    "items": [
+      "/micro/2026-12-19-eisenkot-continues-strikes.html"
     ]
   }
 ]
