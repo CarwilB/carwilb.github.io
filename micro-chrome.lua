@@ -160,8 +160,28 @@ function Pandoc(doc)
       card[#card + 1] = '<div class="feed-bloglink-dek">' .. esc(bdek) .. "</div>"
     end
     card[#card + 1] = "</div></div>"
-    doc.blocks[#doc.blocks + 1] =
-      pandoc.RawBlock("html", table.concat(card, "\n"))
+    local card_block = pandoc.RawBlock("html", table.concat(card, "\n"))
+    -- Inline placement: a body paragraph reading exactly {{blogcard}}
+    -- is replaced by the card; with no marker it lands at the end.
+    local placed = false
+    for bi, blk in ipairs(doc.blocks) do
+      if blk.t == "Para" and pandoc.utils.stringify(blk) == "{{blogcard}}" then
+        doc.blocks[bi] = card_block
+        placed = true
+        break
+      end
+    end
+    if not placed then
+      doc.blocks[#doc.blocks + 1] = card_block
+    end
+  end
+
+  -- Keep the {{blogcard}} marker out of meta descriptions (og/twitter
+  -- cards read them verbatim).
+  local mdesc = stringify(doc.meta.description)
+  if mdesc ~= "" and mdesc:find("blogcard", 1, true) then
+    local clean = mdesc:gsub("%s*%{%{blogcard%}%}%s*", " "):gsub("%s+", " ")
+    doc.meta.description = pandoc.MetaInlines({ pandoc.Str(clean) })
   end
 
   -- wide-image front matter is NOT rendered on the standalone page:

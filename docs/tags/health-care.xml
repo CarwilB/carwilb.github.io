@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwil.net/tags/health-care.html</link>
+<atom:link href="https://carwil.net/tags/health-care.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Sun, 27 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>GAO Report exposes huge failures in healthcare for ICE detainees</title>
+  <link>https://carwil.net/months/2026-12.html#feed-2026-12-27-ice-gao-healthcare</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout">
+<div class="micro-main">
+<p><span class="lead-accent">Last October ICE stopped processing medical reimbursements for detainee health care for eight months.</span> No fiscal year 2026 claims were processed until October 12, of this year, eleven months after the year began.</p>
+<p><img src="https://carwil.net/images/micro/2026-12-27-ice-gao-healthcare-1.png" class="img-fluid" alt="A horizontal timeline titled 'Figure 7: Timeline of U.S. Immigration and Customs Enforcement’s (ICE) Lapse in Medical Claims Processing.' The timeline spans monthly from Oct. 2025 through Nov. 2026 (labeled: Oct. 2025, Nov., Dec., Jan. 2026, Feb., Mar., Apr., May, June, Jul., Aug., Sept., Oct., Nov.) and marks six key dates with vertical lines leading to text descriptions above the bar:"></p>
+<p>This collapse of medical reimbursement came just as ICE was detaining immigrants more broadly. ICE detainees are less criminal, older, and sicker than every before.</p>
+<p>Oncology, elder care, dementia care are now serious needs.</p>
+<p>These medical specialties with long waiting times and an imperfect fit with the geography of detention facilities now had to contend with not being paid for months or years.</p>
+<p>The GAO reports: “Officials told us they received correspondence from providers who stated they would no longer provide care to detained individuals and hospitals that stated they would only provide care to detained individuals through the emergency room”</p>
+<p>The predictable consequence of this scenario is premature death of detainees with chronic health conditions.</p>
+<p><img src="https://carwil.net/images/micro/2026-12-27-ice-gao-healthcare-2.png" class="img-fluid" alt="One example of a possible “extreme risk” event includes a scenario where a detained noncitizen has a chronic medical condition and emergency room staff recommend outpatient management for the condition. After a delay in obtaining an appointment due to scheduling issues, the individual’s condition worsens, resulting in irreversible impairment such as loss of a limb, vision, or death. An example of a “low risk” event includes a scenario where a detained noncitizen misses a specialist appointment but does not have any adverse health outcomes, and their appointment is rescheduled for the following week."></p>
+<p>The list of deaths in ICE detention, which reached a record 33 people this year, is littered with deaths of people who needed routine medication or care for chronic symptoms that were allowed to progress to fatal levels.<br>
+<a href="https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention">https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention</a></p>
+<p>National level failures in the ICE medical system, including the 8 to 11-month pause in paying for off-site detainee health care, clearly contributed to these deaths.</p>
+<p>Detailed reporting from the General Accounting Office: <a href="https://www.gao.gov/assets/gao-27-108039.pdf">https://www.gao.gov/assets/gao-27-108039.pdf</a></p>
+<p>Senator Patty Murray (D-WA) highlighting the major findings: <a href="https://www.murray.senate.gov/murray-sounds-alarm-on-watchdog-report-on-deteriorating-medical-care-of-people-detained-by-ice/">https://www.murray.senate.gov/murray-sounds-alarm-on-watchdog-report-on-deteriorating-medical-care-of-people-detained-by-ice/</a></p>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+</div>
+<div class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">27 Dec 2026</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/ice.html">ICE</a><a class="feed-tag micro-tag" href="../tags/health-care.html">health care</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-12.html">December 2026</a>
+</div>
+</div>
+
+ ]]></description>
+  <category>ICE</category>
+  <category>health care</category>
+  <guid>https://carwil.net/months/2026-12.html#feed-2026-12-27-ice-gao-healthcare</guid>
+  <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://carwil.net/images/micro/2026-12-27-ice-gao-healthcare-1.png" medium="image" type="image/png" height="70" width="144"/>
+</item>
+</channel>
+</rss>

@@ -13,10 +13,11 @@ library(htmltools)
 library(leaflet.extras)
 
 source("add-carto-tiles.R")
+source("map-controls.R")
 
 # ── Load data from local RDS files ──────────────────────────────────────────
 
-facilities_geocoded_full <- readRDS("data/facilities_geocoded_full.rds")
+facilities_panel_geocoded <- readRDS("data/facilities_panel_geocoded.rds")
 facility_presence        <- readRDS("data/facility_presence.rds")
 facilities_panel         <- readRDS("data/facilities_panel.rds")
 
@@ -124,15 +125,23 @@ make_adp_sparkbar <- function(adp_values, fy_labels, chart_width = 260,
 build_popup_html <- function(row, adp_wide_joined, fy_cols) {
   cid <- row$canonical_id
 
+  operator_line <- if (!is.null(row$operator) && !is.na(row$operator) &&
+                       nzchar(row$operator)) {
+    sprintf('<b style="color:%s;">Operator: %s</b><br>',
+            operator_popup_color(row$operator), htmlEscape(row$operator))
+  } else ""
+
   header <- sprintf(
     '<div style="min-width:280px; font-family:sans-serif; font-size:12px;">
      <b style="font-size:13px;">%s</b><br>
      %s, %s<br>
      <span style="color:#666;">Type: %s</span><br>
+     %s
      <span style="color:#666;">%s | First seen: %s | Last seen: %s</span>',
     htmlEscape(row$canonical_name),
     htmlEscape(row$facility_city), htmlEscape(row$facility_state),
     htmlEscape(row$facility_type_wiki %||% "Unknown"),
+    operator_line,
     ifelse(row$status == "open",
            '<span style="color:#2a7;font-weight:bold;">Open</span>',
            '<span style="color:#a55;">Closed</span>'),
@@ -166,7 +175,7 @@ build_popup_html <- function(row, adp_wide_joined, fy_cols) {
 
 fy_levels <- grep("^FY", names(facility_presence), value = TRUE)
 
-map_df <- facilities_geocoded_full |>
+map_df <- facilities_panel_geocoded |>
   filter(!is.na(lat), !is.na(lon)) |>
   left_join(
     facility_presence |> select(canonical_id, first_seen, last_seen),
@@ -218,7 +227,7 @@ popup_html <- map_chr(seq_len(nrow(map_data)), \(i) {
 centroid_by_fy <- facilities_panel |>
   filter(!is.na(adp), adp > 0) |>
   inner_join(
-    facilities_geocoded_full |> select(canonical_id, lat, lon),
+    facilities_panel_geocoded |> select(canonical_id, lat, lon),
     by = "canonical_id"
   ) |>
   filter(!is.na(lat), !is.na(lon)) |>
@@ -311,8 +320,8 @@ facilities_map <- leaflet() |>
     label = ~fiscal_year,
     group = "ADP Centroid"
   ) |>
-  addLegend(
-    position = "bottomright",
+  add_map_chrome() |>
+  add_collapsible_legend(
     colors = legend_colors,
     labels = legend_types,
     title = "Facility Type",

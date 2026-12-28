@@ -10,7 +10,24 @@
 <atom:link href="https://carwil.net/tags/anthropology.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Mon, 26 Oct 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>On “solving” sciences, and uncertainty principles</title>
+  <link>https://woborders.blog/2026/12/20/solving-science-uncertainty-principles/</link>
+  <description>Featured Photo: A clockwork orery from Wunderkammer, Lonsdale Street, Melbourne, Victoria, Australia / Photograph CC-BY Caspia Jackmanson Heads up, this may be the most abstract thing I have ever written on this blog; I hope you follow it and find it interesting.</description>
+  <category>anthropology</category>
+  <category>science</category>
+  <category>the future</category>
+  <category>chaos theory</category>
+  <category>consciousness</category>
+  <category>epistemology</category>
+  <category>Generative AI</category>
+  <category>philosophy</category>
+  <category>physics</category>
+  <guid>https://woborders.blog/2026/12/20/solving-science-uncertainty-principles/</guid>
+  <pubDate>Sun, 20 Dec 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://carwil.net/images/posts/orery_44309453880_87046d69f1_k.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>Threads of ethnography and anticolonialism</title>
   <link>https://carwil.net/months/2026-10.html#feed-2026-10-26-leiris-1951</link>
@@ -24,7 +41,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>Since August, I’ve been following the threads of a time when the Art world in Paris intertwined with both ethnography and anticolonialism, when one-and-the-same ethnographers could be both colonialist looters and antifascist resisters, when a surrealist manifesto declared “Freedom is a word in Vietnamese,” when Caribbean anti-colonial poets became surrealists, when a surrealist poet became a secretary of an ethnographic expedition that looted sacred artifacts and then the confessor who revealed the looting in print, and then after the war befriend the Martinican resistants demanding independence.</p>
 <p>Eventually, I’ll work this reading into new writing, but I have to share this stupendous bit of text written in 1951:</p>
@@ -40,7 +57,7 @@
 <p>— Preface to 1951 edition of L’Afrique Fantôme, Michel Leiris</p>
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">26 Oct 2026</div>
 <div class="feed-meta-label">Tags</div>
@@ -48,7 +65,7 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-10.html">October 2026</a>
-</aside>
+</div>
 </div>
 
  ]]></description>
@@ -56,7 +73,7 @@
   <category>colonialism</category>
   <category>Michel Leiris</category>
   <guid>https://carwil.net/months/2026-10.html#feed-2026-10-26-leiris-1951</guid>
-  <pubDate>Mon, 26 Oct 2026 05:00:00 GMT</pubDate>
+  <pubDate>Mon, 26 Oct 2026 07:00:00 GMT</pubDate>
 </item>
 <item>
   <title>“The fumes of sacrilege”: Retracing colonial theft in the Dakar–Djibouti Mission</title>
@@ -71,7 +88,7 @@
   <category>Musée du quai Branly</category>
   <category>Paul Rivet</category>
   <guid>https://woborders.blog/2026/09/06/sacrilege-retracing-dakar/</guid>
-  <pubDate>Sun, 06 Sep 2026 05:00:00 GMT</pubDate>
+  <pubDate>Sun, 06 Sep 2026 07:00:00 GMT</pubDate>
   <media:content url="https://carwil.net/images/posts/mission_dakar_djibouti_map_minotaure_no2.png" medium="image" type="image/png" height="41" width="144"/>
 </item>
 </channel>

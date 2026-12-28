@@ -1,0 +1,29 @@
+---
+date: "2026-12-27"
+title: "Private ICE facilities are concentrated in a few states: Political implications"
+description: |
+  The concentration of ICE detention in just five corporations is mirrored by [concentration of private ICE detention facilities in a small number of states]{.lead-accent}. This has tremendous political implications.
+
+  ![](/images/micro/2026-12-27-private-ice-states.png)
+type: note
+categories: [ICE, electoral politics, Texas, Georgia]
+mastodon: "https://mastodon.online/@Carwil/117862190937405998"
+toot-limit: 300
+discuss: 
+ - "https://mastodon.online/@Carwil/117862190937405998"
+ - "https://bsky.app/profile/carwil.bsky.social/post/3n5pelap2le24"
+---
+
+The concentration of ICE detention in [just five corporations](micro/2026-12-27-private-operator-thread.qmd) is mirrored by concentration in a small number of states.
+
+![](/images/micro/2026-12-27-private-ice-states.png)
+
+::: {#electoral-politics}
+Privately run detention facilities are clustered by states, with 27.4% of early August detainees in Texas alone.
+
+The changes in state government in Texas and Georgia could have big implications for oversight of detention conditions, or even local government collaboration with ICE.
+:::
+
+In January 2027, three quarters of private facilities and 71% of detainees will be in states with Democratic governors, including new trifectas in four states.
+
+![](/images/micro/2026-12-27-private-ice-trifectas.png)

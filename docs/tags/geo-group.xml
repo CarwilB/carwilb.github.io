@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>carwil.net</title>
+<link>https://carwil.net/tags/geo-group.html</link>
+<atom:link href="https://carwil.net/tags/geo-group.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Sun, 27 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>Private ICE detention operators are highly concentrated</title>
+  <link>https://carwil.net/months/2026-12.html#feed-2026-12-27-private-operator-thread</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<header class="micro-topbar">
+<a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
+
+</header>
+<div class="micro-layout">
+<div class="micro-main">
+<p><span class="lead-accent">Private prison operators dominate ICE detention…</span></p>
+<p>Of the 65,802 people in US immigration detention around August 1, more than five out every six were held in large private detention centers. The data and maps behind these numbers: <a href="../posts/ice-private-detention/">Privately run ICE detention, mapped</a>.</p>
+<p>Three corporations carry out the bulk of the imprisoning: the GEO Group (24,040), CoreCivic (17,393), and LaSalle Corrections (6,431). Management &amp; Training Corporation and Akima also hold thousands of imprisoned immigrants in multiple facilities.</p>
+<p>But the leading role of private prison companies is anything but obvious in ICE detention statistics. Nearly every category of detention can be carried out by private operators.</p>
+<div id="geo-group">
+<p>The GEO Group runs 15 “contract detention facilities” for ICE, but run another dozen detention centers on behalf of the US Marshals Service, the states of Florida and Louisiana, county and parish governments, and ICE itself under a different type of contract.</p>
+<p><img src="https://carwil.net/posts/ice-private-detention/map-geo-facilities.png" class="img-fluid" data-alt-file="/posts/ice-private-detention/map-geo-facilities-alt.txt" alt="Map titled &quot;GEO Group facilities in the United States&quot; and subtitled &quot;Scaled by design capacity from GEO's FY2025 Form 10-K • color shows the facility category&quot;. The map shows 88 GEO Group facilities as circles sized by design capacity, drawn over a light-gray map of the contiguous states with a bordered Alaska inset; a legend lists facility categories and capacity sizes. Circle fill colors indicate the facility category: red, Houses ICE detainees (29 facilities); grey, Other inmates (21 facilities); blue, Transitional / re-entry center (38 facilities). 4 facilities with no capacity listed in the 10-K are drawn as small hollow circles. Labeled cities, by state: Alabama — Columbiana. Alaska (Alaska inset) — Anchorage, Bethel, Fairbanks, Nome. Arizona — Florence, Kingman, Phoenix. California — Adelanto, Bakersfield, El Centro, El Monte, Long Beach, Los Angeles, McFarland, Oakland, San Diego, San Francisco. Colorado — Aurora, Colorado Springs, Littleton. Florida — Milton, Moore Haven, Pompano Beach, Sanderson, South Bay, Tampa. Georgia — Folkston, Lovejoy, Milledgeville. Indiana — New Castle, Plainfield. Kansas — Leavenworth. Louisiana — Alexandria, Basile, Jena, Pine Prairie. Michigan — Baldwin. Nevada — Las Vegas. New Jersey — Newark. New Mexico — Albuquerque, Hobbs, Los Lunas, Santa Rosa. New York — Bronx. North Carolina — Winton. Oklahoma — Hinton. Pennsylvania — Chester, Philadelphia, Philipsburg, Reading, Scranton. South Dakota — Rapid City. Texas — Beaumont, Big Spring, Brackettville, Brownsville, Conroe, Del Rio, Eagle Pass, Edinburg, Falfurrias, Houston, Karnes City, La Villa, Laredo, Pearsall, Robstown. Utah — Salt Lake City. Washington — Tacoma. Wyoming — Casper."></p>
+</div>
+<div id="corecivic">
+<p>CoreCivic’s ICE detainees make up about a quarter of its prisoners and a larger share of its profits.</p>
+<p>CoreCivic on Quarter 2: “financial results exceeded our expectations, driven by lower operating costs and slightly higher populations from U.S. Immigration and Customs Enforcement (ICE).” https://ir.corecivic.com/news-releases/news-release-details/corecivic-reports-second-quarter-2026-financial-results</p>
+<p><img src="https://carwil.net/posts/ice-private-detention/map-corecivic-facilities.png" class="img-fluid" data-alt-file="/posts/ice-private-detention/map-corecivic-facilities-alt.txt" alt="Map titled &quot;CoreCivic facilities in the United States&quot; and subtitled &quot;Design capacity from CoreCivic's FY2025 Form 10-K • circle color shows the facility category&quot;. The map shows 64 CoreCivic facilities as circles sized by design capacity, drawn over a light-gray map of the contiguous states; a legend lists facility categories and capacity sizes. Circle fill colors indicate the facility category: red, Houses ICE detainees (23 facilities); grey, Other inmates (21 facilities); blue, Transitional / re-entry center (20 facilities). Labeled cities, by state: Arizona — Eloy, Florence. California — California City, San Diego. Colorado — Burlington, Commerce City, Denver, Englewood, Las Animas, Longmont, Olney Springs, Walsenburg. Florida — Lake City, Lecanto. Georgia — Alamo, Lumpkin, Millen, Nicholls. Kansas — Leavenworth. Kentucky — Beattyville, St. Mary. Minnesota — Appleton. Mississippi — Adams County, Tutwiler. Montana — Shelby. Nevada — Pahrump. New Jersey — Elizabeth. New Mexico — Estancia, Milan. North Carolina — Raleigh. Ohio — Conneaut, Youngstown. Oklahoma — Cushing, Oklahoma City, Tulsa, Watonga. Tennessee — Clifton, Hartsville, Mason, Whiteville. Texas — Corpus Christi, Del Valle, Dilley, Eden, El Paso, Fort Worth, Houston, Hutchins, Laredo, Taylor. Virginia — Farmville, Newport News, Norfolk. Wyoming — Cheyenne."></p>
+</div>
+<div id="lasalle-corrections">
+<p>LaSalle Corrections, a privately-held prison corporation, essentially began as a middle-man operation.</p>
+<p>It occupied a niche created by Louisiana’s willingness to contract out its prison system, but only to parish-affiliated entities. Then it pivoted to ICE as a second major customer.</p>
+<p><img src="https://carwil.net/posts/ice-private-detention/map-lasalle-2024.png" class="img-fluid" data-alt-file="/posts/ice-private-detention/map-lasalle-2024-alt.txt" alt="Map titled &quot;LaSalle Corrections detention facilities&quot;. The map shows 15 LaSalle Corrections detention facilities as circles sized by total average daily population (ADP) reported in the company's 2024 Prison Rape Elimination Act annual report, drawn over a light-gray map of four states: Arizona, Georgia, Louisiana, and Texas; a legend lists ICE custody categories and population sizes. Circle fill colors indicate ICE custody in 2024: red, ICE detainees only (5 facilities); orange, ICE + other agencies (2 facilities); grey, No ICE detainees recorded (8 facilities). Fort Worth City Jail was dropped from the 2024 report but is still operated by LaSalle Corrections; it is mapped at its 2023 population. Labeled facilities, by state: Arizona — San Luis. Georgia — Irwin. Louisiana — Jackson, LaSalle, Richwood, River, Winn. Texas — Fannin, Fort Worth, Jefferson, Limestone, Parker, Prairieland, Rolling Plains, West Texas."></p>
+</div>
+<p>Consider what the small number of providers means for corporate accountability within the ICE system…</p>
+<p>Suppose Congress or a future administration decided that routine medical neglect resulting in immigrant deaths was disqualifying for an ICE contractor, the entire system would grind to a halt.</p>
+<p>Similarly if substandard living conditions were held against the operators of detention facilities, there would be a rapid suspension of nearly the entire system.</p>
+
+
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+
+</div>
+<div class="feed-bloglink">
+<a class="feed-bloglink-thumb" href="../posts/ice-private-detention/index.html"><img src="https://carwil.net/posts/ice-private-detention/map-us-fy25-26-private.png" alt="" loading="lazy"></a>
+<div class="feed-bloglink-main">
+<div class="feed-kicker">Carwil.net</div>
+<div class="feed-bloglink-title"><a href="../posts/ice-private-detention/index.html">Privately run ICE detention, mapped</a></div>
+</div></div>
+</div>
+<div class="micro-meta">
+<div class="feed-meta-label">Posted</div>
+<div class="micro-posted">27 Dec 2026</div>
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags"><a class="feed-tag micro-tag" href="../tags/ice.html">ICE</a><a class="feed-tag micro-tag" href="../tags/corecivic.html">CoreCivic</a><a class="feed-tag micro-tag" href="../tags/geo-group.html">GEO Group</a><a class="feed-tag micro-tag" href="../tags/lasalle-corrections.html">LaSalle Corrections</a></div>
+<div class="feed-meta-label">Browse</div>
+<a href="../feed.html">The whole feed</a>
+<a href="../months/2026-12.html">December 2026</a>
+</div>
+</div>
+
+ ]]></description>
+  <category>ICE</category>
+  <category>CoreCivic</category>
+  <category>GEO Group</category>
+  <category>LaSalle Corrections</category>
+  <guid>https://carwil.net/months/2026-12.html#feed-2026-12-27-private-operator-thread</guid>
+  <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

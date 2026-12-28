@@ -16,6 +16,7 @@ library(htmltools)
 library(leaflet.extras)
 
 source("add-carto-tiles.R")
+source("map-controls.R")
 
 # ── Load data ────────────────────────────────────────────────────────────────
 
@@ -243,6 +244,12 @@ build_popup_html_expanded <- function(row, panel_rows) {
   # row: one row from map_df
   # panel_rows: expanded_panel rows for this canonical_id (pre-filtered)
 
+  operator_line <- if (!is.null(row$operator) && !is.na(row$operator) &&
+                       nzchar(row$operator)) {
+    sprintf('<b style="color:%s;">Operator: %s</b><br>',
+            operator_popup_color(row$operator), htmlEscape(row$operator))
+  } else ""
+
   sources <- unique(panel_rows$data_source)
   has_ice <- any(sources %in% c("ice_only","ice_ddp_agree",
                                   "ice_ddp_diverge_high","ice_ddp_diverge_low"))
@@ -308,6 +315,7 @@ build_popup_html_expanded <- function(row, panel_rows) {
      <b style="font-size:13px;">%s</b> %s<br>
      %s, %s<br>
      <span style="color:#666;">Type: %s</span><br>
+     %s
      <span style="color:#666;">%s | First: %s | Last: %s</span>
      %s %s %s%s%s</div>',
     htmlEscape(row$canonical_name),
@@ -315,6 +323,7 @@ build_popup_html_expanded <- function(row, panel_rows) {
     htmlEscape(coalesce(row$facility_city, "")),
     htmlEscape(coalesce(row$facility_state, "")),
     htmlEscape(coalesce(row$facility_type_wiki, "Unknown")),
+    operator_line,
     status_html,
     coalesce(row$first_seen, "?"),
     coalesce(row$last_seen, "?"),
@@ -523,8 +532,8 @@ facilities_map_expanded <- leaflet() |>
     label       = ~fiscal_year,
     group       = "ADP Centroid"
   ) |>
-  addLegend(
-    position = "bottomright",
+  add_map_chrome() |>
+  add_collapsible_legend(
     colors   = legend_colors,
     labels   = legend_types,
     title    = "Facility Type",

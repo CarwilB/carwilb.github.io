@@ -93,6 +93,9 @@ for (const item of items) {
   const href = /\.qmd$/.test(String(rawHref))
     ? String(rawHref).replace(/\.qmd$/, ".html")
     : rawHref;
+  // Front-matter `continue-anchor:` sends the "Continue reading" link to
+  // a mid-page anchor instead of the top of the item's page.
+  const continueHref = href + (item["continue-anchor"] ? "#" + item["continue-anchor"] : "");
   const itemId = itemAnchor(item);
   const ym = dateMatch ? dateMatch[1] + "-" + dateMatch[2] : "";
   if (monthFilter && ym !== monthFilter) continue;
@@ -147,6 +150,7 @@ for (const item of items) {
 <div class="feed-item-main">
 <div class="feed-kicker"><%= item.kicker || "Longer post" %></div>
 <h2 class="feed-post-title"><a href="<%- href %>"><%= item.title %></a></h2>
+```
 <%= item.description || "" %>
 ```{=html}
 <div class="feed-actions"><a href="<%- href %>">Read →</a><% if (item.subscribe) { %> <a href="<%- item.subscribe %>">Subscribe</a><% } %></div>
@@ -189,8 +193,25 @@ for (const item of items) {
 <% if (item.image && !item.image2) { %>
 <div class="feed-inline-media<% if (item["image-side"] === "right") { %> feed-inline-media-right<% } %>"><a class="lightbox" href="<%- item.image %>" data-gallery="<%= itemId %>"<% if (item["image-alt"]) { %> data-glightbox="title: <%= String(item["image-alt"]).replace(/[;:]/g, " ") %>"<% } %>><img src="<%- item.image %>"<% if (item["image-alt"]) { %> alt="<%= item["image-alt"] %>"<% } %> loading="lazy"></a></div>
 <% } %>
+<% // Inline blog-card placement: a line reading {{blogcard}} in the
+   // description splits the text and the blog-* card renders at the
+   // marker (blank lines around it keep the card a raw-HTML block);
+   // without a marker the card renders at the bottom. %>
+<% var dparts = (item.description && item["blog-url"] && String(item.description).indexOf("blogcard") >= 0) ? String(item.description).split(/[ \t]*\{\{blogcard\}\}[ \t]*\n?/) : null; %>
 ```
-<%= item.description || "" %>
+<% if (dparts) { %><% for (var di = 0; di < dparts.length; di++) { %><% if (di) { %>
+
+<div class="feed-bloglink">
+<% if (item["blog-image"]) { %><a class="feed-bloglink-thumb" href="<%- item["blog-url"] %>"><img src="<%- item["blog-image"] %>" alt="" loading="lazy"></a><% } %>
+<div class="feed-bloglink-main">
+<div class="feed-kicker"><%= item["blog-kicker"] || "Carwil without Borders" %></div>
+<div class="feed-bloglink-title"><a href="<%- item["blog-url"] %>"><%= item["blog-title"] %></a></div>
+<% if (item["blog-dek"]) { %><div class="feed-bloglink-dek"><%= item["blog-dek"] %></div><% } %>
+</div>
+</div>
+
+<% } %><%= dparts[di] %><% } } else { %>
+<%= item.description || "" %><% } %>
 ```{=html}
 <% if (type === "quote") { %>
 <div class="feed-quote">
@@ -213,9 +234,9 @@ for (const item of items) {
 </div>
 <% } %>
 <% if (!item["wide-image"]) { %><% if (showContinue) { %>
-<p class="feed-continue"><a href="<%- href %>">Continue reading →</a></p>
+<p class="feed-continue"><a href="<%- continueHref %>">Continue reading →</a></p>
 <% } %>
-<% if (item["blog-url"]) { %>
+<% if (item["blog-url"] && !dparts) { %>
 <div class="feed-bloglink">
 <% if (item["blog-image"]) { %><a class="feed-bloglink-thumb" href="<%- item["blog-url"] %>"><img src="<%- item["blog-image"] %>" alt="" loading="lazy"></a><% } %>
 <div class="feed-bloglink-main">
@@ -259,9 +280,9 @@ for (const item of items) {
 </div>
 <div class="feed-item-tail">
 <% if (showContinue) { %>
-<p class="feed-continue"><a href="<%- href %>">Continue reading →</a></p>
+<p class="feed-continue"><a href="<%- continueHref %>">Continue reading →</a></p>
 <% } %>
-<% if (item["blog-url"]) { %>
+<% if (item["blog-url"] && !dparts) { %>
 <div class="feed-bloglink">
 <% if (item["blog-image"]) { %><a class="feed-bloglink-thumb" href="<%- item["blog-url"] %>"><img src="<%- item["blog-image"] %>" alt="" loading="lazy"></a><% } %>
 <div class="feed-bloglink-main">

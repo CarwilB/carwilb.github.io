@@ -12,7 +12,9 @@ blog-title: "ICE detention facilities in red on Wikipedia"
 blog-dek: "Mapping Wikipedia articles on immigration detention and how you can help complete the picture"
 blog-kicker: "Carwil.net"
 continue: true
-discuss: https://mastodon.online/deck/@Carwil/117803345602816265
+discuss: 
+ - "https://mastodon.online/@Carwil/117803345602816265"
+ - "https://bsky.app/profile/carwil.bsky.social/post/3n4vacfip7j23"
 ---
 
 [Mapping the immigration detention landscape across the past four presidents]{.lead-accent}, one sees almost as much continuity as change. <br><br> When those future Americans look, imagining they were always against this… we'll have to ask how that opposition showed under Obama and Biden as well as Trump. <br><br> The pullback in immigration enforcement under Biden didn't really happen until the pandemic, and the most troubling facilities stayed open amid continued patterns of neglect and abuse. The Trump II boom is real and ongoing.

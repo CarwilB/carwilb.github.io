@@ -555,13 +555,19 @@ bluesky_thread <- function(post_url,
 # `discuss:` yet, the status URL becomes its Discuss link. Text is taken
 # from the item's `description:` when present (direct-to-feed items),
 # otherwise from the body; markdown is converted to plain text and items
-# over ~475 chars are posted as a self-reply thread. `image:`/`image2:`
-# front matter is attached as media with its alt text. The item's tags
+# over ~300 chars (per toot, URLs count as 23) are posted as a
+# self-reply thread. Images come from
+# `image:`/`image2:` front matter AND any image embedded in the body,
+# uploaded as media (max 4 per status, spread across the thread) with
+# alt text from image-alt:, `alt-file="..."`, `fig-alt="..."`, the
+# ![bracket alt], or the image's sidecar <stem>-alt.txt file (see
+# alt-file.lua). The item's tags
 # are appended as hashtags (spaces removed; `hashtags = FALSE` to skip).
 # Echoing: your Mastodon->Bluesky bridge echoes posts unless the text
 # contains «, so `echo = FALSE` adds one to suppress the echo.
 
 MASTODON_INSTANCE <- "https://mastodon.online"
+SITE_BASE <- "https://carwil.net"
 
 mastodon_write_token <- function() {
   tok <- Sys.getenv("MASTODON_POST_TOKEN")
@@ -599,6 +605,8 @@ toot_nchar <- function(x) {
 # hashtags/mentions stay as typed.
 md_to_toot <- function(md) {
   x <- md
+  x <- gsub("(?m)^\\s*:::.*$", "", x, perl = TRUE)  # fenced-div markers
+  x <- gsub("<br\\s*/?>", "\n\n", x, ignore.case = TRUE)  # line breaks
   x <- gsub("!\\[[^\\]]*\\]\\([^)]*\\)(\\{[^}]*\\})?", "", x, perl = TRUE)  # images
   x <- gsub("(?m)^\\s*/images/\\S+\\s*$", "", x, perl = TRUE)               # bare paths
   x <- gsub("<(https?://[^>]+)>", "\\1", x)                                  # autolinks
@@ -607,6 +615,8 @@ md_to_toot <- function(md) {
   for (h in links) {
     t <- sub("^\\[([^\\]]+)\\].*$", "\\1", h, perl = TRUE)
     u <- sub("^\\[[^\\]]+\\]\\(([^)\\s]+)\\)$", "\\1", h, perl = TRUE)
+    # Site-relative links must be absolute in a toot.
+    if (grepl("^/", u)) u <- paste0(SITE_BASE, u)
     repl <- if (trimws(t) == trimws(u)) u else paste0(t, " (", u, ")")
     x <- sub(h, repl, x, fixed = TRUE)
   }
@@ -667,50 +677,137 @@ toot_split <- function(text, limit = 475) {
 
 # Low-level poster: text -> one status, or a self-reply thread when the
 # text needs several. `images` are uploaded to /api/v2/media first (alt
-# text from `alts`) and attached to the first status. Returns the root
-# status (its $url is the thread's public permalink).
+# text from `alts`) and spread across the thread, max 4 per status.
+# Returns the root status (its $url is the thread's public permalink).
+# Upload images to Mastodon (/api/v2/media) with alt text; returns media
+# ids. Mastodon's alt-text limit is 1500 characters: longer alt is cut at
+# the last sentence boundary before 1400.
+mastodon_upload <- function(images, alts, token) {
+  ids <- character()
+  for (i in seq_along(images)) {
+    mp <- list(file = curl::form_file(images[i]))
+    alt <- if (i <= length(alts) && !is.na(alts[i]) && nzchar(alts[i])) alts[i] else ""
+    if (nchar(alt) > 1400) {
+      cut <- substr(alt, 1, 1400)
+      m <- gregexpr("[.!?][]\"')]* ", cut)[[1]]
+      ends <- m[m > 0] + attr(m, "match.length") - 1
+      alt <- if (length(ends) && max(ends) > 200) {
+        substr(cut, 1, max(ends))
+      } else {
+        paste0(cut, "…")
+      }
+    }
+    if (nzchar(alt)) mp$description <- alt
+    m <- mastodon_call("/api/v2/media", "POST", token, multipart = mp)
+    ids <- c(ids, m$id)
+    Sys.sleep(1)  # v2 media processes asynchronously; give it a moment
+  }
+  ids
+}
+
+# Lay out toot units from blocks. A block (list(text=, ids=, attach=))
+# becomes one or more toots; its media rides on the first ("first") or
+# last ("last") toot of the block, max 4 per toot (Mastodon's maximum).
+# `limit` is the per-toot character budget (URLs count as 23); 300 keeps
+# the Mastodon->Bluesky echo clean. Numbering (~8 chars) fits inside it.
+toot_plan <- function(blocks, number = TRUE, limit = 300) {
+  limit <- if (number) limit - 8 else limit
+  units <- list()
+  for (b in blocks) {
+    chs <- if (nzchar(trimws(b$text %||% ""))) {
+      toot_split(b$text, limit = limit)
+    } else ""
+    chs <- if (length(chs)) chs else ""
+    # $tail (e.g. appended hashtags) rides on the block's last toot,
+    # added after chunking so it may exceed the soft limit.
+    if (!is.null(b$tail) && nzchar(b$tail) && length(chs)) {
+      chs[length(chs)] <- paste0(chs[length(chs)], b$tail)
+    }
+    # Media tokens: real ids once uploaded; file-name labels before that
+    # (dry-run previews), distributed by the same walk either way.
+    ids <- b$ids %||% character()
+    labels <- b$labels %||% character()
+    use_ids <- length(ids) > 0
+    tokens <- if (use_ids) ids else labels
+    unit_tok <- rep(list(character()), length(chs))
+    if (length(tokens)) {
+      # Media rides on the block's LAST toot unless attach = "first".
+      walk <- if (identical(b$attach, "first")) {
+        seq_along(chs)
+      } else rev(seq_along(chs))
+      k <- 1
+      for (tok in tokens) {
+        if (length(unit_tok[[walk[k]]]) >= 4 && k < length(walk)) k <- k + 1
+        unit_tok[[walk[k]]] <- c(unit_tok[[walk[k]]], tok)
+      }
+    }
+    for (ci in seq_along(chs)) {
+      units[[length(units) + 1]] <- list(
+        text = chs[ci],
+        ids = if (use_ids) unit_tok[[ci]] else character(),
+        labels = if (!use_ids) unit_tok[[ci]] else character()
+      )
+    }
+  }
+  units <- Filter(function(u) nzchar(trimws(u$text)) || length(u$ids), units)
+  if (!length(units)) stop("Nothing to post: the text is empty after conversion.")
+  if (number && length(units) > 1) {
+    n <- length(units)
+    units <- lapply(seq_len(n), function(i) {
+      list(text = paste0(units[[i]]$text, "\n\n(", i, "/", n, ")"),
+           ids = units[[i]]$ids,
+           labels = units[[i]]$labels)
+    })
+  }
+  units
+}
+
+# Low-level poster: text -> one status, or a self-reply thread when the
+# text needs several. `images` are uploaded to /api/v2/media first (alt
+# text from `alts`) and attached to the first status. Alternatively pass
+# `blocks`, a list of list(text=, images=, alts=, attach=) — each block
+# posts as its own toot(s) with its media riding on its first/last toot,
+# which keeps an embedded image in the same toot as its paragraph.
+# Returns the root status (its $url is the thread's public permalink).
 mastodon_post <- function(text,
                           images = character(),
                           alts = character(),
                           visibility = c("public", "unlisted", "private"),
                           language = "en",
                           number = TRUE,
-                          sleep = 1) {
+                          sleep = 1,
+                          blocks = NULL,
+                          limit = 300) {
   visibility <- match.arg(visibility)
   token <- mastodon_write_token()
-  numbered <- number
-  chunks <- toot_split(text, limit = if (numbered) 465 else 475)
-  if (length(chunks) > 1 && numbered) {
-    chunks <- paste0(chunks, "\n\n(", seq_along(chunks), "/", length(chunks), ")")
+  if (is.null(blocks)) {
+    blocks <- list(list(text = text, images = images, alts = alts,
+                        attach = "first"))
   }
-  if (!length(chunks)) stop("Nothing to post: the text is empty after conversion.")
-
-  ids <- character()
-  for (i in seq_along(images)) {
-    mp <- list(file = curl::form_file(images[i]))
-    if (i <= length(alts) && !is.na(alts[i]) && nzchar(alts[i])) {
-      mp$description <- alts[i]
-    }
-    m <- mastodon_call("/api/v2/media", "POST", token, multipart = mp)
-    ids <- c(ids, m$id)
-    Sys.sleep(1)  # v2 media processes asynchronously; give it a moment
+  for (bi in seq_along(blocks)) {
+    blocks[[bi]]$ids <- mastodon_upload(
+      sub("^/", "", blocks[[bi]]$images %||% character()),
+      blocks[[bi]]$alts %||% character(), token
+    )
   }
+  units <- toot_plan(blocks, number = number, limit = limit)
 
   root <- NULL
   prev <- NULL
-  for (i in seq_along(chunks)) {
-    form <- list(status = chunks[i], visibility = visibility, language = language)
+  for (i in seq_along(units)) {
+    form <- list(status = units[[i]]$text, visibility = visibility, language = language)
     if (!is.null(prev)) form$in_reply_to_id <- prev$id
-    if (i == 1 && length(ids)) {
-      form <- c(form, stats::setNames(as.list(ids),
-                                      rep("media_ids[]", length(ids))))
+    if (length(units[[i]]$ids)) {
+      grp <- units[[i]]$ids
+      form <- c(form, stats::setNames(as.list(grp),
+                                      rep("media_ids[]", length(grp))))
     }
     prev <- mastodon_call("/api/v1/statuses", "POST", token, form = form)
     if (is.null(root)) root <- prev
-    message("Posted ", i, "/", length(chunks), ": ", prev$url)
+    message("Posted ", i, "/", length(units), ": ", prev$url)
     Sys.sleep(sleep)
   }
-  invisible(list(url = root$url, id = root$id, statuses = length(chunks)))
+  invisible(list(url = root$url, id = root$id, statuses = length(units)))
 }
 
 # Pull a `field: |` block scalar out of front-matter lines (used for
@@ -743,11 +840,126 @@ fm_set <- function(lines, field, value) {
   lines
 }
 
+# Alt text for one image, from its markdown hit ("" for front-matter
+# images): alt-file="..." > fig-alt="..." > ![bracket alt] > sidecar
+# <image-stem>-alt.txt (same convention the alt-file.lua filter applies
+# when rendering the page). Paths are project-root relative; a leading /
+# is ignored.
+alt_for_image <- function(path, hit = "") {
+  grab <- function(pat) {
+    v <- sub(pat, "\\1", hit, perl = TRUE)
+    if (!identical(v, hit) && nzchar(v)) v else ""
+  }
+  af <- grab('^.*?alt-file="([^"]*)".*$')
+  if (nzchar(af)) {
+    p <- sub("^/", "", af)
+    if (file.exists(p)) {
+      return(trimws(paste(readLines(p, warn = FALSE), collapse = "\n")))
+    }
+    message("alt-file not found for ", path, ": ", af)
+  }
+  fa <- grab('^.*?fig-alt="([^"]*)".*$')
+  if (nzchar(fa)) return(fa)
+  ba <- grab('^!\\[([^\\]]*)\\].*$')
+  if (nzchar(ba)) return(ba)
+  stem <- sub("\\.[a-zA-Z0-9]+$", "", sub("^/", "", path))
+  sidecar <- paste0(stem, "-alt.txt")
+  if (file.exists(sidecar)) {
+    return(trimws(paste(readLines(sidecar, warn = FALSE), collapse = "\n")))
+  }
+  ""
+}
+
+# Split markdown into blocks at embedded images: each block gathers
+# consecutive text paragraphs plus any images that trail them (an image
+# belongs to the paragraph above it). Returns list(text=, images=,
+# alts=) with alt text resolved per image; front-matter images should be
+# prepended to the first block's images/alts by the caller.
+toot_blocks <- function(md, lead_own = TRUE) {
+  paras <- trimws(unlist(strsplit(md, "\n[ \t]*\n+")))
+  paras <- paras[nzchar(paras)]
+  blocks <- list()
+  text <- character()
+  imgs <- list()  # list(path=, hit=)
+  flushed_lead <- !lead_own
+  flush <- function() {
+    if (!length(text) && !length(imgs)) return(invisible())
+    paths <- vapply(imgs, function(x) x$path, "")
+    hits <- vapply(imgs, function(x) x$hit, "")
+    blocks[[length(blocks) + 1]] <<- list(
+      text = paste(text, collapse = "\n\n"),
+      images = paths,
+      alts = if (length(paths)) {
+        unlist(mapply(alt_for_image, paths, hits, USE.NAMES = FALSE))
+      } else character()
+    )
+    text <<- character()
+    imgs <<- list()
+    # Any flush completes lead handling — without this, an
+    # image-triggered flush is followed by a bogus one-paragraph flush.
+    flushed_lead <<- TRUE
+  }
+  for (p in paras) {
+    if (grepl("^!\\[[^\\]]*\\]\\([^)\\s]+\\)", p, perl = TRUE)) {
+      imgs[[length(imgs) + 1]] <- list(
+        path = sub("^!\\[[^\\]]*\\]\\(([^)\\s]+)\\).*$", "\\1", p, perl = TRUE),
+        hit = p
+      )
+    } else {
+      # The lead paragraph always stands alone as its own toot.
+      if (length(imgs)) flush()
+      if (!flushed_lead && length(text)) flush()
+      text <- c(text, p)
+    }
+  }
+  flush()
+  blocks
+}
+
+# Escape a literal string for a perl regex.
+re_escape <- function(x) gsub("[][\\\\{}()*+?.$^|]", "\\\\\\0", x, perl = TRUE)
+
+# Hashtag tag words inline where they appear in toot text — "the GEO
+# Group (24,040)" -> "the #GEOGroup (24,040)" — case-insensitive, at
+# word boundaries, never inside URLs. Returns the text and, per tag,
+# whether it was found (so unfound tags can be appended elsewhere).
+tag_inline_hashtags <- function(text, tags) {
+  used <- logical(length(tags))
+  for (ti in order(nchar(tags), decreasing = TRUE)) {
+    tag <- tags[ti]
+    # URL spans (recomputed per tag: earlier replacements shift offsets)
+    urls <- gregexpr("https?://[^\\s)]+", text, perl = TRUE)[[1]]
+    u_start <- urls[urls > 0]
+    u_end <- u_start + attr(urls, "match.length")[urls > 0] - 1
+    words <- strsplit(tag, "\\s+")[[1]]
+    pat <- paste0("(?<![#[:alnum:]_])",
+                  paste(re_escape(words), collapse = "\\s+"),
+                  "(?![[:alnum:]_])")
+    m <- gregexpr(pat, text, perl = TRUE, ignore.case = TRUE)[[1]]
+    if (m[1] < 0) next
+    lens <- attr(m, "match.length")
+    in_url <- if (length(u_start)) {
+      m <= u_end & (m + lens - 1) >= u_start
+    } else rep(FALSE, length(m))
+    starts <- m[!in_url]
+    lens <- lens[!in_url]
+    if (!length(starts)) next
+    repl <- paste0("#", gsub("\\s+", "", tag))
+    for (j in rev(seq_along(starts))) {
+      text <- paste0(substr(text, 1, starts[j] - 1), repl,
+                     substr(text, starts[j] + lens[j], nchar(text)))
+    }
+    used[ti] <- TRUE
+  }
+  list(text = text, used = used)
+}
+
 # Post one micro item to Mastodon. `file` may be a path, a slug, or a
 # partial file name under micro/. With `dry_run = TRUE`, returns the
 # toot text and media without posting. The status URL is written back as
 # `mastodon:` and, when the item has no Discuss link yet, as `discuss:`.
 micro_toot <- function(file, echo = TRUE, hashtags = TRUE, dry_run = FALSE, ...) {
+  dots <- list(...)
   path <- file
   if (!file.exists(path)) {
     exact <- file.path("micro", paste0(sub("[.]qmd$", "", file), ".qmd"))
@@ -766,36 +978,88 @@ micro_toot <- function(file, echo = TRUE, hashtags = TRUE, dry_run = FALSE, ...)
   fm <- lines[2:(end - 1)]
   body <- trimws(paste(lines[(end + 1):length(lines)], collapse = "\n"))
 
-  text <- fm_block(fm, "description") %||% body
+  # Per-item toot length override (`toot-limit:` front matter). Raising
+  # it can bind paragraphs into a single toot; Mastodon's hard cap is
+  # 500, and the Bluesky echo truncates at 300.
+  if (is.null(dots$limit)) {
+    tl <- fm_value(fm, "toot-limit")
+    if (!is.null(tl)) dots$limit <- as.integer(tl)
+  }
+
+  # Toot text: the `description:` block when present, else the body —
+  # unless `toot-source: body` opts out (use it when `description:` is
+  # only a shortened feed excerpt; the toot then posts the full body).
+  text <- if (identical(fm_value(fm, "toot-source"), "body")) {
+    body
+  } else {
+    fm_block(fm, "description") %||% body
+  }
   if (!nzchar(trimws(text))) stop("No text to post in ", path)
 
-  imgs <- c(fm_value(fm, "image"), fm_value(fm, "image2"))
-  imgs <- imgs[!is.na(imgs) & nzchar(imgs)]
-  alts <- c(fm_value(fm, "image-alt"), fm_value(fm, "image2-alt"))
-  alts <- alts[!is.na(alts)]
-  local_imgs <- sub("^/", "", imgs)
+  # Toot blocks: text runs between embedded images, each image attached
+  # to the paragraph group it trails (so a map lands in the same toot as
+  # its text). Front-matter image:/image2: lead the first block instead.
+  # Fenced-div markers (:::) and the {{blogcard}} card marker are page
+  # structure, not toot content.
+  src_text <- text
+  toot_src <- trimws(gsub("(?m)^\\s*\\{\\{blogcard\\}\\}\\s*$", "",
+                          gsub("(?m)^\\s*:::.*$", "", src_text, perl = TRUE),
+                          perl = TRUE))
+  blocks <- toot_blocks(toot_src)
+  blocks <- lapply(blocks, function(b) {
+    b$text <- md_to_toot(b$text)
+    b
+  })
+  fm_imgs <- c(fm_value(fm, "image"), fm_value(fm, "image2"))
+  fm_imgs <- fm_imgs[!is.na(fm_imgs) & nzchar(fm_imgs)]
+  fm_alts <- c(fm_value(fm, "image-alt"), fm_value(fm, "image2-alt"))
+  fm_alts <- fm_alts[!is.na(fm_alts)]
+  if (length(fm_imgs)) {
+    blocks[[1]]$images <- c(fm_imgs, blocks[[1]]$images %||% character())
+    blocks[[1]]$alts <- c(fm_alts, blocks[[1]]$alts %||% character())
+    blocks[[1]]$attach <- "first"
+  }
 
-  out_text <- md_to_toot(text)
-  # Append the item's tags as hashtags (spaces removed) so the toot is
-  # discoverable; e.g. "Media and Technology" -> #MediaandTechnology.
+  # Tags: hashtag tag words inline wherever they appear in the toot
+  # text; tags that never appear are appended to the END OF THE FIRST
+  # toot (user's choice, 2026-12-27) via the block's $tail, which is
+  # added after chunking so it can push that toot past the 300-char
+  # soft limit (still far under Mastodon's 500).
   if (hashtags) {
     cats <- fm_categories(fm)
-    if (length(cats)) {
-      tags <- unique(paste0("#", gsub("[^\\p{L}\\p{N}-]+", "",
-                                       gsub("\\s+", "", cats), perl = TRUE)))
-      out_text <- paste0(out_text, "\n\n", paste(tags, collapse = " "))
+    used <- logical(length(cats))
+    for (bi in seq_along(blocks)) {
+      if (!length(cats)) break
+      res <- tag_inline_hashtags(blocks[[bi]]$text, cats)
+      blocks[[bi]]$text <- res$text
+      used <- used | res$used
+    }
+    remaining <- cats[!used]
+    if (length(remaining)) {
+      blocks[[1]]$tail <- paste0(
+        "\n\n",
+        paste0("#", gsub("[^\\p{L}\\p{N}-]+", "",
+                         gsub("\\s+", "", remaining), perl = TRUE),
+               collapse = " ")
+      )
     }
   }
-  if (!echo && !grepl("«", out_text, fixed = TRUE)) {
-    out_text <- paste0(out_text, " «")
+  last <- length(blocks)
+  if (!echo && !grepl("«", paste(sapply(blocks, `[[`, "text"), collapse = " "),
+                      fixed = TRUE)) {
+    blocks[[last]]$text <- paste0(blocks[[last]]$text, " «")
   }
 
   if (dry_run) {
-    return(list(path = path, chunks = toot_split(out_text), images = local_imgs,
-                alts = alts))
+    blocks <- lapply(blocks, function(b) {
+      b$labels <- basename(b$images %||% character())
+      b
+    })
+    units <- toot_plan(blocks, number = TRUE, limit = dots$limit %||% 300)
+    return(list(path = path, blocks = blocks, units = units))
   }
 
-  res <- mastodon_post(out_text, images = local_imgs, alts = alts, ...)
+  res <- do.call(mastodon_post, c(list(blocks = blocks), dots))
   lines <- fm_set(lines, "mastodon", res$url)
   if (!length(grep("^discuss:", lines[2:(which(lines == "---")[2] - 1)]))) {
     lines <- fm_set(lines, "discuss", res$url)
@@ -824,9 +1088,31 @@ mastodon_flush <- function(echo = TRUE, dry_run = FALSE) {
     message("No queued items.")
     return(invisible(character()))
   }
-  message("Posting ", length(queued), " queued item(s).")
-  for (p in queued) micro_toot(p, echo = echo, dry_run = dry_run)
-  invisible(queued)
+  message(if (dry_run) "Previewing " else "Posting ",
+          length(queued), " queued item(s).")
+  previews <- list()
+  for (p in queued) {
+    res <- micro_toot(p, echo = echo, dry_run = dry_run)
+    if (dry_run) {
+      cat("=== ", p, " ===\n", sep = "")
+      for (b in res$blocks) {
+        if (length(b$images)) {
+          cat("[media: ", paste(basename(b$images), collapse = ", "),
+              "]\n", sep = "")
+        }
+      }
+      for (i in seq_along(res$units)) {
+        u <- res$units[[i]]
+        med <- if (length(u$labels)) paste(u$labels, collapse = ", ") else ""
+        cat("---- toot ", i, "/", length(res$units), " (media: ",
+            if (nzchar(med)) med else "none", ") ----\n", sep = "")
+        cat(u$text, "\n")
+      }
+      cat("\n")
+      previews[[length(previews) + 1]] <- res
+    }
+  }
+  invisible(if (dry_run) previews else queued)
 }
 
 # ---- Feed pull -> editable micro note ----------------------------------------

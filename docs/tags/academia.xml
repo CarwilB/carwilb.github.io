@@ -10,7 +10,7 @@
 <atom:link href="https://carwil.net/tags/academia.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Mon, 01 Jun 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 01 Jun 2026 07:00:00 GMT</lastBuildDate>
 <item>
   <title>Where Wikipedia fits in my research life</title>
   <link>https://carwil.net/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</link>
@@ -24,7 +24,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>… is the subject of this short interview segment I did at WikiConference North America 2025. The interview was with the team creating <a href="https://rabbitholedoc.substack.com/">Rabbbit Hole</a>, a documentary on Wikipedia currently in the final stages of production.</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/mEzqHIF-sjo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
@@ -36,7 +36,7 @@
 
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">1 Jun 2026</div>
 <div class="feed-meta-label">Tags</div>
@@ -44,7 +44,7 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-06.html">June 2026</a>
-</aside>
+</div>
 </div>
 
  ]]></description>
@@ -54,7 +54,7 @@
   <category>Rabbit Hole documentary</category>
   <category>research</category>
   <guid>https://carwil.net/months/2026-06.html#feed-2026-06-01-wikipedia-in-my-research</guid>
-  <pubDate>Mon, 01 Jun 2026 05:00:00 GMT</pubDate>
+  <pubDate>Mon, 01 Jun 2026 07:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

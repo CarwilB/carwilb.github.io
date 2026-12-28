@@ -322,11 +322,11 @@
   </url>
   <url>
     <loc>https://carwil.net/tools/ice-infobox-generator.html</loc>
-    <lastmod>2026-12-15T19:39:28.680Z</lastmod>
+    <lastmod>2026-12-24T16:44:16.278Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/micro/2026-11-26-waymo-transit-lane.html</loc>
-    <lastmod>2026-12-14T17:05:49.178Z</lastmod>
+    <lastmod>2026-12-28T05:46:18.333Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/micro/2026-06-01-wikipedia-in-my-research.html</loc>
@@ -346,7 +346,7 @@
   </url>
   <url>
     <loc>https://carwil.net/micro/2026-11-02-tab-stash-zotero.html</loc>
-    <lastmod>2026-12-14T16:53:53.610Z</lastmod>
+    <lastmod>2026-12-28T05:46:18.273Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/micro/2026-12-04-go-see-naza.html</loc>
@@ -354,7 +354,7 @@
   </url>
   <url>
     <loc>https://carwil.net/micro/2026-12-17-ice-detention-map-commons.html</loc>
-    <lastmod>2026-12-18T20:37:49.381Z</lastmod>
+    <lastmod>2026-12-28T05:46:18.393Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/tools/us-aa-census-wikitext.html</loc>
@@ -374,7 +374,7 @@
   </url>
   <url>
     <loc>https://carwil.net/months/index.html</loc>
-    <lastmod>2026-12-21T14:28:26.511Z</lastmod>
+    <lastmod>2026-12-28T05:47:08.999Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/months/2026-06.html</loc>
@@ -394,7 +394,7 @@
   </url>
   <url>
     <loc>https://carwil.net/posts/facility-directory/index.html</loc>
-    <lastmod>2026-12-16T16:28:59.642Z</lastmod>
+    <lastmod>2026-12-24T16:44:16.249Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/posts/wikidata-new-property.html</loc>
@@ -410,7 +410,7 @@
   </url>
   <url>
     <loc>https://carwil.net/posts/wiki-ice-coverage/index.html</loc>
-    <lastmod>2026-12-15T23:37:51.262Z</lastmod>
+    <lastmod>2026-12-24T16:44:16.271Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/posts/palestine-archipelago.html</loc>
@@ -707,5 +707,69 @@
   <url>
     <loc>https://carwil.net/posts/ice-private-detention/index.html</loc>
     <lastmod>2026-12-27T03:32:16.074Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/micro/2026-12-27-private-operator-thread.html</loc>
+    <lastmod>2026-12-28T05:30:43.093Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/micro/2026-12-27-private-ice-states-implications.html</loc>
+    <lastmod>2026-12-28T05:38:38.860Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/micro/2026-12-27-tmp-cardtest.html</loc>
+    <lastmod>2026-12-28T05:15:39.351Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/micro/2026-12-27-ice-gao-healthcare.html</loc>
+    <lastmod>2026-12-28T05:36:41.537Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/chaos-theory.html</loc>
+    <lastmod>2026-12-21T14:27:43.247Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/georgia.html</loc>
+    <lastmod>2026-12-28T04:26:18.228Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/electoral-politics.html</loc>
+    <lastmod>2026-12-28T04:26:18.227Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/health-care.html</loc>
+    <lastmod>2026-12-28T05:34:02.403Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/philosophy.html</loc>
+    <lastmod>2026-12-21T14:27:43.249Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/consciousness.html</loc>
+    <lastmod>2026-12-21T14:27:43.248Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/lasalle-corrections.html</loc>
+    <lastmod>2026-12-27T19:16:37.541Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/corecivic.html</loc>
+    <lastmod>2026-12-27T19:16:37.540Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/physics.html</loc>
+    <lastmod>2026-12-21T14:27:43.249Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/epistemology.html</loc>
+    <lastmod>2026-12-21T14:27:43.248Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/geo-group.html</loc>
+    <lastmod>2026-12-27T19:16:37.540Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/tags/texas.html</loc>
+    <lastmod>2026-12-28T04:26:18.228Z</lastmod>
   </url>
 </urlset>

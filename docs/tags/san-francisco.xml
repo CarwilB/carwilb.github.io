@@ -10,7 +10,7 @@
 <atom:link href="https://carwil.net/tags/san-francisco.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Thu, 26 Nov 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 26 Nov 2026 08:00:00 GMT</lastBuildDate>
 <item>
   <title>Waymo: Sabotaging public transit by design</title>
   <link>https://carwil.net/months/2026-11.html#feed-2026-11-26-waymo-transit-lane</link>
@@ -24,7 +24,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>A Waymo wandering into the transit lane <a href="https://lemmy.world/post/54507873">temporarily shut down light rail travel in both directions in San Francisco.</a></p>
 <p>But there’s a more constant Waymo interruption in San Francisco…</p>
@@ -39,7 +39,7 @@
 
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">26 Nov 2026, 11:59 am</div>
 <div class="feed-meta-label">Tags</div>
@@ -47,20 +47,14 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-11.html">November 2026</a>
-</aside>
+</div>
 </div>
 
-
-<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
-
-<ol>
-<li id="fn1"><p><strong>Carwil/117684041643391233?</strong>↩︎</p></li>
-</ol>
-</section></div> ]]></description>
+ ]]></description>
   <category>transit</category>
   <category>San Francisco</category>
   <guid>https://carwil.net/months/2026-11.html#feed-2026-11-26-waymo-transit-lane</guid>
-  <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
+  <pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
   <media:content url="https://carwil.net/images/micro/2026-11-26-waymo-transit-lane-1.png" medium="image" type="image/png" height="194" width="144"/>
 </item>
 </channel>

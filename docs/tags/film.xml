@@ -10,7 +10,7 @@
 <atom:link href="https://carwil.net/tags/film.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Tue, 08 Dec 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 08:00:00 GMT</lastBuildDate>
 <item>
   <title>Go see NAZA</title>
   <link>https://carwil.net/months/2026-12.html#feed-2026-12-04-go-see-naza</link>
@@ -24,7 +24,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p><em>NAZA: A Window into Systems of Mass Killing</em>, the documentary by Israeli filmmakers Yuval Abraham and Rachel Szor has been released for online viewing by The Guardian. You can <a href="https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary">watch it here</a>.</p>
 <p><em>NAZA</em> is haunting. Even for those who, like me, already knew codenames like “Daddy’s Home.” Like “Gospel”: a list of targets. Like “Lavender”: the rating system for every human being in the Strip, deciding whether to put them on the list. Like “power targets”: the name for prominent buildings to be destroyed without further justification.</p>
@@ -42,7 +42,7 @@
 <div class="feed-bloglink-title"><a href="../posts/naza.html">Go see NAZA</a></div>
 </div></div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">8 Dec 2026</div>
 <div class="feed-meta-label">Tags</div>
@@ -50,7 +50,7 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-12.html">December 2026</a>
-</aside>
+</div>
 </div>
 
  ]]></description>
@@ -58,7 +58,7 @@
   <category>Palestine</category>
   <category>Gaza</category>
   <guid>https://carwil.net/months/2026-12.html#feed-2026-12-04-go-see-naza</guid>
-  <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
+  <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

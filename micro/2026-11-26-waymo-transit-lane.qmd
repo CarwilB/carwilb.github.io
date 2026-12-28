@@ -19,7 +19,9 @@ description: |
 image: /images/micro/2026-11-26-waymo-transit-lane-1.png
 image-alt: "Instagram photo of the Waymo on the tracks alongside a SF Mini light rail train."
 continue: false
-discuss: "https://mastodon.online/@Carwil/117684041643391233"
+discuss: 
+ - "https://mastodon.online/@Carwil/117684041643391233"
+ - "https://bsky.app/profile/carwil.bsky.social/post/3n3aawrndvp2j"
 ---
 
 A Waymo wandering into the transit lane [temporarily shut down light rail travel in both directions in San Francisco.](https://lemmy.world/post/54507873)

@@ -12,7 +12,9 @@ image2: /images/micro/2026-11-02-posit-ai-tab-stash-result.png
 image2-alt: "Tab Stash sidebar reading 'Search 29 groups, 1129 tabs', with groups for History of Anthropological Theory, Ultimate Consequences, Wikipedia tooling, AI annotation & LLM methods, Bolivia municipalities, and an expanded Quarto & R docs group."
 continue: false
 mastodon: "https://mastodon.online/@Carwil/117859770334061532"
-discuss: "https://mastodon.online/@Carwil/117859770334061532"
+discuss: 
+ - "https://mastodon.online/@Carwil/117859770334061532"
+ - "https://bsky.app/profile/carwil.bsky.social/post/3n5ocevtkbs24"
 ---
 
 Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.

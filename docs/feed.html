@@ -53,6 +53,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/bootstrap/bootstrap-01c8a3c9b5b2e9ac492b690d5522eb46.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/bootstrap/bootstrap-dark-a83071fdf9c81ed17bfe0040c3713fb1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="site_libs/bootstrap/bootstrap-01c8a3c9b5b2e9ac492b690d5522eb46.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -90,9 +93,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-pagetitle','listing-execute','listing-website','listing-format','listing-filters','listing-engines','listing-language','listing-date','listing-title','listing-type','listing-categories','listing-continue','listing-description','listing-path','listing-outputHref','listing-date-modified','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-quote','listing-source-title','listing-source-author','listing-time','listing-image','listing-image-alt','listing-image2','listing-image2-alt','listing-blog-url','listing-blog-title','listing-blog-kicker','listing-blog-image','listing-blog-dek','listing-image-side','listing-discuss','listing-wide-image','listing-wide-image-alt','listing-wide-image-width','listing-subtitle','listing-kicker','listing-url','listing-rss-guid','listing-subscribe','listing-bibliography','listing-reference-location','listing-citation-location',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      
-      searchColumns: ["listing-project","listing-pagetitle","listing-execute","listing-website","listing-format","listing-filters","listing-engines","listing-language","listing-date","listing-title","listing-type","listing-categories","listing-continue","listing-description","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-quote","listing-source-title","listing-source-author","listing-time","listing-image","listing-image-alt","listing-image2","listing-image2-alt","listing-blog-url","listing-blog-title","listing-blog-kicker","listing-blog-image","listing-blog-dek","listing-image-side","listing-discuss","listing-wide-image","listing-wide-image-alt","listing-wide-image-width","listing-subtitle","listing-kicker","listing-url","listing-rss-guid","listing-subscribe","listing-bibliography","listing-reference-location","listing-citation-location"],
+      valueNames: ['listing-project','listing-pagetitle','listing-execute','listing-website','listing-format','listing-filters','listing-engines','listing-language','listing-date','listing-title','listing-type','listing-categories','listing-continue','listing-description','listing-path','listing-outputHref','listing-date-modified','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-quote','listing-source-title','listing-source-author','listing-time','listing-image','listing-image-alt','listing-image2','listing-image2-alt','listing-mastodon','listing-discuss','listing-blog-url','listing-blog-title','listing-blog-kicker','listing-blog-image','listing-blog-dek','listing-image-side','listing-wide-image','listing-wide-image-alt','listing-wide-image-width','listing-toot-limit','listing-continue-anchor','listing-subtitle','listing-kicker','listing-url','listing-rss-guid','listing-subscribe','listing-bibliography','listing-reference-location','listing-citation-location',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      page: 25,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
+      searchColumns: ["listing-project","listing-pagetitle","listing-execute","listing-website","listing-format","listing-filters","listing-engines","listing-language","listing-date","listing-title","listing-type","listing-categories","listing-continue","listing-description","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-quote","listing-source-title","listing-source-author","listing-time","listing-image","listing-image-alt","listing-image2","listing-image2-alt","listing-mastodon","listing-discuss","listing-blog-url","listing-blog-title","listing-blog-kicker","listing-blog-image","listing-blog-dek","listing-image-side","listing-wide-image","listing-wide-image-alt","listing-wide-image-width","listing-toot-limit","listing-continue-anchor","listing-subtitle","listing-kicker","listing-url","listing-rss-guid","listing-subscribe","listing-bibliography","listing-reference-location","listing-citation-location"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -462,6 +466,12 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="./posts/ddp-comparison/index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Unreported Detention: Un- and under-reported ICE facilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./posts/ice-private-detention/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Private operators dominate ICE detention</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -862,7 +872,195 @@ window.Quarto = {
 
 <div class="feed-month">December 2026</div>
 
-<div class="feed-item feed-item-note" id="feed-2026-12-19-eisenkot-continues-strikes" data-feed-type="note" data-tags="israel gadi-eisenkot gaza" data-index="0" data-categories="SXNyYWVsJTJDR2FkaSUyMEVpc2Vua290JTJDR2F6YQ==" data-listing-date-sort="1797660000000" data-listing-file-modified-sort="1797698251438" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
+<div class="feed-item feed-item-note" id="feed-2026-12-27-ice-gao-healthcare" data-feed-type="note" data-tags="ice health-care" data-index="0" data-categories="SUNFJTJDaGVhbHRoJTIwY2FyZQ==" data-listing-date-sort="1798358400000" data-listing-file-modified-sort="1798436201537" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="378">
+<div class="feed-item-body">
+
+<div class="feed-inline-media"><a class="lightbox" href="./images/micro/2026-12-27-ice-gao-healthcare-1.png" data-gallery="feed-2026-12-27-ice-gao-healthcare" data-glightbox="title: A horizontal timeline titled 'Figure 7  Timeline of U.S. Immigration and Customs Enforcement’s (ICE) Lapse in Medical Claims Processing.' The timeline spans monthly from Oct. 2025 through Nov. 2026 (labeled  Oct. 2025, Nov., Dec., Jan. 2026, Feb., Mar., Apr., May, June, Jul., Aug., Sept., Oct., Nov.) and marks six key dates with vertical lines leading to text descriptions above the bar "><img src="./images/micro/2026-12-27-ice-gao-healthcare-1.png" alt="A horizontal timeline titled 'Figure 7: Timeline of U.S. Immigration and Customs Enforcement’s (ICE) Lapse in Medical Claims Processing.' The timeline spans monthly from Oct. 2025 through Nov. 2026 (labeled: Oct. 2025, Nov., Dec., Jan. 2026, Feb., Mar., Apr., May, June, Jul., Aug., Sept., Oct., Nov.) and marks six key dates with vertical lines leading to text descriptions above the bar:" loading="lazy"></a></div>
+
+<p><span class="lead-accent">Last October ICE stopped processing medical reimbursements for detainee health care for eight months.</span> No fiscal year 2026 claims were processed until October 12, of this year, eleven months after the year began.</p>
+<p>This collapse of medical reimbursement came just as ICE was detaining immigrants more broadly. ICE detainees are less criminal, older, and sicker than every before.</p>
+<p>Oncology, elder care, dementia care are now serious needs.</p>
+<p>These medical specialties with long waiting times and an imperfect fit with the geography of detention facilities now had to contend with not being paid for months or years.</p>
+<p>The GAO reports: “Officials told us they received correspondence from providers who stated they would no longer provide care to detained individuals and hospitals that stated they would only provide care to detained individuals through the emergency room”</p>
+<p>The predictable consequence of this scenario is premature death of detainees with chronic health conditions.</p>
+
+</div>
+<div class="feed-item-meta">
+<div class="feed-meta-label">Posted</div>
+<a href="./micro/2026-12-27-ice-gao-healthcare.html">27 Dec 2026</a>
+
+<div class="feed-meta-label">Discuss</div>
+<div class="feed-discuss">
+
+<a href="https://mastodon.online/@Carwil/117860731980175329">Mastodon ↗</a>
+
+<a href="https://bsky.app/profile/carwil.bsky.social/post/3n5oq4xvl3n2o">Bluesky ↗</a>
+
+</div>
+
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags">
+
+<a class="feed-tag" href="./tags/ice.html" data-tag="ice">ICE</a>
+
+<a class="feed-tag" href="./tags/health-care.html" data-tag="health-care">health care</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="feed-item feed-item-note" id="feed-2026-12-27-private-ice-states-implications" data-feed-type="note" data-tags="ice electoral-politics texas georgia" data-index="1" data-categories="SUNFJTJDZWxlY3RvcmFsJTIwcG9saXRpY3MlMkNUZXhhcyUyQ0dlb3JnaWE=" data-listing-date-sort="1798358400000" data-listing-file-modified-sort="1798436318860" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="84">
+<div class="feed-item-body">
+
+<p>The concentration of ICE detention in just five corporations is mirrored by <span class="lead-accent">concentration of private ICE detention facilities in a small number of states</span>. This has tremendous political implications.</p>
+<p><a href="./images/micro/2026-12-27-private-ice-states.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="./images/micro/2026-12-27-private-ice-states.png" class="img-fluid" alt="A color-coded table titled &quot;Privately run facilities by state&quot; with the subtitle: &quot;The top ten states by privately run ADP in the window, then all remaining states together. Shares use the privately run total as the base.&quot;
+
+Columns for facilities under 100 (Fac. <10, ADP <10, Fac. 10–99, and ADP 10–99) are omitted below; the remaining columns are State, Fac. ≥100, ADP ≥100, Total ADP, and Share of privately run:
+
+* **TX** (shaded light blue): 19 facilities ≥100; 15,714 (27.3%) ADP ≥100; 15,806 Total ADP; 27.4% Share of privately run
+* **LA** (shaded red): 9 facilities ≥100; 8,365 (14.5%) ADP ≥100; 8,365 Total ADP; 14.5% Share of privately run
+* **CA** (shaded dark blue): 8 facilities ≥100; 7,064 (12.3%) ADP ≥100; 7,064 Total ADP; 12.3% Share of privately run
+* **GA** (shaded light blue): 5 facilities ≥100; 5,295 (9.2%) ADP ≥100; 5,363 Total ADP; 9.3% Share of privately run
+* **FL** (shaded red): 3 facilities ≥100; 2,726 (4.7%) ADP ≥100; 2,726 Total ADP; 4.7% Share of privately run
+* **OK** (shaded red): 2 facilities ≥100; 2,399 (4.2%) ADP ≥100; 2,399 Total ADP; 4.2% Share of privately run
+* **MS** (shaded red): 1 facility ≥100; 2,388 (4.1%) ADP ≥100; 2,388 Total ADP; 4.1% Share of privately run
+* **AZ** (shaded dark blue): 4 facilities ≥100; 2,328 (4.0%) ADP ≥100; 2,328 Total ADP; 4.0% Share of privately run
+* **PA** (shaded dark blue): 1 facility ≥100; 1,642 (2.8%) ADP ≥100; 1,642 Total ADP; 2.8% Share of privately run
+* **NM** (shaded dark blue): 3 facilities ≥100; 1,492 (2.6%) ADP ≥100; 1,492 Total ADP; 2.6% Share of privately run
+* **All other states** (unshaded): 11 facilities ≥100; 8,061 (14.0%) ADP ≥100; 8,061 Total ADP; 14.0% Share of privately run
+* **All privately run** (shaded gray): 66 facilities ≥100; 57,475 ADP ≥100; 57,635 Total ADP; 100.0% Share of privately run
+
+Note below the table: &quot;Shading: dark blue = Democratic trifecta, light blue = Democratic governor without trifecta control — Texas and Georgia are the November 2026 flips, whose Democratic governor-elects take office in January 2027 (Republican governors still in office during this window) — red = Republican. “All other states” mixes both parties and is unshaded.&quot;"></a></p>
+
+<p class="feed-continue"><a href="./micro/2026-12-27-private-ice-states-implications.html">Continue reading →</a></p>
+
+</div>
+<div class="feed-item-meta">
+<div class="feed-meta-label">Posted</div>
+<a href="./micro/2026-12-27-private-ice-states-implications.html">27 Dec 2026</a>
+
+<div class="feed-meta-label">Discuss</div>
+<div class="feed-discuss">
+
+<a href="https://mastodon.online/@Carwil/117862190937405998">Mastodon ↗</a>
+
+<a href="https://bsky.app/profile/carwil.bsky.social/post/3n5pelap2le24">Bluesky ↗</a>
+
+</div>
+
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags">
+
+<a class="feed-tag" href="./tags/ice.html" data-tag="ice">ICE</a>
+
+<a class="feed-tag" href="./tags/electoral-politics.html" data-tag="electoral-politics">electoral politics</a>
+
+<a class="feed-tag" href="./tags/texas.html" data-tag="texas">Texas</a>
+
+<a class="feed-tag" href="./tags/georgia.html" data-tag="georgia">Georgia</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="feed-item feed-item-note" id="feed-2026-12-27-private-operator-thread" data-feed-type="note" data-tags="ice corecivic geo-group lasalle-corrections" data-index="2" data-categories="SUNFJTJDQ29yZUNpdmljJTJDR0VPJTIwR3JvdXAlMkNMYVNhbGxlJTIwQ29ycmVjdGlvbnM=" data-listing-date-sort="1798358400000" data-listing-file-modified-sort="1798435843093" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="292">
+<div class="feed-item-body">
+
+<p><span class="lead-accent">Private prison operators dominate ICE detention…</span></p>
+<p>Of the 65,802 people in US immigration detention around August 1, more than five out every six were held in large private detention centers. The data and maps behind these numbers:</p>
+<div class="feed-bloglink">
+<a class="feed-bloglink-thumb" href="./posts/ice-private-detention/index.html"><img src="./posts/ice-private-detention/map-us-fy25-26-private.png" alt="" loading="lazy"></a>
+<div class="feed-bloglink-main">
+<div class="feed-kicker">
+Carwil.net
+</div>
+<div class="feed-bloglink-title">
+<a href="./posts/ice-private-detention/index.html">Privately run ICE detention, mapped</a>
+</div>
+</div>
+</div>
+<p>Three corporations carry out the bulk of the imprisoning: the GEO Group (24,040), CoreCivic (17,393), and LaSalle Corrections (6,431). Management &amp; Training Corporation and Akima also hold thousands of imprisoned immigrants in multiple facilities.</p>
+<p>But the leading role of private prison companies is anything but obvious in ICE detention statistics. Nearly every category of detention can be carried out by private operators</p>
+
+<p class="feed-continue"><a href="./micro/2026-12-27-private-operator-thread.html#geo-group">Continue reading →</a></p>
+
+</div>
+<div class="feed-item-meta">
+<div class="feed-meta-label">Posted</div>
+<a href="./micro/2026-12-27-private-operator-thread.html">27 Dec 2026</a>
+
+<div class="feed-meta-label">Discuss</div>
+<div class="feed-discuss">
+
+<a href="https://mastodon.online/@Carwil/117860403511061562">Mastodon ↗</a>
+
+<a href="https://bsky.app/profile/carwil.bsky.social/post/3n5oq4xvl3n2o">Bluesky ↗</a>
+
+</div>
+
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags">
+
+<a class="feed-tag" href="./tags/ice.html" data-tag="ice">ICE</a>
+
+<a class="feed-tag" href="./tags/corecivic.html" data-tag="corecivic">CoreCivic</a>
+
+<a class="feed-tag" href="./tags/geo-group.html" data-tag="geo-group">GEO Group</a>
+
+<a class="feed-tag" href="./tags/lasalle-corrections.html" data-tag="lasalle-corrections">LaSalle Corrections</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="feed-item feed-item-post" id="feed-on-solving-sciences-and-uncertainty-principles" data-feed-type="post" data-tags="anthropology science the-future chaos-theory consciousness epistemology generative-ai philosophy physics" data-index="3" data-categories="YW50aHJvcG9sb2d5JTJDc2NpZW5jZSUyQ3RoZSUyMGZ1dHVyZSUyQ2NoYW9zJTIwdGhlb3J5JTJDY29uc2Npb3VzbmVzcyUyQ2VwaXN0ZW1vbG9neSUyQ0dlbmVyYXRpdmUlMjBBSSUyQ3BoaWxvc29waHklMkNwaHlzaWNz" data-listing-date-sort="1797753600000">
+
+<div class="feed-post-image"><a href="https://woborders.blog/2026/12/20/solving-science-uncertainty-principles/"><img src="./images/posts/orery_44309453880_87046d69f1_k.jpg" loading="lazy"></a></div>
+
+<div class="feed-item-main">
+<div class="feed-kicker">Carwil without Borders</div>
+<h2 class="feed-post-title anchored"><a href="https://woborders.blog/2026/12/20/solving-science-uncertainty-principles/">On “solving” sciences, and uncertainty principles</a></h2>
+<p>Featured Photo: A clockwork orery from Wunderkammer, Lonsdale Street, Melbourne, Victoria, Australia / Photograph CC-BY Caspia Jackmanson Heads up, this may be the most abstract thing I have ever written on this blog; I hope you follow it and find it interesting.</p>
+<div class="feed-actions"><a href="https://woborders.blog/2026/12/20/solving-science-uncertainty-principles/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
+</div>
+<div class="feed-item-meta">
+<div class="feed-meta-label">Published</div>
+<a href="https://woborders.blog/2026/12/20/solving-science-uncertainty-principles/">20 Dec 2026</a>
+
+<div class="feed-meta-label">Tags</div>
+<div class="feed-tags">
+
+<a class="feed-tag" href="./tags/anthropology.html" data-tag="anthropology">anthropology</a>
+
+<a class="feed-tag" href="./tags/science.html" data-tag="science">science</a>
+
+<a class="feed-tag" href="./tags/the-future.html" data-tag="the-future">the future</a>
+
+<a class="feed-tag" href="./tags/chaos-theory.html" data-tag="chaos-theory">chaos theory</a>
+
+<a class="feed-tag" href="./tags/consciousness.html" data-tag="consciousness">consciousness</a>
+
+<a class="feed-tag" href="./tags/epistemology.html" data-tag="epistemology">epistemology</a>
+
+<a class="feed-tag" href="./tags/generative-ai.html" data-tag="generative-ai">Generative AI</a>
+
+<a class="feed-tag" href="./tags/philosophy.html" data-tag="philosophy">philosophy</a>
+
+<a class="feed-tag" href="./tags/physics.html" data-tag="physics">physics</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="feed-item feed-item-note" id="feed-2026-12-19-eisenkot-continues-strikes" data-feed-type="note" data-tags="israel gadi-eisenkot gaza" data-index="4" data-categories="SXNyYWVsJTJDR2FkaSUyMEVpc2Vua290JTJDR2F6YQ==" data-listing-date-sort="1797667200000" data-listing-file-modified-sort="1797698251438" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
 <div class="feed-item-body">
 
 <p>“<a href="https://shows.acast.com/60b001bcdb92290012060084/6b25cc8b18da88b9f541d53a?seek=1560">Israel continues to strike</a>, and under Eisenkot so far it has continued to strike at exactly the same rate, in fact even increased. I think in the first five days of Eisenkot’s government, 36 people have been killed in Gaza, many of them children.” –<a href="https://www.crisisgroup.org/middle-east-north-africa/east-mediterranean-mena/israelpalestine">International Crisis Group</a></p>
@@ -895,7 +1093,7 @@ window.Quarto = {
 
 </div>
 
-<div class="feed-item feed-item-note" id="feed-2026-12-17-ice-detention-map-commons" data-feed-type="note" data-tags="ice immigration wikipedia visualizations human-rights" data-index="1" data-categories="SUNFJTJDaW1taWdyYXRpb24lMkNXaWtpcGVkaWElMkNWaXN1YWxpemF0aW9ucyUyQ2h1bWFuJTIwcmlnaHRz" data-listing-date-sort="1797487200000" data-listing-file-modified-sort="1797626269381" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="293">
+<div class="feed-item feed-item-note" id="feed-2026-12-17-ice-detention-map-commons" data-feed-type="note" data-tags="ice immigration wikipedia visualizations human-rights" data-index="5" data-categories="SUNFJTJDaW1taWdyYXRpb24lMkNXaWtpcGVkaWElMkNWaXN1YWxpemF0aW9ucyUyQ2h1bWFuJTIwcmlnaHRz" data-listing-date-sort="1797494400000" data-listing-file-modified-sort="1798436778393" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="293">
 <div class="feed-item-body">
 
 <span class="lead-accent">Mapping the immigration detention landscape across the past four presidents</span>, one sees almost as much continuity as change. <br><br> When those future Americans look, imagining they were always against this… we’ll have to ask how that opposition showed under Obama and Biden as well as Trump. <br><br> The pullback in immigration enforcement under Biden didn’t really happen until the pandemic, and the most troubling facilities stayed open amid continued patterns of neglect and abuse. The Trump II boom is real and ongoing.
@@ -908,7 +1106,9 @@ window.Quarto = {
 <div class="feed-meta-label">Discuss</div>
 <div class="feed-discuss">
 
-<a href="https://mastodon.online/deck/@Carwil/117803345602816265">Mastodon ↗</a>
+<a href="https://mastodon.online/@Carwil/117803345602816265">Mastodon ↗</a>
+
+<a href="https://bsky.app/profile/carwil.bsky.social/post/3n4vacfip7j23">Bluesky ↗</a>
 
 </div>
 
@@ -949,7 +1149,7 @@ window.Quarto = {
 
 </div>
 
-<div class="feed-item feed-item-note" id="feed-2026-12-04-go-see-naza" data-feed-type="note" data-tags="film palestine gaza" data-index="2" data-categories="ZmlsbSUyQ1BhbGVzdGluZSUyQ0dhemE=" data-listing-date-sort="1796709600000" data-listing-file-modified-sort="1797274515764" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="146">
+<div class="feed-item feed-item-note" id="feed-2026-12-04-go-see-naza" data-feed-type="note" data-tags="film palestine gaza" data-index="6" data-categories="ZmlsbSUyQ1BhbGVzdGluZSUyQ0dhemE=" data-listing-date-sort="1796716800000" data-listing-file-modified-sort="1797274515764" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="146">
 <div class="feed-item-body">
 
 <section id="naza-is-streaming-now.-go-see-it." class="level2">
@@ -987,7 +1187,7 @@ window.Quarto = {
 
 </div>
 
-<div class="feed-item feed-item-note" id="feed-2026-12-02-altruists-race-poly-money" data-feed-type="note" data-tags="ftx race polyamory gender cryptocurrency" data-index="3" data-categories="RlRYJTJDcmFjZSUyQ3BvbHlhbW9yeSUyQ2dlbmRlciUyQ2NyeXB0b2N1cnJlbmN5" data-listing-date-sort="1796191200000" data-listing-file-modified-sort="1797268725193" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="163">
+<div class="feed-item feed-item-note" id="feed-2026-12-02-altruists-race-poly-money" data-feed-type="note" data-tags="ftx race polyamory gender cryptocurrency" data-index="7" data-categories="RlRYJTJDcmFjZSUyQ3BvbHlhbW9yeSUyQ2dlbmRlciUyQ2NyeXB0b2N1cnJlbmN5" data-listing-date-sort="1796198400000" data-listing-file-modified-sort="1797268725193" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="163">
 <div class="feed-item-body">
 
 <p><strong>The recent Netflix series</strong> <strong><em>The Altruists</em></strong> on the rise and collapse of FTX makes the “cheat code” that gave Alameda Research access to unlimited borrowing into a quasi-romantic gift to Caroline Ellison, but the financial reality is that she was only an employee.</p>
@@ -1030,7 +1230,7 @@ window.Quarto = {
 
 <div class="feed-month">November 2026</div>
 
-<div class="feed-item feed-item-note" id="feed-2026-11-26-waymo-transit-lane" data-feed-type="note" data-tags="transit san-francisco" data-index="4" data-categories="dHJhbnNpdCUyQ1NhbiUyMEZyYW5jaXNjbw==" data-listing-date-sort="1795672800000" data-listing-file-modified-sort="1797267949178" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="163">
+<div class="feed-item feed-item-note" id="feed-2026-11-26-waymo-transit-lane" data-feed-type="note" data-tags="transit san-francisco" data-index="8" data-categories="dHJhbnNpdCUyQ1NhbiUyMEZyYW5jaXNjbw==" data-listing-date-sort="1795680000000" data-listing-file-modified-sort="1798436778333" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="163">
 <div class="feed-item-body">
 
 <div class="feed-inline-media"><a class="lightbox" href="./images/micro/2026-11-26-waymo-transit-lane-1.png" data-gallery="feed-2026-11-26-waymo-transit-lane" data-glightbox="title: Instagram photo of the Waymo on the tracks alongside a SF Mini light rail train."><img src="./images/micro/2026-11-26-waymo-transit-lane-1.png" alt="Instagram photo of the Waymo on the tracks alongside a SF Mini light rail train." loading="lazy"></a></div>
@@ -1054,6 +1254,8 @@ window.Quarto = {
 
 <a href="https://mastodon.online/@Carwil/117684041643391233">Mastodon ↗</a>
 
+<a href="https://bsky.app/profile/carwil.bsky.social/post/3n3aawrndvp2j">Bluesky ↗</a>
+
 </div>
 
 <div class="feed-meta-label">Tags</div>
@@ -1069,7 +1271,7 @@ window.Quarto = {
 
 </div>
 
-<div class="feed-item feed-item-note" id="feed-2026-11-11-huang-colom-headlines" data-feed-type="note" data-tags="media-and-technology artificial-intelligence" data-index="5" data-categories="TWVkaWElMjBhbmQlMjBUZWNobm9sb2d5JTJDYXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZQ==" data-listing-date-sort="1794376800000" data-listing-file-modified-sort="1797273032030" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="174">
+<div class="feed-item feed-item-note" id="feed-2026-11-11-huang-colom-headlines" data-feed-type="note" data-tags="media-and-technology artificial-intelligence" data-index="9" data-categories="TWVkaWElMjBhbmQlMjBUZWNobm9sb2d5JTJDYXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZQ==" data-listing-date-sort="1794384000000" data-listing-file-modified-sort="1797273032030" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="174">
 <div class="feed-item-body">
 
 <div class="feed-inline-media feed-inline-media-right"><a class="lightbox" href="./images/micro/2026-11-11-huang-colom-headlines-1.jpg" data-gallery="feed-2026-11-11-huang-colom-headlines" data-glightbox="title: New York Times online front pages has two banner headlines."><img src="./images/micro/2026-11-11-huang-colom-headlines-1.jpg" alt="New York Times online front pages has two banner headlines." loading="lazy"></a></div>
@@ -1118,7 +1320,7 @@ window.Quarto = {
 
 </div>
 
-<div class="feed-item feed-item-note" id="feed-2026-11-02-tab-stash-zotero" data-feed-type="note" data-tags="ai-wins" data-index="6" data-categories="QUklMjBXaW5z" data-listing-date-sort="1793599200000" data-listing-file-modified-sort="1797267233610" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="97">
+<div class="feed-item feed-item-note" id="feed-2026-11-02-tab-stash-zotero" data-feed-type="note" data-tags="ai-wins" data-index="10" data-categories="QUklMjBXaW5z" data-listing-date-sort="1793606400000" data-listing-file-modified-sort="1798436778273" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="97">
 <div class="feed-item-body">
 
 <p>Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.</p>
@@ -1133,6 +1335,15 @@ window.Quarto = {
 <div class="feed-meta-label">Posted</div>
 <a href="./micro/2026-11-02-tab-stash-zotero.html">2 Nov 2026, 11:13 am</a>
 
+<div class="feed-meta-label">Discuss</div>
+<div class="feed-discuss">
+
+<a href="https://mastodon.online/@Carwil/117859770334061532">Mastodon ↗</a>
+
+<a href="https://bsky.app/profile/carwil.bsky.social/post/3n5ocevtkbs24">Bluesky ↗</a>
+
+</div>
+
 <div class="feed-meta-label">Tags</div>
 <div class="feed-tags">
 
@@ -1144,15 +1355,14 @@ window.Quarto = {
 
 </div>
 
-<div class="feed-item feed-item-post" id="feed-deadly-rural-indigenous" data-feed-type="post" data-tags="bolivia lethal-conflict indigenous racial-geography repression violence" data-index="7" data-categories="Qm9saXZpYSUyQ0xldGhhbCUyMENvbmZsaWN0JTJDaW5kaWdlbm91cyUyQ3JhY2lhbCUyMGdlb2dyYXBoeSUyQ3JlcHJlc3Npb24lMkN2aW9sZW5jZQ==" data-listing-date-sort="1793599200000" data-listing-file-modified-sort="1797438539402" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1257">
+<div class="feed-item feed-item-post" id="feed-deadly-rural-indigenous" data-feed-type="post" data-tags="bolivia lethal-conflict indigenous racial-geography repression violence" data-index="11" data-categories="Qm9saXZpYSUyQ0xldGhhbCUyMENvbmZsaWN0JTJDaW5kaWdlbm91cyUyQ3JhY2lhbCUyMGdlb2dyYXBoeSUyQ3JlcHJlc3Npb24lMkN2aW9sZW5jZQ==" data-listing-date-sort="1793606400000" data-listing-file-modified-sort="1797438539402" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1257">
 
 <div class="feed-post-image"><a href="./posts/deadly-rural-indigenous.html"><img src="./images/posts/municipios-por-carga-de-muertes-cr2.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil.net</div>
 <h2 class="feed-post-title anchored"><a href="./posts/deadly-rural-indigenous.html">Deadly political violence in Bolivia hits rural, Indigenous places hardest</a></h2>
-Rural, majority-Indigenous Bolivian municipalities have experienced deadly political violence at nearly four times the rate of urban, minority-Indigenous municipalities.
-```{=html}
+<p>Rural, majority-Indigenous Bolivian municipalities have experienced deadly political violence at nearly four times the rate of urban, minority-Indigenous municipalities.</p>
 <div class="feed-actions"><a href="./posts/deadly-rural-indigenous.html">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1182,7 +1392,7 @@ Rural, majority-Indigenous Bolivian municipalities have experienced deadly polit
 
 <div class="feed-month">October 2026</div>
 
-<div class="feed-item feed-item-quote" id="feed-2026-10-26-leiris-1951" data-feed-type="quote" data-tags="anthropology colonialism michel-leiris" data-index="8" data-categories="YW50aHJvcG9sb2d5JTJDY29sb25pYWxpc20lMkNNaWNoZWwlMjBMZWlyaXM=" data-listing-date-sort="1792990800000" data-listing-file-modified-sort="1797269506847" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="107">
+<div class="feed-item feed-item-quote" id="feed-2026-10-26-leiris-1951" data-feed-type="quote" data-tags="anthropology colonialism michel-leiris" data-index="12" data-categories="YW50aHJvcG9sb2d5JTJDY29sb25pYWxpc20lMkNNaWNoZWwlMjBMZWlyaXM=" data-listing-date-sort="1792998000000" data-listing-file-modified-sort="1797269506847" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="107">
 <div class="feed-item-body">
 
 Since August, I’ve been following the threads of a time when the Art world in Paris intertwined with both ethnography and anticolonialism, when one-and-the-same ethnographers could be both colonialist looters and antifascist resisters, when a surrealist manifesto declared “Freedom is a word in Vietnamese,” when Caribbean anti-colonial poets became surrealists, when a surrealist poet became a secretary of an ethnographic expedition that looted sacred artifacts and then the confessor who revealed the looting in print, and then after the war befriend the Martinican resistants demanding independence.
@@ -1215,15 +1425,14 @@ Since August, I’ve been following the threads of a time when the Art world in 
 
 </div>
 
-<div class="feed-item feed-item-post" id="feed-superintelligence-alternate-hypotheses" data-feed-type="post" data-tags="media-and-technology the-future ai ai-2027 artificial-intelligence chatgpt dario-amodei science superintelligence" data-index="9" data-categories="TWVkaWElMjBhbmQlMjBUZWNobm9sb2d5JTJDdGhlJTIwZnV0dXJlJTJDYWklMkNBSSUyMDIwMjclMkNhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTJDQ2hhdEdQVCUyQ0RhcmlvJTIwQW1vZGVpJTJDc2NpZW5jZSUyQ3N1cGVyaW50ZWxsaWdlbmNl" data-listing-date-sort="1792299600000" data-listing-file-modified-sort="1797438539439" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2203">
+<div class="feed-item feed-item-post" id="feed-superintelligence-alternate-hypotheses" data-feed-type="post" data-tags="media-and-technology the-future ai ai-2027 artificial-intelligence chatgpt dario-amodei science superintelligence" data-index="13" data-categories="TWVkaWElMjBhbmQlMjBUZWNobm9sb2d5JTJDdGhlJTIwZnV0dXJlJTJDYWklMkNBSSUyMDIwMjclMkNhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTJDQ2hhdEdQVCUyQ0RhcmlvJTIwQW1vZGVpJTJDc2NpZW5jZSUyQ3N1cGVyaW50ZWxsaWdlbmNl" data-listing-date-sort="1792306800000" data-listing-file-modified-sort="1797438539439" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2203">
 
 <div class="feed-post-image"><a href="./posts/superintelligence-alternate-hypotheses.html"><img src="./images/gemini-recursiverobot.jpeg" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil.net</div>
 <h2 class="feed-post-title anchored"><a href="./posts/superintelligence-alternate-hypotheses.html">Is superintelligence a myth? Some alternate hypotheses</a></h2>
-Since August and the Hugging Face Incident, we’ve seen a massive new level of conversation about the implications of current AI rapidly evolving into superintelligence.
-```{=html}
+<p>Since August and the Hugging Face Incident, we’ve seen a massive new level of conversation about the implications of current AI rapidly evolving into superintelligence.</p>
 <div class="feed-actions"><a href="./posts/superintelligence-alternate-hypotheses.html">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1259,15 +1468,14 @@ Since August and the Hugging Face Incident, we’ve seen a massive new level of 
 
 <div class="feed-month">September 2026</div>
 
-<div class="feed-item feed-item-post" id="feed-unpacking-hugging-face" data-feed-type="post" data-tags="media-and-technology anthropic artificial-intelligence dario-amodei exploitgym generative-ai hugging-face-incident jacob-coxon openai" data-index="10" data-categories="TWVkaWElMjBhbmQlMjBUZWNobm9sb2d5JTJDQW50aHJvcGljJTJDYXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyQ0RhcmlvJTIwQW1vZGVpJTJDRXhwbG9pdEd5bSUyQ0dlbmVyYXRpdmUlMjBBSSUyQ0h1Z2dpbmclMjBGYWNlJTIwaW5jaWRlbnQlMkNKYWNvYiUyMENveG9uJTJDT3BlbkFJ" data-listing-date-sort="1790139600000" data-listing-file-modified-sort="1797439578923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2194">
+<div class="feed-item feed-item-post" id="feed-unpacking-hugging-face" data-feed-type="post" data-tags="media-and-technology anthropic artificial-intelligence dario-amodei exploitgym generative-ai hugging-face-incident jacob-coxon openai" data-index="14" data-categories="TWVkaWElMjBhbmQlMjBUZWNobm9sb2d5JTJDQW50aHJvcGljJTJDYXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyQ0RhcmlvJTIwQW1vZGVpJTJDRXhwbG9pdEd5bSUyQ0dlbmVyYXRpdmUlMjBBSSUyQ0h1Z2dpbmclMjBGYWNlJTIwaW5jaWRlbnQlMkNKYWNvYiUyMENveG9uJTJDT3BlbkFJ" data-listing-date-sort="1790146800000" data-listing-file-modified-sort="1797439578923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2194">
 
 <div class="feed-post-image"><a href="./posts/unpacking-hugging-face.html"><img src="./images/exploitgym-overview.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil.net</div>
 <h2 class="feed-post-title anchored"><a href="./posts/unpacking-hugging-face.html">Unpacking the Hugging Face Incident</a></h2>
-The conversation on AI often gets riveted on particular moments: Deep Blue defeating chess champion Gary Kasparov; Move 37 by AlphaGo; and now, the cuddly-named Hugging Face Incident: the disclosure that OpenAI coding agents orchestrated a break-in to the AI hosting service’s computers during a training exercise on hacking.
-```{=html}
+<p>The conversation on AI often gets riveted on particular moments: Deep Blue defeating chess champion Gary Kasparov; Move 37 by AlphaGo; and now, the cuddly-named Hugging Face Incident: the disclosure that OpenAI coding agents orchestrated a break-in to the AI hosting service’s computers during a training exercise on hacking.</p>
 <div class="feed-actions"><a href="./posts/unpacking-hugging-face.html">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1301,15 +1509,14 @@ The conversation on AI often gets riveted on particular moments: Deep Blue defea
 
 </div>
 
-<div class="feed-item feed-item-post" id="feed-deaths-in-the-israeli-palestinian-conflict-through-2025-staggeringly-large-and-unbalanced" data-feed-type="post" data-tags="foreign-policy palestine print-and-post visualizations gaza genocide israel politics" data-index="11" data-categories="Rm9yZWlnbiUyMFBvbGljeSUyQ1BhbGVzdGluZSUyQ1ByaW50JTIwYW5kJTIwcG9zdCUyQ1Zpc3VhbGl6YXRpb25zJTJDR2F6YSUyQ2dlbm9jaWRlJTJDSXNyYWVsJTJDcG9saXRpY3M=" data-listing-date-sort="1789621200000">
+<div class="feed-item feed-item-post" id="feed-deaths-in-the-israeli-palestinian-conflict-through-2025-staggeringly-large-and-unbalanced" data-feed-type="post" data-tags="foreign-policy palestine print-and-post visualizations gaza genocide israel politics" data-index="15" data-categories="Rm9yZWlnbiUyMFBvbGljeSUyQ1BhbGVzdGluZSUyQ1ByaW50JTIwYW5kJTIwcG9zdCUyQ1Zpc3VhbGl6YXRpb25zJTJDR2F6YSUyQ2dlbm9jaWRlJTJDSXNyYWVsJTJDcG9saXRpY3M=" data-listing-date-sort="1789628400000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2026/09/17/deaths-israel-palestine-2025/"><img src="./images/posts/ip_fatalities_closeup.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2026/09/17/deaths-israel-palestine-2025/">Deaths in the Israeli-Palestinian conflict through 2025: Staggeringly large and unbalanced</a></h2>
-Gaza’s death toll remains the most staggering data point about theIsraeli war that brought it about. Month after month, the Gaza healthministry continued to compile both total numbers of those violentlykilled and lists of the names of the dead.
-```{=html}
+<p>Gaza’s death toll remains the most staggering data point about theIsraeli war that brought it about. Month after month, the Gaza healthministry continued to compile both total numbers of those violentlykilled and lists of the names of the dead.</p>
 <div class="feed-actions"><a href="https://woborders.blog/2026/09/17/deaths-israel-palestine-2025/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1341,15 +1548,14 @@ Gaza’s death toll remains the most staggering data point about theIsraeli war 
 
 </div>
 
-<div class="feed-item feed-item-post" id="feed-the-fumes-of-sacrilege-retracing-colonial-theft-in-the-dakar-djibouti-mission" data-feed-type="post" data-tags="bolivia anthropology colonialism france michel-leiris mission-dakar-djibouti musee-du-quai-branly paul-rivet" data-index="12" data-categories="Qm9saXZpYSUyQ2FudGhyb3BvbG9neSUyQ2NvbG9uaWFsaXNtJTJDRnJhbmNlJTJDTWljaGVsJTIwTGVpcmlzJTJDTWlzc2lvbiUyMERha2FyJUUyJTgwJTkzRGppYm91dGklMkNNdXMlQzMlQTllJTIwZHUlMjBxdWFpJTIwQnJhbmx5JTJDUGF1bCUyMFJpdmV0" data-listing-date-sort="1788670800000">
+<div class="feed-item feed-item-post" id="feed-the-fumes-of-sacrilege-retracing-colonial-theft-in-the-dakar-djibouti-mission" data-feed-type="post" data-tags="bolivia anthropology colonialism france michel-leiris mission-dakar-djibouti musee-du-quai-branly paul-rivet" data-index="16" data-categories="Qm9saXZpYSUyQ2FudGhyb3BvbG9neSUyQ2NvbG9uaWFsaXNtJTJDRnJhbmNlJTJDTWljaGVsJTIwTGVpcmlzJTJDTWlzc2lvbiUyMERha2FyJUUyJTgwJTkzRGppYm91dGklMkNNdXMlQzMlQTllJTIwZHUlMjBxdWFpJTIwQnJhbmx5JTJDUGF1bCUyMFJpdmV0" data-listing-date-sort="1788678000000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2026/09/06/sacrilege-retracing-dakar/"><img src="./images/posts/mission_dakar_djibouti_map_minotaure_no2.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2026/09/06/sacrilege-retracing-dakar/">“The fumes of sacrilege”: Retracing colonial theft in the Dakar–Djibouti Mission</a></h2>
-1933: It was celebrated as a great achievement in the practice of anthropology. It was organized alongside the other organizational cornerstones of Paris’ Museum of Man (Musée de l’Homme) and under the sponsorship of the museum’s leading figures.
-```{=html}
+<p>1933: It was celebrated as a great achievement in the practice of anthropology. It was organized alongside the other organizational cornerstones of Paris’ Museum of Man (Musée de l’Homme) and under the sponsorship of the museum’s leading figures.</p>
 <div class="feed-actions"><a href="https://woborders.blog/2026/09/06/sacrilege-retracing-dakar/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1383,15 +1589,14 @@ Gaza’s death toll remains the most staggering data point about theIsraeli war 
 
 <div class="feed-month">August 2026</div>
 
-<div class="feed-item feed-item-post" id="feed-on-deep-solidarity-with-iranians-and-the-symmetry-of-violence" data-feed-type="post" data-tags="bolivia anti-imperialism iran solidarity vijay-prashad violence" data-index="13" data-categories="Qm9saXZpYSUyQ2FudGktaW1wZXJpYWxpc20lMkNJcmFuJTJDc29saWRhcml0eSUyQ1ZpamF5JTIwUHJhc2hhZCUyQ3Zpb2xlbmNl" data-listing-date-sort="1787547600000">
+<div class="feed-item feed-item-post" id="feed-on-deep-solidarity-with-iranians-and-the-symmetry-of-violence" data-feed-type="post" data-tags="bolivia anti-imperialism iran solidarity vijay-prashad violence" data-index="17" data-categories="Qm9saXZpYSUyQ2FudGktaW1wZXJpYWxpc20lMkNJcmFuJTJDc29saWRhcml0eSUyQ1ZpamF5JTIwUHJhc2hhZCUyQ3Zpb2xlbmNl" data-listing-date-sort="1787554800000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2026/08/24/deep-solidarity-iran-violence/"><img src="./images/posts/iran_graves_2026.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2026/08/24/deep-solidarity-iran-violence/">On deep solidarity with Iranians, and the symmetry of violence</a></h2>
-Dissident writers, activists, and former and current political prisoners in the West have released a compelling and humane open letter to Iran’s imprisoned activists.
-```{=html}
+<p>Dissident writers, activists, and former and current political prisoners in the West have released a compelling and humane open letter to Iran’s imprisoned activists.</p>
 <div class="feed-actions"><a href="https://woborders.blog/2026/08/24/deep-solidarity-iran-violence/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1421,15 +1626,14 @@ Dissident writers, activists, and former and current political prisoners in the 
 
 <div class="feed-month">July 2026</div>
 
-<div class="feed-item feed-item-post" id="feed-2026-erip-geog-violence" data-feed-type="post" data-tags="bolivia research racial-geography" data-index="14" data-categories="Qm9saXZpYSUyQ3Jlc2VhcmNoJTJDcmFjaWFsJTIwZ2VvZ3JhcGh5" data-listing-date-sort="1785214800000" data-listing-file-modified-sort="1782538156242" data-listing-reading-time-sort="3" data-listing-word-count-sort="525">
+<div class="feed-item feed-item-post" id="feed-2026-erip-geog-violence" data-feed-type="post" data-tags="bolivia research racial-geography" data-index="18" data-categories="Qm9saXZpYSUyQ3Jlc2VhcmNoJTJDcmFjaWFsJTIwZ2VvZ3JhcGh5" data-listing-date-sort="1785222000000" data-listing-file-modified-sort="1782538156242" data-listing-reading-time-sort="3" data-listing-word-count-sort="525">
 
 <div class="feed-post-image"><a href="./talks/2026-erip-geog-violence.html"><img src="./talks/racial-geog-title-card.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Talk</div>
 <h2 class="feed-post-title anchored"><a href="./talks/2026-erip-geog-violence.html">The Racial Geography of Political Violence in Bolivia, 1982–2025</a></h2>
-ERIP-Bolivia 2026 conference paper presenting Ultimate Consequences, a new dataset of nearly 700 deaths in Bolivian political conflict since 1982, mapped across the country's racialized geography and four political eras.
-```{=html}
+<p>ERIP-Bolivia 2026 conference paper presenting Ultimate Consequences, a new dataset of nearly 700 deaths in Bolivian political conflict since 1982, mapped across the country’s racialized geography and four political eras.</p>
 <div class="feed-actions"><a href="./talks/2026-erip-geog-violence.html">Read →</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1451,15 +1655,14 @@ ERIP-Bolivia 2026 conference paper presenting Ultimate Consequences, a new datas
 
 </div>
 
-<div class="feed-item feed-item-post" id="feed-2026-wikimania-automating" data-feed-type="post" data-tags="wikipedia research" data-index="15" data-categories="V2lraXBlZGlhJTJDcmVzZWFyY2g=" data-listing-date-sort="1784869200000" data-listing-file-modified-sort="1787486419105" data-listing-reading-time-sort="2" data-listing-word-count-sort="332">
+<div class="feed-item feed-item-post" id="feed-2026-wikimania-automating" data-feed-type="post" data-tags="wikipedia research" data-index="19" data-categories="V2lraXBlZGlhJTJDcmVzZWFyY2g=" data-listing-date-sort="1784876400000" data-listing-file-modified-sort="1787486419105" data-listing-reading-time-sort="2" data-listing-word-count-sort="332">
 
 <div class="feed-post-image"><a href="./talks/2026-wikimania-automating.html"><img src="./talks/wikimania-2026-cr.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Talk</div>
 <h2 class="feed-post-title anchored"><a href="./talks/2026-wikimania-automating.html">Making Open Data into Public Knowledge</a></h2>
-Wikimania 2026 workshop on turning open datasets into public knowledge: R scripts that expand Wikipedia lists, build Wikidata items and QuickStatements, and produce regularly updating maps and images for Commons.
-```{=html}
+<p>Wikimania 2026 workshop on turning open datasets into public knowledge: R scripts that expand Wikipedia lists, build Wikidata items and QuickStatements, and produce regularly updating maps and images for Commons.</p>
 <div class="feed-actions"><a href="./talks/2026-wikimania-automating.html">Read →</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1481,7 +1684,7 @@ Wikimania 2026 workshop on turning open datasets into public knowledge: R script
 
 <div class="feed-month">June 2026</div>
 
-<div class="feed-item feed-item-note" id="feed-2026-06-01-wikipedia-in-my-research" data-feed-type="note" data-tags="personal-update wikipedia academia rabbit-hole-documentary research" data-index="16" data-categories="UGVyc29uYWwlMjB1cGRhdGUlMkNXaWtpcGVkaWElMkNhY2FkZW1pYSUyQ1JhYmJpdCUyMEhvbGUlMjBkb2N1bWVudGFyeSUyQ3Jlc2VhcmNo" data-listing-date-sort="1780290000000" data-listing-file-modified-sort="1797260428315" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
+<div class="feed-item feed-item-note" id="feed-2026-06-01-wikipedia-in-my-research" data-feed-type="note" data-tags="personal-update wikipedia academia rabbit-hole-documentary research" data-index="20" data-categories="UGVyc29uYWwlMjB1cGRhdGUlMkNXaWtpcGVkaWElMkNhY2FkZW1pYSUyQ1JhYmJpdCUyMEhvbGUlMjBkb2N1bWVudGFyeSUyQ3Jlc2VhcmNo" data-listing-date-sort="1780297200000" data-listing-file-modified-sort="1797260428315" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
 <div class="feed-item-body">
 
 
@@ -1517,13 +1720,12 @@ Wikimania 2026 workshop on turning open datasets into public knowledge: R script
 
 <div class="feed-month">April 2026</div>
 
-<div class="feed-item feed-item-post feed-item-noimage" id="feed-ai-is-the-mechanical-reproduction-of-human-thought-not-a-means-to-replace-it" data-feed-type="post" data-tags="bolivia" data-index="17" data-categories="Qm9saXZpYQ==" data-listing-date-sort="1776142800000">
+<div class="feed-item feed-item-post feed-item-noimage" id="feed-ai-is-the-mechanical-reproduction-of-human-thought-not-a-means-to-replace-it" data-feed-type="post" data-tags="bolivia" data-index="21" data-categories="Qm9saXZpYQ==" data-listing-date-sort="1776150000000">
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2026/04/14/ai-is-the-mechanical-reproduction-of-human-thought-not-a-means-to-replace-it/">AI is the mechanical reproduction of human thought, not a means to replace it.</a></h2>
-I’m going to be writing a lot more about AI, among other things. In part this is because a nearly unfathomable investment is being made into this technology,.
-```{=html}
+<p>I’m going to be writing a lot more about AI, among other things. In part this is because a nearly unfathomable investment is being made into this technology,.</p>
 <div class="feed-actions"><a href="https://woborders.blog/2026/04/14/ai-is-the-mechanical-reproduction-of-human-thought-not-a-means-to-replace-it/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1543,15 +1745,14 @@ I’m going to be writing a lot more about AI, among other things. In part this 
 
 <div class="feed-month">March 2026</div>
 
-<div class="feed-item feed-item-post" id="feed-worse-than-useless-google-gemini-synthesizes-pro-military-fan-fiction-about-school-attack-in-iran" data-feed-type="post" data-tags="ai-failure-modes" data-index="18" data-categories="QUklMjBGYWlsdXJlJTIwTW9kZXM=" data-listing-date-sort="1772344800000">
+<div class="feed-item feed-item-post" id="feed-worse-than-useless-google-gemini-synthesizes-pro-military-fan-fiction-about-school-attack-in-iran" data-feed-type="post" data-tags="ai-failure-modes" data-index="22" data-categories="QUklMjBGYWlsdXJlJTIwTW9kZXM=" data-listing-date-sort="1772352000000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2026/03/01/gemini-fanfic-iran/"><img src="./images/posts/bbc_minab_installation_map.jpg" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2026/03/01/gemini-fanfic-iran/">Worse than useless: Google Gemini synthesizes pro-military fan fiction about school attack in Iran</a></h2>
-The author asked Google Gemini to research the air strike on a girls' primary school in Minab, Iran, and its possible motivation; the model responded with fabricated sources and lurid details that justified the attack.
-```{=html}
+<p>The author asked Google Gemini to research the air strike on a girls’ primary school in Minab, Iran, and its possible motivation; the model responded with fabricated sources and lurid details that justified the attack.</p>
 <div class="feed-actions"><a href="https://woborders.blog/2026/03/01/gemini-fanfic-iran/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1571,15 +1772,14 @@ The author asked Google Gemini to research the air strike on a girls' primary sc
 
 <div class="feed-month">December 2025</div>
 
-<div class="feed-item feed-item-post" id="feed-israel-2025-some-acknowledge-our-genocide-while-most-endorse-escalation" data-feed-type="post" data-tags="israel gaza genocide" data-index="19" data-categories="SXNyYWVsJTJDR2F6YSUyQ2dlbm9jaWRl" data-listing-date-sort="1766815200000">
+<div class="feed-item feed-item-post" id="feed-israel-2025-some-acknowledge-our-genocide-while-most-endorse-escalation" data-feed-type="post" data-tags="israel gaza genocide" data-index="23" data-categories="SXNyYWVsJTJDR2F6YSUyQ2dlbm9jaWRl" data-listing-date-sort="1766822400000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2025/12/27/israel-2025-video/"><img src="./images/posts/btselem_genocide_report.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2025/12/27/israel-2025-video/">Israel 2025: Some acknowledge “Our Genocide,” while most endorse escalation</a></h2>
-If you’ve taken a step back from the endless stream of video-documented destruction in Gaza, something even Israel-aligned political voices have been compelled to describe as “a wall of carnage,” perhaps it is time to re-engage with the political realities of the society that has waged war (at high and lower intensity) on the occupied territories of the Gaza Strip and West Bank for the last twenty
-```{=html}
+<p>If you’ve taken a step back from the endless stream of video-documented destruction in Gaza, something even Israel-aligned political voices have been compelled to describe as “a wall of carnage,” perhaps it is time to re-engage with the political realities of the society that has waged war (at high and lower intensity) on the occupied territories of the Gaza Strip and West Bank for the last twenty</p>
 <div class="feed-actions"><a href="https://woborders.blog/2025/12/27/israel-2025-video/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1603,15 +1803,14 @@ If you’ve taken a step back from the endless stream of video-documented destru
 
 <div class="feed-month">July 2025</div>
 
-<div class="feed-item feed-item-post" id="feed-on-charles-mcmillian-outstanding-witness-in-the-murder-of-george-floyd" data-feed-type="post" data-tags="politics violence" data-index="20" data-categories="cG9saXRpY3MlMkN2aW9sZW5jZQ==" data-listing-date-sort="1753506000000">
+<div class="feed-item feed-item-post" id="feed-on-charles-mcmillian-outstanding-witness-in-the-murder-of-george-floyd" data-feed-type="post" data-tags="politics violence" data-index="24" data-categories="cG9saXRpY3MlMkN2aW9sZW5jZQ==" data-listing-date-sort="1753513200000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2025/07/26/on-charles-mcmillian-outstanding-witness-in-the-murder-of-george-floyd/"><img src="./images/posts/charles_mcmillian.jpg" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2025/07/26/on-charles-mcmillian-outstanding-witness-in-the-murder-of-george-floyd/">On Charles McMillian, outstanding witness in the murder of George Floyd</a></h2>
-This is Charles McMillian, who begged George Floyd to do anything to survive, and who begged Officer Chauvin to stop killing him. I love this man’s courage, his caring, his ability to put on a suit and hope that his words will matter in the trial of Floyd’s killer in the way they didn’t matter in the moment Floyd’s life hung in the balance, and I love him in his grieving for the helplessness of th
-```{=html}
+<p>This is Charles McMillian, who begged George Floyd to do anything to survive, and who begged Officer Chauvin to stop killing him. I love this man’s courage, his caring, his ability to put on a suit and hope that his words will matter in the trial of Floyd’s killer in the way they didn’t matter in the moment Floyd’s life hung in the balance, and I love him in his grieving for the helplessness of th</p>
 <div class="feed-actions"><a href="https://woborders.blog/2025/07/26/on-charles-mcmillian-outstanding-witness-in-the-murder-of-george-floyd/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1633,15 +1832,14 @@ This is Charles McMillian, who begged George Floyd to do anything to survive, an
 
 <div class="feed-month">June 2025</div>
 
-<div class="feed-item feed-item-post" id="feed-no-kings-protests-were-extraordinary-how-exactly" data-feed-type="post" data-tags="politics protest" data-index="21" data-categories="cG9saXRpY3MlMkNwcm90ZXN0" data-listing-date-sort="1749963600000">
+<div class="feed-item feed-item-post" id="feed-no-kings-protests-were-extraordinary-how-exactly" data-feed-type="post" data-tags="politics protest" data-index="25" data-categories="cG9saXRpY3MlMkNwcm90ZXN0" data-listing-date-sort="1749970800000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2025/06/15/no-kings-protests-were-extraordinary-how-exactly/"><img src="./images/posts/no_kings_screenshot_15jun2025.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2025/06/15/no-kings-protests-were-extraordinary-how-exactly/">No Kings protests were extraordinary. How exactly?</a></h2>
-Americans, citizens and immigrants alike, protested on Saturday, June 14, in exceptional numbers as a wave of No Kings protests became the most widespread public repudiation of the second Donald Trump administration. These protests, which were undoubtedly energized by the standoff between Los Angeles-area communities and Federal troops, could mark a turning point from isolated protests to mass res
-```{=html}
+<p>Americans, citizens and immigrants alike, protested on Saturday, June 14, in exceptional numbers as a wave of No Kings protests became the most widespread public repudiation of the second Donald Trump administration. These protests, which were undoubtedly energized by the standoff between Los Angeles-area communities and Federal troops, could mark a turning point from isolated protests to mass res</p>
 <div class="feed-actions"><a href="https://woborders.blog/2025/06/15/no-kings-protests-were-extraordinary-how-exactly/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1661,15 +1859,14 @@ Americans, citizens and immigrants alike, protested on Saturday, June 14, in exc
 
 </div>
 
-<div class="feed-item feed-item-post" id="feed-resistance-to-trump-reaches-its-first-turning-point" data-feed-type="post" data-tags="politics protest" data-index="22" data-categories="cG9saXRpY3MlMkNwcm90ZXN0" data-listing-date-sort="1749790800000">
+<div class="feed-item feed-item-post" id="feed-resistance-to-trump-reaches-its-first-turning-point" data-feed-type="post" data-tags="politics protest" data-index="26" data-categories="cG9saXRpY3MlMkNwcm90ZXN0" data-listing-date-sort="1749798000000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2025/06/13/resistance-to-trump-reaches-its-first-turning-point/"><img src="./images/posts/humanite_frontline_11juin2025.png" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2025/06/13/resistance-to-trump-reaches-its-first-turning-point/">Resistance to Trump reaches its first turning point</a></h2>
-“The Whole World Is Watching.” It’s been decades since American protesters chanted this sentence at American police in an effort to deter violence and brutality. But it has perhaps never been more true than right now. The political drama of the USA in 2025 has the world riveted, and I as I walked through the modern train station in Potsdammer Platz, built where the Berlin Wall once stood, the face
-```{=html}
+<p>“The Whole World Is Watching.” It’s been decades since American protesters chanted this sentence at American police in an effort to deter violence and brutality. But it has perhaps never been more true than right now. The political drama of the USA in 2025 has the world riveted, and I as I walked through the modern train station in Potsdammer Platz, built where the Berlin Wall once stood, the face</p>
 <div class="feed-actions"><a href="https://woborders.blog/2025/06/13/resistance-to-trump-reaches-its-first-turning-point/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1691,15 +1888,14 @@ Americans, citizens and immigrants alike, protested on Saturday, June 14, in exc
 
 <div class="feed-month">May 2025</div>
 
-<div class="feed-item feed-item-post" id="feed-trump-s-authoritarian-turn-is-everyone-s-problem" data-feed-type="post" data-tags="politics" data-index="23" data-categories="cG9saXRpY3M=" data-listing-date-sort="1747458000000">
+<div class="feed-item feed-item-post" id="feed-trump-s-authoritarian-turn-is-everyone-s-problem" data-feed-type="post" data-tags="politics" data-index="27" data-categories="cG9saXRpY3M=" data-listing-date-sort="1747465200000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2025/05/17/trump-authoritarian-everyone/"><img src="./images/posts/peoples_march_washington_18jan2025.jpg" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2025/05/17/trump-authoritarian-everyone/">Trump’s authoritarian turn is everyone’s problem</a></h2>
-It’s May 2025, and it feels like every new conversation (in my circles? in the United States? far beyond that?) needs to start with an acknowledgement of the bleak bigger picture on the national and global stage. Like every How are you? could be personal, but could also be a How are you coping with these unfathomable times?
-```{=html}
+<p>It’s May 2025, and it feels like every new conversation (in my circles? in the United States? far beyond that?) needs to start with an acknowledgement of the bleak bigger picture on the national and global stage. Like every How are you? could be personal, but could also be a How are you coping with these unfathomable times?</p>
 <div class="feed-actions"><a href="https://woborders.blog/2025/05/17/trump-authoritarian-everyone/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1719,15 +1915,14 @@ It’s May 2025, and it feels like every new conversation (in my circles? in the
 
 <div class="feed-month">February 2025</div>
 
-<div class="feed-item feed-item-post" id="feed-prom-for-the-us-tech-oligarchy" data-feed-type="post" data-tags="media-and-technology politics" data-index="24" data-categories="TWVkaWElMjBhbmQlMjBUZWNobm9sb2d5JTJDcG9saXRpY3M=" data-listing-date-sort="1738389600000">
+<div class="feed-item feed-item-post" id="feed-prom-for-the-us-tech-oligarchy" data-feed-type="post" data-tags="media-and-technology politics" data-index="28" data-categories="TWVkaWElMjBhbmQlMjBUZWNobm9sb2d5JTJDcG9saXRpY3M=" data-listing-date-sort="1738396800000">
 
 <div class="feed-post-image"><a href="https://woborders.blog/2025/02/01/prom-tech-oligarchy/"><img src="./images/posts/tech_oligarchs_at_inauguration.jpg" loading="lazy"></a></div>
 
 <div class="feed-item-main">
 <div class="feed-kicker">Carwil without Borders</div>
 <h2 class="feed-post-title anchored"><a href="https://woborders.blog/2025/02/01/prom-tech-oligarchy/">Prom for the US tech oligarchy</a></h2>
-It was an inescapable image of the 2025 presidential inauguration: the joint appearance of Mark Zuckerberg (CEO, Meta), Priscilla Chan (co-CEO and operating leader of the Chan Zuckerberg Initiative, and Zuckerberg’s spouse), Jeff Bezos (founder, Amazon) Lauren Sanchez (Bezos’ fiancée and co-chair of the Bezos Earth Fund), Sundar Pichai (CEO, Alphabet/Google), Elon Musk (CEO, Tesla, SpaceX, and Twi
-```{=html}
+<p>It was an inescapable image of the 2025 presidential inauguration: the joint appearance of Mark Zuckerberg (CEO, Meta), Priscilla Chan (co-CEO and operating leader of the Chan Zuckerberg Initiative, and Zuckerberg’s spouse), Jeff Bezos (founder, Amazon) Lauren Sanchez (Bezos’ fiancée and co-chair of the Bezos Earth Fund), Sundar Pichai (CEO, Alphabet/Google), Elon Musk (CEO, Tesla, SpaceX, and Twi</p>
 <div class="feed-actions"><a href="https://woborders.blog/2025/02/01/prom-tech-oligarchy/">Read →</a> <a href="https://woborders.blog/2026/05/22/following-my-work-in-2026/">Subscribe</a></div>
 </div>
 <div class="feed-item-meta">
@@ -1750,6 +1945,9 @@ It was an inescapable image of the 2025 presidential inauguration: the joint app
 </div>
 <div class="feed-empty d-none">No items match this filter.</div>
 <div class="listing-no-matching d-none">No matching items</div>
+<nav id="feed-listing-pagination" class="listing-pagination" aria-label="Page Navigation">
+  <ul class="pagination"></ul>
+</nav>
 
 </div>
 <p>Older items are collected in the <a href="./months/index.html">monthly archive</a>.</p>
@@ -2265,6 +2463,38 @@ document.addEventListener("DOMContentLoaded", function() {
   });
 });
 </script>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

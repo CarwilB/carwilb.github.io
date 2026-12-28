@@ -10,7 +10,7 @@
 <atom:link href="https://carwil.net/tags/ai-wins.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Mon, 02 Nov 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 02 Nov 2026 08:00:00 GMT</lastBuildDate>
 <item>
   <title>1,129 tabs, filed automatically</title>
   <link>https://carwil.net/months/2026-11.html#feed-2026-11-02-tab-stash-zotero</link>
@@ -24,7 +24,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>Successful (90%+) reorganization of more than a 1,000 open tabs with all academic papers filed to Zotero. Done with Posit Assistant and GLM 5.3 Flash.</p>
 <div class="feed-image-pair">
@@ -37,7 +37,7 @@
 
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">2 Nov 2026, 11:13 am</div>
 <div class="feed-meta-label">Tags</div>
@@ -45,13 +45,13 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-11.html">November 2026</a>
-</aside>
+</div>
 </div>
 
  ]]></description>
   <category>AI Wins</category>
   <guid>https://carwil.net/months/2026-11.html#feed-2026-11-02-tab-stash-zotero</guid>
-  <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
+  <pubDate>Mon, 02 Nov 2026 08:00:00 GMT</pubDate>
   <media:content url="https://carwil.net/images/micro/2026-11-02-posit-ai-tab-stash-prompt.png" medium="image" type="image/png" height="221" width="144"/>
 </item>
 </channel>

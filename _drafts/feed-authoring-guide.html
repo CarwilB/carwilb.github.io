@@ -3775,6 +3775,8 @@ outline: none;
   <li><a href="#shared-parameters" id="toc-shared-parameters" class="nav-link active" data-scroll-target="#shared-parameters">Shared parameters</a></li>
   <li><a href="#micro_new-write-a-note-quote-or-pull-stub" id="toc-micro_new-write-a-note-quote-or-pull-stub" class="nav-link" data-scroll-target="#micro_new-write-a-note-quote-or-pull-stub"><code>micro_new()</code> — write a note, quote, or pull stub</a></li>
   <li><a href="#mastodon_thread-bluesky_thread-import-a-social-thread" id="toc-mastodon_thread-bluesky_thread-import-a-social-thread" class="nav-link" data-scroll-target="#mastodon_thread-bluesky_thread-import-a-social-thread"><code>mastodon_thread()</code> / <code>bluesky_thread()</code> — import a social thread</a></li>
+  <li><a href="#posting-a-micro-item-to-mastodon-micro_toot-mastodon_flush" id="toc-posting-a-micro-item-to-mastodon-micro_toot-mastodon_flush" class="nav-link" data-scroll-target="#posting-a-micro-item-to-mastodon-micro_toot-mastodon_flush">Posting a micro item to Mastodon — <code>micro_toot()</code> / <code>mastodon_flush()</code></a></li>
+  <li><a href="#alt-text-in-a-file-alt-file.lua" id="toc-alt-text-in-a-file-alt-file.lua" class="nav-link" data-scroll-target="#alt-text-in-a-file-alt-file.lua">Alt text in a file (<code>alt-file.lua</code>)</a></li>
   <li><a href="#local_pull-card-for-a-page-already-on-carwil.net" id="toc-local_pull-card-for-a-page-already-on-carwil.net" class="nav-link" data-scroll-target="#local_pull-card-for-a-page-already-on-carwil.net"><code>local_pull()</code> — card for a page already on carwil.net</a></li>
   <li><a href="#pull_to_micro-turn-a-pull-card-into-a-full-feed-note" id="toc-pull_to_micro-turn-a-pull-card-into-a-full-feed-note" class="nav-link" data-scroll-target="#pull_to_micro-turn-a-pull-card-into-a-full-feed-note"><code>pull_to_micro()</code> — turn a pull card into a full feed note</a></li>
   <li><a href="#sync_feed-housekeeping-usually-automatic" id="toc-sync_feed-housekeeping-usually-automatic" class="nav-link" data-scroll-target="#sync_feed-housekeeping-usually-automatic"><code>sync_feed()</code> — housekeeping (usually automatic)</a></li>
@@ -3920,26 +3922,76 @@ outline: none;
 </div>
 <p>Real items made this way: [2026-11-26-waymo-transit-lane] (Mastodon), [2026-11-11-huang-colom-headlines] (Bluesky, then hand-edited: <code>image-side: right</code> and a woborders <code>blog-*</code> card).</p>
 </section>
+<section id="posting-a-micro-item-to-mastodon-micro_toot-mastodon_flush" class="level2">
+<h2 class="anchored" data-anchor-id="posting-a-micro-item-to-mastodon-micro_toot-mastodon_flush">Posting a micro item to Mastodon — <code>micro_toot()</code> / <code>mastodon_flush()</code></h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">micro_toot</span>(file, <span class="at">echo =</span> <span class="cn">TRUE</span>, <span class="at">dry_run =</span> <span class="cn">FALSE</span>, ...)</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mastodon_flush</span>(<span class="at">echo =</span> <span class="cn">TRUE</span>, <span class="at">dry_run =</span> <span class="cn">FALSE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Post a micro item to <span class="citation" data-cites="Carwil">@Carwil</span><span class="citation" data-cites="mastodon.online">@mastodon.online</span> and record the status URL back on the item (<code>mastodon: &lt;url&gt;</code>, plus <code>discuss:</code> if the item has none). Needs a write-scoped token in <code>~/.Renviron</code> as <code>MASTODON_POST_TOKEN</code> (<code>MASTODON_TOKEN</code> stays read-only).</p>
+<ul>
+<li>Text comes from <code>description:</code> when present (direct-to-feed items), otherwise the body; markdown is converted to plain text (links become <code>text (url)</code>).</li>
+<li>Images come from <code>image:</code>/<code>image2:</code> front matter <strong>and any image embedded in the body</strong> (in order, deduped). They upload as Mastodon media, max 4 per status, spread across a thread.</li>
+<li>Alt text per image, first match wins: <code>image-alt:</code>/<code>image2-alt:</code> (front matter) → <code>alt-file=&quot;…&quot;</code> attribute → <code>fig-alt=&quot;…&quot;</code> attribute → <code>![bracket alt]</code> → sidecar file <code>&lt;image-without-extension&gt;.alt.txt</code> (see the next section).</li>
+<li>Tags are hashtagged <strong>inline</strong> wherever the tag words appear in the toot text (<code>the GEO Group (24,040)</code> → <code>the #GEOGroup (24,040)</code>, case-insensitive at word boundaries, never inside URLs); tags that never appear in the text are appended to the end of the <strong>first</strong> toot. <code>hashtags = FALSE</code> skips all tagging.</li>
+<li>Text is auto-paged at ~300 characters per toot (URLs count as 23) so the Bluesky echo stays clean; chunks are numbered (n/m). Pass a different <code>limit=</code> to <code>micro_toot()</code> to change it.</li>
+<li>Queue workflow: <code>micro_new(..., mastodon = TRUE)</code> marks the item <code>mastodon: queue</code>; <code>mastodon_flush()</code> posts every queued item (run after reviewing them).</li>
+<li><code>dry_run = TRUE</code> returns the toot chunks and media without posting.</li>
+<li><code>echo = FALSE</code> appends « to the text, which stops the Bluesky echo.</li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">micro_new</span>(<span class="st">&quot;note&quot;</span>, <span class="st">&quot;my-slug&quot;</span>, <span class="at">tags =</span> <span class="st">&quot;transit&quot;</span>, <span class="at">mastodon =</span> <span class="cn">TRUE</span>)  <span class="co"># create + queue</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">micro_toot</span>(<span class="st">&quot;my-slug&quot;</span>, <span class="at">dry_run =</span> <span class="cn">TRUE</span>)                            <span class="co"># preview</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">mastodon_flush</span>()                                                 <span class="co"># post the queue</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co"># or post one item directly:</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="fu">micro_toot</span>(<span class="st">&quot;micro/2026-12-27-my-slug.qmd&quot;</span>)</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="co"># from a terminal: Rscript micro_new.R toot &lt;slug-or-file&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<section id="the-queue-how-mastodon_flush-works" class="level3">
+<h3 class="anchored" data-anchor-id="the-queue-how-mastodon_flush-works">The queue: how <code>mastodon_flush()</code> works</h3>
+<p><code>mastodon_flush()</code> scans <code>micro/*.qmd</code> for items whose front matter says <code>mastodon: queue</code> and posts each one, one at a time, in file order. For each item it prints a line per toot with its URL, and after the thread completes it rewrites the item’s front matter — <code>mastodon: queue</code> becomes <code>mastodon: &lt;root status URL&gt;</code> (the thread’s first toot), <code>discuss:</code> is added only if the item doesn’t already have one, and <code>sync_feed()</code> refreshes the thread/tag/month pages.</p>
+<ul>
+<li><strong>Queueing</strong> happens at creation (<code>micro_new(..., mastodon = TRUE)</code>) or by hand — add a <code>mastodon: queue</code> line to any item’s front matter. Editing after queueing is expected: flush posts the text exactly as it stands when you run it.</li>
+<li><strong>It drains itself.</strong> Because the rewrite replaces <code>queue</code>, a posted item drops out of the queue automatically; running <code>mastodon_flush()</code> again is a safe no-op (“No queued items.”).</li>
+<li><strong>Preview the whole queue</strong> with <code>mastodon_flush(dry_run = TRUE)</code> — nothing is posted; it prints every queued item’s media list and full toot-by-toot text (and returns the details invisibly).</li>
+<li><strong>Other flags</strong>: <code>echo = FALSE</code> and <code>hashtags = FALSE</code> pass through to every item posted.</li>
+<li><strong>Partial failure</strong>: if posting dies partway (network, API error), the failed item still says <code>mastodon: queue</code> because the front-matter rewrite only happens after the full thread posts. Delete any stray toots on Mastodon, then re-flush to repost the whole thread.</li>
+<li>A queued item renders on the site like any other note; the <code>mastodon: queue</code> line is inert to Quarto.</li>
+</ul>
+</section>
+</section>
+<section id="alt-text-in-a-file-alt-file.lua" class="level2">
+<h2 class="anchored" data-anchor-id="alt-text-in-a-file-alt-file.lua">Alt text in a file (<code>alt-file.lua</code>)</h2>
+<p>Long alt text can live in a text file instead of inside the image attribute. The image keeps an empty bracket; the alt comes from a file:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="sc">!</span>[](<span class="sc">/</span>images<span class="sc">/</span>micro<span class="sc">/</span>my<span class="sc">-</span>slug<span class="fl">-1.</span>png){alt<span class="sc">-</span>file<span class="ot">=</span><span class="st">&quot;images/micro/my-slug-1.alt.txt&quot;</span>}</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="co"># or with no attribute at all — the sidecar file is picked up automatically:</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="sc">!</span>[](<span class="sc">/</span>images<span class="sc">/</span>micro<span class="sc">/</span>my<span class="sc">-</span>slug<span class="fl">-1.</span>png)</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="co"># alt read from images/micro/my-slug-1.alt.txt (image path minus extension)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>The <code>alt-file.lua</code> project filter applies the file’s contents as the page’s alt text at render time (project-root-relative paths; a leading <code>/</code> is ignored). <code>micro_toot()</code> uses the same files when uploading media. An explicit <code>alt-file=</code> attribute wins over an inline <code>fig-alt=</code>; a sidecar is only used when the image has no other alt text.</p>
+</section>
 <section id="local_pull-card-for-a-page-already-on-carwil.net" class="level2">
 <h2 class="anchored" data-anchor-id="local_pull-card-for-a-page-already-on-carwil.net"><code>local_pull()</code> — card for a page already on carwil.net</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">local_pull</span>(file, date, <span class="at">slug =</span> <span class="cn">NULL</span>, <span class="at">tags =</span> <span class="fu">character</span>(), <span class="at">kicker =</span> <span class="st">&quot;Talk&quot;</span>,</span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>           <span class="at">description =</span> <span class="cn">NULL</span>, <span class="at">title =</span> <span class="cn">NULL</span>, <span class="at">image =</span> <span class="cn">NULL</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">local_pull</span>(file, date, <span class="at">slug =</span> <span class="cn">NULL</span>, <span class="at">tags =</span> <span class="fu">character</span>(), <span class="at">kicker =</span> <span class="st">&quot;Talk&quot;</span>,</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>           <span class="at">description =</span> <span class="cn">NULL</span>, <span class="at">title =</span> <span class="cn">NULL</span>, <span class="at">image =</span> <span class="cn">NULL</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Writes a <code>feed-pulls/&lt;date&gt;-&lt;slug&gt;.yml</code> stub whose card links to the rendered page. <code>title</code> and <code>image</code> fall back to the target page’s front matter (a relative image is resolved against the page’s own directory); <code>description</code> falls back to the page’s <code>description:</code> field. <code>kicker</code> defaults to <code>Talk</code>. The card stays a stub — it is not converted into a note.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">local_pull</span>(<span class="st">&quot;talks/2026-wikimania-automating.qmd&quot;</span>, <span class="st">&quot;2026-07-24&quot;</span>,</span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>           <span class="at">tags =</span> <span class="fu">c</span>(<span class="st">&quot;Wikipedia&quot;</span>, <span class="st">&quot;research&quot;</span>), <span class="at">kicker =</span> <span class="st">&quot;Talk&quot;</span>,</span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>           <span class="at">description =</span> <span class="st">&quot;Wikimania 2026 workshop on turning open datasets into public knowledge…&quot;</span>,</span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>           <span class="at">title =</span> <span class="st">&quot;Making Open Data into Public Knowledge&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">local_pull</span>(<span class="st">&quot;talks/2026-wikimania-automating.qmd&quot;</span>, <span class="st">&quot;2026-07-24&quot;</span>,</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>           <span class="at">tags =</span> <span class="fu">c</span>(<span class="st">&quot;Wikipedia&quot;</span>, <span class="st">&quot;research&quot;</span>), <span class="at">kicker =</span> <span class="st">&quot;Talk&quot;</span>,</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>           <span class="at">description =</span> <span class="st">&quot;Wikimania 2026 workshop on turning open datasets into public knowledge…&quot;</span>,</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>           <span class="at">title =</span> <span class="st">&quot;Making Open Data into Public Knowledge&quot;</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Real item made this way: the July 2026 Wikimania talk card.</p>
 </section>
 <section id="pull_to_micro-turn-a-pull-card-into-a-full-feed-note" class="level2">
 <h2 class="anchored" data-anchor-id="pull_to_micro-turn-a-pull-card-into-a-full-feed-note"><code>pull_to_micro()</code> — turn a pull card into a full feed note</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pull_to_micro</span>(stub, <span class="at">slug =</span> <span class="cn">NULL</span>, <span class="at">tags =</span> <span class="cn">NULL</span>, <span class="at">title =</span> <span class="cn">NULL</span>,</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>              <span class="at">thread =</span> <span class="cn">NULL</span>, <span class="at">discuss =</span> <span class="cn">TRUE</span>, <span class="at">skip =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pull_to_micro</span>(stub, <span class="at">slug =</span> <span class="cn">NULL</span>, <span class="at">tags =</span> <span class="cn">NULL</span>, <span class="at">title =</span> <span class="cn">NULL</span>,</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>              <span class="at">thread =</span> <span class="cn">NULL</span>, <span class="at">discuss =</span> <span class="cn">TRUE</span>, <span class="at">skip =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Converts a <code>feed-pulls/*.yml</code> stub into an editable micro note. The stub’s <code>description</code> becomes the note’s feed text and opening paragraph; the pulled post becomes a horizontal blog-link card (<code>blog-*</code> front matter) at the end of the item; the stub is deleted so the item isn’t listed twice.</p>
 <ul>
@@ -3949,15 +4001,15 @@ outline: none;
 <li>External stubs from the RSS fetcher also get their URL added to <code>data/feed_skips.yml</code> so the fetcher doesn’t recreate the stub (<code>skip = FALSE</code> to suppress). The <code>feed_skips.yml</code> entry must match the stub’s exact <code>path:</code> URL.</li>
 </ul>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pull_to_micro</span>(<span class="st">&quot;2026-12-04-go-see-naza&quot;</span>, <span class="at">slug =</span> <span class="st">&quot;go-see-naza&quot;</span>,</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>              <span class="at">tags =</span> <span class="fu">c</span>(<span class="st">&quot;film&quot;</span>, <span class="st">&quot;Palestine&quot;</span>, <span class="st">&quot;Gaza&quot;</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">pull_to_micro</span>(<span class="st">&quot;2026-12-04-go-see-naza&quot;</span>, <span class="at">slug =</span> <span class="st">&quot;go-see-naza&quot;</span>,</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>              <span class="at">tags =</span> <span class="fu">c</span>(<span class="st">&quot;film&quot;</span>, <span class="st">&quot;Palestine&quot;</span>, <span class="st">&quot;Gaza&quot;</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Real item made this way: [2026-12-04-go-see-naza], whose <code>description:</code> was then replaced with the full text and a <code></code> embed.</p>
 </section>
 <section id="sync_feed-housekeeping-usually-automatic" class="level2">
 <h2 class="anchored" data-anchor-id="sync_feed-housekeeping-usually-automatic"><code>sync_feed()</code> — housekeeping (usually automatic)</h2>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sync_feed</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sync_feed</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Called by every creating function. Run it by hand after: hand-creating or moving items, editing any item’s <code>categories:</code> or <code>thread:</code>, or editing <code>data/tag_intros.yml</code> (intro text for a tag page, keyed by tag slug, markdown). It normalizes tag spellings to the canonical names in each <code>tags/*.qmd</code>’s <code>tag-name:</code> field, creates missing thread/tag/month pages, and rebuilds <code>months/index.qmd</code>.</p>
 </section>
@@ -3996,18 +4048,22 @@ outline: none;
 <td>Discuss link(s).</td>
 </tr>
 <tr class="even">
+<td><code>continue-anchor: id</code></td>
+<td>“Continue reading” jumps to <code>#id</code> on the item’s page instead of the top (the id must exist in the body, e.g. a <code>::: {#id}</code> fenced div).</td>
+</tr>
+<tr class="odd">
 <td><code>thread: Name</code></td>
 <td>Thread membership.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>[text]{.lead-accent}</code></td>
 <td>Accent-colored bold span in feed and micro page.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code></code></td>
 <td>Inline embedded video (stays 16:9 on the feed).</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>title:</code></td>
 <td>Required for RSS; hidden on the page.</td>
 </tr>

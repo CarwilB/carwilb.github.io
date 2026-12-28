@@ -110,9 +110,11 @@ mastodon_flush(echo = TRUE, dry_run = FALSE)
 
 Post a micro item to @Carwil@mastodon.online and record the status URL back on the item (`mastodon: <url>`, plus `discuss:` if the item has none). Needs a write-scoped token in `~/.Renviron` as `MASTODON_POST_TOKEN` (`MASTODON_TOKEN` stays read-only).
 
-- Text comes from `description:` when present (direct-to-feed items), otherwise the body; markdown is converted to plain text (links become `text (url)`, images drop out and `image:`/`image2:` are attached as media with alt text).
-- The item's tags are appended as hashtags, spaces removed (`Media and Technology` → `#MediaandTechnology`); `hashtags = FALSE` skips them.
-- Text over ~475 characters posts as a self-reply thread, chunks numbered (n/m); URLs count as 23 chars.
+- Text comes from `description:` when present (direct-to-feed items), otherwise the body; markdown is converted to plain text (links become `text (url)`). `toot-source: body` posts the full body even when `description:` holds only a shortened feed excerpt.
+- Images come from `image:`/`image2:` front matter **and any image embedded in the body** (in order, deduped). They upload as Mastodon media, max 4 per status, spread across a thread.
+- Alt text per image, first match wins: `image-alt:`/`image2-alt:` (front matter) → `alt-file="…"` attribute → `fig-alt="…"` attribute → `![bracket alt]` → sidecar file `<image-without-extension>.alt.txt` (see the next section).
+- Tags are hashtagged **inline** wherever the tag words appear in the toot text (`the GEO Group (24,040)` → `the #GEOGroup (24,040)`, case-insensitive at word boundaries, never inside URLs); tags that never appear in the text are appended to the end of the **first** toot. `hashtags = FALSE` skips all tagging.
+- Text is auto-paged at ~300 characters per toot (URLs count as 23) so the Bluesky echo stays clean; chunks are numbered (n/m). Pass a different `limit=` to `micro_toot()`, or set `toot-limit: N` in the item's front matter (raising it toward Mastodon's 500 binds paragraphs into a single toot — the Bluesky echo then truncates at 300).
 - Queue workflow: `micro_new(..., mastodon = TRUE)` marks the item `mastodon: queue`; `mastodon_flush()` posts every queued item (run after reviewing them).
 - `dry_run = TRUE` returns the toot chunks and media without posting.
 - `echo = FALSE` appends « to the text, which stops the Bluesky echo.
@@ -126,6 +128,33 @@ mastodon_flush()                                                 # post the queu
 micro_toot("micro/2026-12-27-my-slug.qmd")
 # from a terminal: Rscript micro_new.R toot <slug-or-file>
 ```
+
+### The queue: how `mastodon_flush()` works
+
+`mastodon_flush()` scans `micro/*.qmd` for items whose front matter says `mastodon: queue` and posts each one, one at a time, in file order. For each item it prints a line per toot with its URL, and after the thread completes it rewrites the item's front matter — `mastodon: queue` becomes `mastodon: <root status URL>` (the thread's first toot), `discuss:` is added only if the item doesn't already have one, and `sync_feed()` refreshes the thread/tag/month pages.
+
+- **Queueing** happens at creation (`micro_new(..., mastodon = TRUE)`) or by hand — add a `mastodon: queue` line to any item's front matter. Editing after queueing is expected: flush posts the text exactly as it stands when you run it.
+- **It drains itself.** Because the rewrite replaces `queue`, a posted item drops out of the queue automatically; running `mastodon_flush()` again is a safe no-op ("No queued items.").
+- **Preview the whole queue** with `mastodon_flush(dry_run = TRUE)` — nothing is posted; it prints every queued item's media list and full toot-by-toot text (and returns the details invisibly).
+- **Other flags**: `echo = FALSE` and `hashtags = FALSE` pass through to every item posted.
+- **Partial failure**: if posting dies partway (network, API error), the failed item still says `mastodon: queue` because the front-matter rewrite only happens after the full thread posts. Delete any stray toots on Mastodon, then re-flush to repost the whole thread.
+- A queued item renders on the site like any other note; the `mastodon: queue` line is inert to Quarto.
+
+## Alt text in a file (`alt-file.lua`)
+
+Long alt text can live in a text file instead of inside the image attribute. The image keeps an empty bracket; the alt comes from a file:
+
+```{r}
+#| eval: false
+![](/images/micro/my-slug-1.png){alt-file="images/micro/my-slug-1-alt.txt"}
+
+# or with no attribute at all — the sidecar file is picked up automatically:
+![](/images/micro/my-slug-1.png)
+# alt read from images/micro/my-slug-1-alt.txt
+# (image name with its extension replaced by -alt.txt)
+```
+
+The `alt-file.lua` project filter applies the file's contents as the page's alt text at render time (project-root-relative paths; a leading `/` is ignored). `micro_toot()` uses the same files when uploading media. An explicit `alt-file=` attribute wins over an inline `fig-alt=`; a sidecar is only used when the image has no other alt text.
 
 ## `local_pull()` — card for a page already on carwil.net
 
@@ -186,8 +215,12 @@ Called by every creating function. Run it by hand after: hand-creating or moving
 | `description: \|` + `continue: false` | Direct-to-feed: full text on the feed, no jump. |
 | `image:` / `image-alt:` | One image floated at one-third width; `image-side: right` floats it right. |
 | `image2:` / `image2-alt:` | Second image, rendered as a two-column pair below the text. |
-| `blog-url:` `blog-title:` `blog-dek:` `blog-image:` `blog-kicker:` | Horizontal card linking to a related post (kicker defaults to "Carwil without Borders"). |
+| `blog-url:` `blog-title:` `blog-dek:` `blog-image:` `blog-kicker:` | Horizontal card linking to a related post (kicker defaults to "Carwil without Borders"). By default the card sits after the item text; put a line reading `{{blogcard}}` inside the item's `description:` (or body) to render it at that spot instead. |
+| `{{blogcard}}` (marker line) | Inline placement of the blog-* card: on its own paragraph/line in `description:` or the body. In the toot text it is stripped. The standalone page replaces the marker paragraph with the card; with no marker the card lands at the end. Requires `blog-url:` to be set. |
 | `discuss: "…"` or `discuss: ["…", "…"]` | Discuss link(s). |
+| `continue-anchor: id` | "Continue reading" jumps to `#id` on the item's page instead of the top (the id must exist in the body, e.g. a `::: {#id}` fenced div). |
+| `toot-limit: N` | Per-toot character budget for Mastodon posting (default 300; hard cap 500). |
+| `toot-source: body` | With a `description:` present, post the full body to Mastodon instead of the (shortened) description. |
 | `thread: Name` | Thread membership. |
 | `[text]{.lead-accent}` | Accent-colored bold span in feed and micro page. |
 | `{{< video URL >}}` | Inline embedded video (stays 16:9 on the feed). |

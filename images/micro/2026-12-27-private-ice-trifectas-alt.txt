@@ -1,0 +1,16 @@
+Two summary tables of privately run facilities and ADP (average daily population) grouped by January 2027 state government party control.
+
+Table 1: "By 2027 governor party:"
+Unshaded table with columns: Governor party (Jan 2027), Facilities, ADP, and Share of private ADP.
+
+* Democratic: 56 (77.8%) Facilities; 41,247 ADP; 71.6% Share of private ADP (bolded).
+* Republican: 16 (22.2%) Facilities; 16,389 ADP; 28.4% Share of private ADP.
+
+Table 2: "By 2027 trifecta status:"
+Table with columns: Government (Jan 2027), States, Facilities, ADP, and Share of private ADP.
+
+* Democratic trifecta (label shaded medium blue): States: AZ (shaded blue), CA, CO, MI (shaded blue), NV (shaded blue), NJ, NM, NY, PA (shaded blue), VA, WA; 24 (33.3%) Facilities; 19,531 ADP; 33.9% Share of private ADP (bolded).
+* Divided, D governor-elect (label shaded light blue): States: TX (shaded blue), GA (shaded blue), KS, OH (shaded blue); 32 (44.4%) Facilities; 21,716 ADP; 37.7% Share of private ADP.
+* Republican trifecta (label shaded light red): States: LA, FL, OK, MS, TN (unshaded); 16 (22.2%) Facilities; 16,389 ADP; 28.4% Share of private ADP.
+
+Note below the tables: "Shading: blue = Democratic governor in January 2027, red = Republican; the brighter blue marks the four states whose governorships flipped to the Democrats in November 2026 (TX, GA, NV, OH). Arizona, Michigan, Nevada, and Pennsylvania also became new Democratic trifectas; Georgia, Ohio, and Texas left the Republican trifecta column."

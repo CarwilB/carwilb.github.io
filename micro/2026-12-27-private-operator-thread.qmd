@@ -1,0 +1,61 @@
+---
+date: "2026-12-27"
+title: "Private ICE detention operators are highly concentrated"
+type: note
+description: |
+  [Private prison operators dominate ICE detention…]{.lead-accent}
+  
+  Of the 65,802 people in US immigration detention around August 1, more than five out every six were held in large private detention centers. The data and maps behind these numbers:
+  
+  {{blogcard}}
+  
+  Three corporations carry out the bulk of the imprisoning: the GEO Group (24,040), CoreCivic (17,393), and LaSalle Corrections (6,431). Management & Training Corporation and Akima also hold thousands of imprisoned immigrants in multiple facilities.
+
+  But the leading role of private prison companies is anything but obvious in ICE detention statistics. Nearly every category of detention can be carried out by private operators
+blog-url: /posts/ice-private-detention/index.html
+blog-title: "Privately run ICE detention, mapped"
+blog-kicker: Carwil.net
+blog-image: /posts/ice-private-detention/map-us-fy25-26-private.png
+mastodon: "https://mastodon.online/@Carwil/117860403511061562"
+categories: [ICE, CoreCivic, GEO Group, LaSalle Corrections]
+continue-anchor: geo-group
+discuss: 
+ - "https://mastodon.online/@Carwil/117860403511061562"
+ - "https://bsky.app/profile/carwil.bsky.social/post/3n5oq4xvl3n2o"
+---
+
+[Private prison operators dominate ICE detention…]{.lead-accent} 
+
+Of the 65,802 people in US immigration detention around August 1, more than five out every six were held in large private detention centers. The data and maps behind these numbers: [Privately run ICE detention, mapped](/posts/ice-private-detention/).
+
+Three corporations carry out the bulk of the imprisoning: the GEO Group (24,040), CoreCivic (17,393), and LaSalle Corrections (6,431). Management & Training Corporation and Akima also hold thousands of imprisoned immigrants in multiple facilities.
+
+But the leading role of private prison companies is anything but obvious in ICE detention statistics. Nearly every category of detention can be carried out by private operators.
+
+::: {#geo-group}
+The GEO Group runs 15 "contract detention facilities" for ICE, but run another dozen detention centers on behalf of the US Marshals Service, the states of Florida and Louisiana, county and parish governments, and ICE itself under a different type of contract.
+
+![](/posts/ice-private-detention/map-geo-facilities.png){alt-file="/posts/ice-private-detention/map-geo-facilities-alt.txt"}
+:::
+
+::: {#corecivic}
+CoreCivic's ICE detainees make up about a quarter of its prisoners and a larger share of its profits.
+
+CoreCivic on Quarter 2: "financial results exceeded our expectations, driven by lower operating costs and slightly higher populations from U.S. Immigration and Customs Enforcement (ICE)." https://ir.corecivic.com/news-releases/news-release-details/corecivic-reports-second-quarter-2026-financial-results
+
+![](/posts/ice-private-detention/map-corecivic-facilities.png){alt-file="/posts/ice-private-detention/map-corecivic-facilities-alt.txt"}
+:::
+
+::: {#lasalle-corrections}
+LaSalle Corrections, a privately-held prison corporation, essentially began as a middle-man operation.
+
+It occupied a niche created by Louisiana's willingness to contract out its prison system, but only to parish-affiliated entities. Then it pivoted to ICE as a second major customer.
+
+![](/posts/ice-private-detention/map-lasalle-2024.png){alt-file="/posts/ice-private-detention/map-lasalle-2024-alt.txt"}
+:::
+
+Consider what the small number of providers means for corporate accountability within the ICE system…
+
+Suppose Congress or a future administration decided that routine medical neglect resulting in immigrant deaths was disqualifying for an ICE contractor, the entire system would grind to a halt.
+
+Similarly if substandard living conditions were held against the operators of detention facilities, there would be a rapid suspension of nearly the entire system.

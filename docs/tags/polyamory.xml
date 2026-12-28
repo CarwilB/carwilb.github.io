@@ -10,7 +10,7 @@
 <atom:link href="https://carwil.net/tags/polyamory.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Wed, 02 Dec 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 08:00:00 GMT</lastBuildDate>
 <item>
   <title>Quick thoughts on The Altruists</title>
   <link>https://carwil.net/months/2026-12.html#feed-2026-12-02-altruists-race-poly-money</link>
@@ -24,7 +24,7 @@
 <a class="micro-topbar-brand" href="../index.html">Carwil.net</a>
 
 </header>
-<div class="micro-layout page-columns page-full">
+<div class="micro-layout">
 <div class="micro-main">
 <p>The recent Netflix series <em>The Altruists</em> on the rise and collapse of FTX makes the “cheat code” that gave Alameda Research access to unlimited borrowing into a quasi-romantic gift to Caroline Ellison, but the financial reality is that she was only an employee.</p>
 <p>FTX CEO Sam Bankman-Fried owned 90% of Alameda Research and Gary Wang owned the rest; Sam owned half of FTX. Sources differ as to whether Ellison owned 0.5% or zero. He awarded himself $2.2B in executive compensation and her a total of $22M, including a one-time bonus of $20M.</p>
@@ -41,7 +41,7 @@
 
 </div>
 </div>
-<aside class="micro-meta">
+<div class="micro-meta">
 <div class="feed-meta-label">Posted</div>
 <div class="micro-posted">2 Dec 2026, 08:56 am</div>
 <div class="feed-meta-label">Tags</div>
@@ -49,23 +49,17 @@
 <div class="feed-meta-label">Browse</div>
 <a href="../feed.html">The whole feed</a>
 <a href="../months/2026-12.html">December 2026</a>
-</aside>
+</div>
 </div>
 
-
-<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
-
-<ol>
-<li id="fn1"><p><strong>Carwil/117717294398084700?</strong>↩︎</p></li>
-</ol>
-</section></div> ]]></description>
+ ]]></description>
   <category>FTX</category>
   <category>race</category>
   <category>polyamory</category>
   <category>gender</category>
   <category>cryptocurrency</category>
   <guid>https://carwil.net/months/2026-12.html#feed-2026-12-02-altruists-race-poly-money</guid>
-  <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
+  <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

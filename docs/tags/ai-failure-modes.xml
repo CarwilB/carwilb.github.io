@@ -10,14 +10,14 @@
 <atom:link href="https://carwil.net/tags/ai-failure-modes.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Sun, 01 Mar 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 01 Mar 2026 08:00:00 GMT</lastBuildDate>
 <item>
   <title>Worse than useless: Google Gemini synthesizes pro-military fan fiction about school attack in Iran</title>
   <link>https://woborders.blog/2026/03/01/gemini-fanfic-iran/</link>
   <description>The author asked Google Gemini to research the air strike on a girls&#39; primary school in Minab, Iran, and its possible motivation; the model responded with fabricated sources and lurid details that justified the attack.</description>
   <category>AI Failure Modes</category>
   <guid>https://woborders.blog/2026/03/01/gemini-fanfic-iran/</guid>
-  <pubDate>Sun, 01 Mar 2026 06:00:00 GMT</pubDate>
+  <pubDate>Sun, 01 Mar 2026 08:00:00 GMT</pubDate>
   <media:content url="https://carwil.net/images/posts/bbc_minab_installation_map.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
