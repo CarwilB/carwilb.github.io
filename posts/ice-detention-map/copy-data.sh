@@ -10,7 +10,7 @@ DEST="$(dirname "$0")/data"
 
 mkdir -p "$DEST"
 
-cp "$SRC/data/facilities_geocoded_full.rds" "$DEST/"
+cp "$SRC/data/facilities_panel_geocoded.rds" "$DEST/"
 cp "$SRC/data/facility_presence.rds"        "$DEST/"
 cp "$SRC/data/facilities_panel.rds"         "$DEST/"
 

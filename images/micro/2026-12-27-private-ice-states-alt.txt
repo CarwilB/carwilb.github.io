@@ -1,4 +1,4 @@
-A color-coded table titled "Privately run facilities by state" with the subtitle: "The top ten states by privately run ADP in the window, then all remaining states together. Shares use the privately run total as the base."
+A color-coded table titled 'Privately run facilities by state' with the subtitle: 'The top ten states by privately run ADP in the window, then all remaining states together. Shares use the privately run total as the base.'
 
 Columns for facilities under 100 (Fac. <10, ADP <10, Fac. 10–99, and ADP 10–99) are omitted below; the remaining columns are State, Fac. ≥100, ADP ≥100, Total ADP, and Share of privately run:
 
@@ -15,4 +15,4 @@ Columns for facilities under 100 (Fac. <10, ADP <10, Fac. 10–99, and ADP 10–
 * **All other states** (unshaded): 11 facilities ≥100; 8,061 (14.0%) ADP ≥100; 8,061 Total ADP; 14.0% Share of privately run
 * **All privately run** (shaded gray): 66 facilities ≥100; 57,475 ADP ≥100; 57,635 Total ADP; 100.0% Share of privately run
 
-Note below the table: "Shading: dark blue = Democratic trifecta, light blue = Democratic governor without trifecta control — Texas and Georgia are the November 2026 flips, whose Democratic governor-elects take office in January 2027 (Republican governors still in office during this window) — red = Republican. “All other states” mixes both parties and is unshaded."
+Note below the table: 'Shading: dark blue = Democratic trifecta, light blue = Democratic governor without trifecta control — Texas and Georgia are the November 2026 flips, whose Democratic governor-elects take office in January 2027 (Republican governors still in office during this window) — red = Republican. “All other states” mixes both parties and is unshaded.'

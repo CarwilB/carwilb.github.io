@@ -108,7 +108,7 @@ mgmt_private_rx <- regex(
 priv <- mgmt |>
   mutate(
     mgmt_private = !is.na(management) & str_detect(management, mgmt_private_rx),
-    private = mgmt_private | canonical_id %in% corp_ids | canonical_id %in% c(221, 401, 38, 134, 197, 313, 404)
+    private = mgmt_private | canonical_id %in% corp_ids | canonical_id %in% c(221, 401, 38, 134, 197, 313, 404, 2057)
   ) |>
   select(canonical_id, private)
 stopifnot(!any(duplicated(priv$canonical_id)))
@@ -123,6 +123,10 @@ stopifnot(!any(duplicated(priv$canonical_id)))
 # 404 Guantánamo Migrant Operations Center = Akima Infrastructure Protection
 # (ICE MOC contract 70CDCR24D00000008, Aug 2024; GAO-27-108665; Durbin
 # congressional oversight report 2026). Camp Six (176) is DoD-run — not flipped.
+# 2057 Krome Hold Room = the Akima tent/holding facility on the Krome North
+# grounds (DDP code KROHOLD; Durbin report: "ICE contracted with Akima to erect
+# a large tent facility ... houses 250 men", ~370 men in early June 2025;
+# OIG-26-29's "hold rooms" are intake rooms INSIDE the main facility — distinct).
 assign_operator <- function(cid, management) {
   case_when(
     cid %in% geo_all$id[!is.na(geo_all$id)] ~ "GEO Group",
@@ -132,6 +136,7 @@ assign_operator <- function(cid, management) {
     cid == 401 ~ "CoreCivic",
     cid %in% c(38, 197, 313, 134) ~ "Akima",
     cid == 404 ~ "Akima",
+    cid == 2057 ~ "Akima",
     cid == 108 ~ "Amentum Services",
     !is.na(management) & str_detect(management, regex("GEO", TRUE)) ~ "GEO Group",
     !is.na(management) & str_detect(management, regex("CoreCivic|Corrections Corporation", TRUE)) ~ "CoreCivic",
@@ -409,7 +414,7 @@ The operator tables use the same format; the final column re-expresses each oper
 | **CoreCivic** {{< wikilink "CoreCivic" >}} | publicly traded corporation (NYSE: CXW) and operator of 44 correctional and detention facilities and 20 residential reentry centers; based in Brentwood, Tennessee. |
 | **LaSalle Corrections** {{< wikilink "LaSalle Corrections" >}} | privately held brand of interrelated companies; family-run prison firm founded in Louisiana in 1997, operating prisons across the South. The FY2025–26 counts include Louisiana ICE Processing, which LaSalle has operated since the end of August 2025. |
 | **Management & Training Corporation** | privately held operator; it operates the Imperial Regional Detention Facility in Calexico, CA, directly for ICE and four other large facilities with local partners. |
-| **Akima** | Alaska Native corporation (owned by NANA Regional Corporation) running the day-to-day operations of four nominally ICE-run service processing centers: Buffalo (Batavia) SPC and Krome North SPC (both since 2014), Florence SPC (since 2018), and Port Isabel (since 2022). These contracts previously belonged to Ahtna, another Alaska Native corporation, and to Asset Protection & Security Services (Florence). A separate Akima subsidiary, Akima Infrastructure Protection, has held the ICE contract for the Guantánamo Bay Migrant Operations Center since August 2024; the adjacent Camp Six, repurposed for immigration detention in 2025, remains a Department of Defense facility. |
+| **Akima** | Alaska Native corporation (owned by NANA Regional Corporation) running the day-to-day operations of four nominally ICE-run service processing centers: Buffalo (Batavia) SPC and Krome North SPC (both since 2014), Florence SPC (since 2018), and Port Isabel (since 2022). These contracts previously belonged to Ahtna, another Alaska Native corporation, and to Asset Protection & Security Services (Florence). A separate Akima subsidiary, Akima Infrastructure Protection, has held the ICE contract for the Guantánamo Bay Migrant Operations Center since August 2024; the adjacent Camp Six, repurposed for immigration detention in 2025, remains a Department of Defense facility. The separately tracked Krome Hold Room (canonical 2057) is also Akima-run: a Senate Judiciary staff report describes a large tent holding facility Akima built on the Krome grounds (250-bed design, about 370 men in early June 2025), which matches the hold room's population record (peak 598 in February 2025). |
 | **Other for-profit** | collects the single-facility operators: Camp East Montana (Fort Bliss), run by Amentum Services (successor to Acquisition Logistics LLC under the task order transferred in March 2026). |
 
 ::: {.panel-tabset}
@@ -453,14 +458,16 @@ The interactive map shows every facility in the FY25–FY26 union: the 244 FY202
 
 Clicking any facility opens an infobox with its operator or type, its ADP and fiscal-year population history as a bar sparkline (ICE annual statistics in gray, Deportation Data Project daily population in blue where the two differ), its DDP peak, and — when a facility first held detainees on or after January 20, 2025 — the date of that first day. 
 
-:::{.column-screen-inset-right}
+:::{.column-page-inset-right}
 ```{r}
 #| label: private-map
 #| warning: false
 library(leaflet)
+library(leaflet.extras)
 library(scales)
 library(htmltools)
 source("add-carto-tiles.R")
+source("map-controls.R")
 
 # Operator / facility-type palette from render_private_static_map() in the
 # ice-detention pipeline (static-facility-map.R): four red shades for the
@@ -568,7 +575,9 @@ map_df <- map_df |>
   filter(!is.na(lat), !is.na(lon)) |>
   mutate(
     radius = rescale(sqrt(adp), to = c(3, 25)),
-    fill_color = unname(pal[map_cat])
+    fill_color = unname(pal[map_cat]),
+    # Hover tooltip / search text (matches the other ICE maps' label pattern)
+    map_label = paste0(facility_name, " (", facility_city, ", ", facility_state, ")")
   )
 
 # ── Sparkbar SVG (from facilities-map-post.R in ice-detention-map-expanded) ──
@@ -776,19 +785,19 @@ popup_html <- map_chr(seq_len(nrow(map_df)), \(i) {
 })
 
 # One group per governance side; reactivated facilities are drawn last with a
-# gold stroke. No hover tooltips (labels disabled by design).
+# gold stroke. Hover tooltips carry the facility name for the search bar.
 add_facilities <- function(map, d, pop, group) {
   a <- d$reactivated
   map |>
     addCircleMarkers(
       data = d[!a, ], lng = ~lon, lat = ~lat, radius = ~radius,
       color = "#333", weight = 0.8, fillColor = ~fill_color, fillOpacity = 0.85,
-      popup = pop[!a], group = group
+      popup = pop[!a], label = ~map_label, group = group
     ) |>
     addCircleMarkers(
       data = d[a, ], lng = ~lon, lat = ~lat, radius = ~radius,
       color = "#ffd700", weight = 2.0, fillColor = ~fill_color, fillOpacity = 0.85,
-      popup = pop[a], group = group
+      popup = pop[a], label = ~map_label, group = group
     )
 }
 
@@ -811,8 +820,8 @@ private_map <- leaflet(width = "100%", height = 620) |>
   addCartoTiles("CartoDB.Positron") |>
   add_facilities(d_priv, popup_priv, "Privately run") |>
   add_facilities(d_pub, popup_pub, "Government-run") |>
-  addLegend(
-    position = "bottomright",
+  add_map_chrome() |>
+  add_collapsible_legend(
     colors = unname(pal[legend_keys]),
     labels = legend_keys,
     title = "Operator / facility type",
@@ -821,6 +830,15 @@ private_map <- leaflet(width = "100%", height = 620) |>
   addLayersControl(
     overlayGroups = c("Privately run", "Government-run"),
     options = layersControlOptions(collapsed = FALSE)
+  ) |>
+  addSearchFeatures(
+    targetGroups = c("Privately run", "Government-run"),
+    options = searchFeaturesOptions(
+      zoom = 9,
+      openPopup = TRUE,
+      position = "topleft",
+      hideMarkerOnCollapse = TRUE
+    )
   )
 private_map
 ```

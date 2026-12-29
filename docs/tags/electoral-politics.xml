@@ -26,46 +26,14 @@
 </header>
 <div class="micro-layout">
 <div class="micro-main">
-<p>The concentration of ICE detention in <a href="micro/2026-12-27-private-operator-thread.qmd">just five corporations</a> is mirrored by concentration in a small number of states.</p>
-<p><img src="https://carwil.net/images/micro/2026-12-27-private-ice-states.png" class="img-fluid" alt="A color-coded table titled &quot;Privately run facilities by state&quot; with the subtitle: &quot;The top ten states by privately run ADP in the window, then all remaining states together. Shares use the privately run total as the base.&quot;
-
-Columns for facilities under 100 (Fac. <10, ADP <10, Fac. 10–99, and ADP 10–99) are omitted below; the remaining columns are State, Fac. ≥100, ADP ≥100, Total ADP, and Share of privately run:
-
-* **TX** (shaded light blue): 19 facilities ≥100; 15,714 (27.3%) ADP ≥100; 15,806 Total ADP; 27.4% Share of privately run
-* **LA** (shaded red): 9 facilities ≥100; 8,365 (14.5%) ADP ≥100; 8,365 Total ADP; 14.5% Share of privately run
-* **CA** (shaded dark blue): 8 facilities ≥100; 7,064 (12.3%) ADP ≥100; 7,064 Total ADP; 12.3% Share of privately run
-* **GA** (shaded light blue): 5 facilities ≥100; 5,295 (9.2%) ADP ≥100; 5,363 Total ADP; 9.3% Share of privately run
-* **FL** (shaded red): 3 facilities ≥100; 2,726 (4.7%) ADP ≥100; 2,726 Total ADP; 4.7% Share of privately run
-* **OK** (shaded red): 2 facilities ≥100; 2,399 (4.2%) ADP ≥100; 2,399 Total ADP; 4.2% Share of privately run
-* **MS** (shaded red): 1 facility ≥100; 2,388 (4.1%) ADP ≥100; 2,388 Total ADP; 4.1% Share of privately run
-* **AZ** (shaded dark blue): 4 facilities ≥100; 2,328 (4.0%) ADP ≥100; 2,328 Total ADP; 4.0% Share of privately run
-* **PA** (shaded dark blue): 1 facility ≥100; 1,642 (2.8%) ADP ≥100; 1,642 Total ADP; 2.8% Share of privately run
-* **NM** (shaded dark blue): 3 facilities ≥100; 1,492 (2.6%) ADP ≥100; 1,492 Total ADP; 2.6% Share of privately run
-* **All other states** (unshaded): 11 facilities ≥100; 8,061 (14.0%) ADP ≥100; 8,061 Total ADP; 14.0% Share of privately run
-* **All privately run** (shaded gray): 66 facilities ≥100; 57,475 ADP ≥100; 57,635 Total ADP; 100.0% Share of privately run
-
-Note below the table: &quot;Shading: dark blue = Democratic trifecta, light blue = Democratic governor without trifecta control — Texas and Georgia are the November 2026 flips, whose Democratic governor-elects take office in January 2027 (Republican governors still in office during this window) — red = Republican. “All other states” mixes both parties and is unshaded.&quot;"></p>
+<p>The concentration of ICE detention in <a href="../micro/2026-12-27-private-operator-thread.html">just five corporations</a> is mirrored by concentration in a small number of states.</p>
+<p><img src="https://carwil.net/images/micro/2026-12-27-private-ice-states.png" class="img-fluid" alt="A color-coded table titled 'Privately run facilities by state' with the subtitle: 'The top ten states by privately run ADP in the window, then all remaining states together. Shares use the privately run total as the base.'"></p>
 <div id="electoral-politics">
 <p>Privately run detention facilities are clustered by states, with 27.4% of early August detainees in Texas alone.</p>
 <p>The changes in state government in Texas and Georgia could have big implications for oversight of detention conditions, or even local government collaboration with ICE.</p>
 </div>
 <p>In January 2027, three quarters of private facilities and 71% of detainees will be in states with Democratic governors, including new trifectas in four states.</p>
-<p><img src="https://carwil.net/images/micro/2026-12-27-private-ice-trifectas.png" class="img-fluid" alt="Two summary tables of privately run facilities and ADP (average daily population) grouped by January 2027 state government party control.
-
-Table 1: &quot;By 2027 governor party:&quot;
-Unshaded table with columns: Governor party (Jan 2027), Facilities, ADP, and Share of private ADP.
-
-* Democratic: 56 (77.8%) Facilities; 41,247 ADP; 71.6% Share of private ADP (bolded).
-* Republican: 16 (22.2%) Facilities; 16,389 ADP; 28.4% Share of private ADP.
-
-Table 2: &quot;By 2027 trifecta status:&quot;
-Table with columns: Government (Jan 2027), States, Facilities, ADP, and Share of private ADP.
-
-* Democratic trifecta (label shaded medium blue): States: AZ (shaded blue), CA, CO, MI (shaded blue), NV (shaded blue), NJ, NM, NY, PA (shaded blue), VA, WA; 24 (33.3%) Facilities; 19,531 ADP; 33.9% Share of private ADP (bolded).
-* Divided, D governor-elect (label shaded light blue): States: TX (shaded blue), GA (shaded blue), KS, OH (shaded blue); 32 (44.4%) Facilities; 21,716 ADP; 37.7% Share of private ADP.
-* Republican trifecta (label shaded light red): States: LA, FL, OK, MS, TN (unshaded); 16 (22.2%) Facilities; 16,389 ADP; 28.4% Share of private ADP.
-
-Note below the tables: &quot;Shading: blue = Democratic governor in January 2027, red = Republican; the brighter blue marks the four states whose governorships flipped to the Democrats in November 2026 (TX, GA, NV, OH). Arizona, Michigan, Nevada, and Pennsylvania also became new Democratic trifectas; Georgia, Ohio, and Texas left the Republican trifecta column.&quot;"></p>
+<p><img src="https://carwil.net/images/micro/2026-12-27-private-ice-trifectas.png" class="img-fluid" alt="Two summary tables of privately run facilities and ADP (average daily population) grouped by January 2027 state government party control."></p>
 
 
 <div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">

@@ -14,7 +14,7 @@ discuss:
  - "https://bsky.app/profile/carwil.bsky.social/post/3n5pelap2le24"
 ---
 
-The concentration of ICE detention in [just five corporations](micro/2026-12-27-private-operator-thread.qmd) is mirrored by concentration in a small number of states.
+The concentration of ICE detention in [just five corporations](/micro/2026-12-27-private-operator-thread.qmd) is mirrored by concentration in a small number of states.
 
 ![](/images/micro/2026-12-27-private-ice-states.png)
 

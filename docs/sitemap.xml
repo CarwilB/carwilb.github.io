@@ -282,7 +282,7 @@
   </url>
   <url>
     <loc>https://carwil.net/posts/ice-detention-map-expanded/index.html</loc>
-    <lastmod>2026-11-06T16:41:08.012Z</lastmod>
+    <lastmod>2026-12-28T06:23:26.402Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/posts/redirect-generator.html</loc>
@@ -394,7 +394,7 @@
   </url>
   <url>
     <loc>https://carwil.net/posts/facility-directory/index.html</loc>
-    <lastmod>2026-12-24T16:44:16.249Z</lastmod>
+    <lastmod>2026-12-28T06:17:39.956Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/posts/wikidata-new-property.html</loc>
@@ -406,11 +406,11 @@
   </url>
   <url>
     <loc>https://carwil.net/posts/ice-detention-map/index.html</loc>
-    <lastmod>2026-12-22T21:31:31.497Z</lastmod>
+    <lastmod>2026-12-28T06:17:48.883Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/posts/wiki-ice-coverage/index.html</loc>
-    <lastmod>2026-12-24T16:44:16.271Z</lastmod>
+    <lastmod>2026-12-28T06:17:16.633Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/posts/palestine-archipelago.html</loc>
@@ -706,7 +706,7 @@
   </url>
   <url>
     <loc>https://carwil.net/posts/ice-private-detention/index.html</loc>
-    <lastmod>2026-12-27T03:32:16.074Z</lastmod>
+    <lastmod>2026-12-28T20:51:59.555Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/micro/2026-12-27-private-operator-thread.html</loc>
@@ -714,7 +714,7 @@
   </url>
   <url>
     <loc>https://carwil.net/micro/2026-12-27-private-ice-states-implications.html</loc>
-    <lastmod>2026-12-28T05:38:38.860Z</lastmod>
+    <lastmod>2026-12-29T02:44:05.577Z</lastmod>
   </url>
   <url>
     <loc>https://carwil.net/micro/2026-12-27-tmp-cardtest.html</loc>
@@ -771,5 +771,13 @@
   <url>
     <loc>https://carwil.net/tags/texas.html</loc>
     <lastmod>2026-12-28T04:26:18.228Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/posts/ice-activations/index.html</loc>
+    <lastmod>2026-12-29T01:45:54.042Z</lastmod>
+  </url>
+  <url>
+    <loc>https://carwil.net/micro/zzz-bisect.html</loc>
+    <lastmod>2026-12-29T02:43:04.367Z</lastmod>
   </url>
 </urlset>

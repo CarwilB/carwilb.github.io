@@ -16,7 +16,12 @@ local function read_trim(path)
   if not f then return nil end
   local c = f:read("*a")
   f:close()
-  return c:gsub("^%s+", ""):gsub("%s+$", "")
+  c = c:gsub("^%s+", ""):gsub("%s+$", "")
+  -- Page alt must be a single paragraph: a blank line inside the
+  -- attribute makes Quarto emit "Invalid URI" warnings. The full file
+  -- still goes to the Mastodon alt field (micro_new.R reads it whole).
+  c = c:gsub("\n\n.*$", "")
+  return c
 end
 
 -- Project root: walk up from the input document's directory until a

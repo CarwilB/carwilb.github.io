@@ -1,8 +1,8 @@
 ---
 title: "Interactive Map of ICE Detention Facilities"
-description: "An interactive map of 390 ICE detention facilities (FY2010–FY2026), colored by facility type and sized by average daily population"
+description: "An interactive map of 403 ICE detention facilities (FY2010–FY2026), colored by facility type and sized by average daily population"
 author: "Carwil Bjork-James"
-date: "31 March 2026"
+date: "27 December 2026"
 image: facilities_map_screenshot.png
 ---
 
@@ -10,13 +10,13 @@ image: facilities_map_screenshot.png
 knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
 ```
 
-This interactive map shows 390 U.S. Immigration and Customs Enforcement (ICE) detention facilities active between fiscal years 2010 and 2026. Circle size represents the facility's average daily population (ADP). Color indicates facility type. Open facilities are shown in saturated colors sized by their most recent ADP; closed facilities appear in desaturated tones sized by their peak ADP.
+This interactive map shows 403 U.S. Immigration and Customs Enforcement (ICE) detention facilities active between fiscal years 2010 and 2026. Circle size represents the facility's average daily population (ADP). Color indicates facility type. Open facilities are shown in saturated colors sized by their most recent ADP; closed facilities appear in desaturated tones sized by their peak ADP.
 
 The white circle represents the population-weighted geographic center of all facilities for each fiscal year. You will need to zoom out or scroll to see facilities in Hawaii, Alaska, and several Pacific islands.
 
 Click any facility to see its name, location, type, operational status, and a bar chart of ADP across all available fiscal years. The map is searchable by facility name and location; use two-letter abbreviations to search for states.
 
-::: column-screen-inset
+::: column-page-inset-right
 ```{r map}
 #| fig-asp: 1.1
 source("facilities-map-post.R")
@@ -62,7 +62,7 @@ Building this multi-year map was a multi-step process that I began with a single
 
 It was around this point that I joined Posit's beta test for integrating an AI assistant into RStudio. The Posit Assistant is essential an integration for Claude models as agents with a Posit-specific set of skills into the RStudio IDE. My approach to using the assistant focused on iteratively improving code while maintaining documentation of the wrangling and analysis in Quarto Markdown files. The Posit skills seem particularly well-adapted to creating correspondences among different source encodings of the same entities, a process that can be very manually time-consuming and that is at the heart of stitching together the multiple datasets used here.
 
-Once the number of datasheets I was using grew past two, I used the agent to assemble a canonical list of sites. The 2015 and 2017 datasheets covered multiple years and also introduced the DHS's own unique identifiers (though these are not always in 1-to-1 correspondence with facilities). The 390 facilities shown here are the result of merging the data by facility.
+Once the number of datasheets I was using grew past two, I used the agent to assemble a canonical list of sites. The 2015 and 2017 datasheets covered multiple years and also introduced the DHS's own unique identifiers (though these are not always in 1-to-1 correspondence with facilities). The 403 facilities shown here are the result of merging the data by facility.
 
 My initial purpose for this data wrangling was to write a comprehensive update for the Wikipedia page, [List of Immigration Detention Sites in the United States](https://en.wikipedia.org/wiki/List_of_immigrant_detention_sites_in_the_United_States). To effectively contribute there, one has to keep track of which sites have Wikipedia links and under what titles those links appear. This is a further name-matching effort
 

@@ -25,9 +25,11 @@ library(scales)
 library(htmltools)
 library(targets)
 
+source("map-controls.R")
+
 # ── Load pipeline data ──────────────────────────────────────────────────────
 
-tar_load(c(facilities_geocoded_full, facility_presence, facilities_panel))
+tar_load(c(facilities_panel_geocoded, facility_presence, facilities_panel))
 
 # ── Color palette: facility type ────────────────────────────────────────────
 
@@ -178,7 +180,7 @@ build_popup_html <- function(row, adp_wide_joined, fy_cols) {
 
 fy_levels <- grep("^FY", names(facility_presence), value = TRUE)
 
-map_df <- facilities_geocoded_full |>
+map_df <- facilities_panel_geocoded |>
   filter(!is.na(lat), !is.na(lon)) |>
   left_join(
     facility_presence |> select(canonical_id, first_seen, last_seen),
@@ -272,8 +274,8 @@ facilities_map <- leaflet() |>
     label = ~label,
     group = "Open"
   ) |>
-  addLegend(
-    position = "bottomright",
+  add_map_chrome() |>
+  add_collapsible_legend(
     colors = legend_colors,
     labels = legend_types,
     title = "Facility Type",

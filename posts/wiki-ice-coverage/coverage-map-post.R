@@ -17,6 +17,7 @@ library(scales)
 library(htmltools)
 
 source("add-carto-tiles.R")
+source("map-controls.R")
 
 # ── Load data from local files ───────────────────────────────────────────────
 
@@ -155,19 +156,20 @@ coverage_map <- leaflet() |>
     #   label = ~label,
     group = "No article"
   ) |>
-  addLegend(
-    position = "bottomright",
+  add_map_chrome() |>
+  add_collapsible_legend(
     colors = c(page_color, no_page_color),
     labels = c("Has Wikipedia page", "No article"),
     title = "Article coverage",
     opacity = 0.8
   ) |>
-  addLegend(
+  add_collapsible_legend(
     position = "bottomleft",
     colors = unname(type_colors[legend_types]),
     labels = legend_types,
-    title = "Facility type<br>(popup text color)",
-    opacity = 0.9
+    title = "Facility type (popup text color)",
+    opacity = 0.9,
+    start_collapsed = TRUE
   ) |>
   addLayersControl(
     overlayGroups = c("Has Wikipedia page", "No article"),

@@ -7,6 +7,7 @@ project:
     - tools/infobox-generator.html
     - tools/index.html
     - posts/index.html
+    - posts/ice-activations/activations_category_chart.png
     - teaching/index.html
     - talks/index.html
     - feed/index.html

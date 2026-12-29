@@ -15,7 +15,7 @@ canonical_id,canonical_name,facility_address,facility_city,facility_state,facili
 18,Beaver County Jail,6000 Woodlawn Boulevard,Aliquippa,PA,15001,40.6457985,-80.24205549999999,preference:google_maps,40.6457985,-80.24205549999999,40.629013,-80.239052,vera_institute,1.8835900009660886,full,TRUE
 19,Bedford Municipal Detention Center,2121 L Don Dodson Drive,Bedford,TX,76021,32.8420841,-97.131335000000007,google_maps+vera_institute,32.8420841,-97.131335000000007,32.84109,-97.133092,vera_institute,0.19789432354101433,full,FALSE
 20,Bergen County Jail,160 South River Street,Hackensack,NJ,7601,40.8739964,-74.03937470000001,google_maps+vera_institute,40.8739964,-74.03937470000001,40.873873,-74.039042,vera_institute,0.03115756250868926,full,FALSE
-22,Berks County Residential Center1,1040 Berks Rd,Leesport,PA,19533,40.3795474,-76.01592889999999,google_maps+vera_institute,40.3795474,-76.01592889999999,40.37934,-76.016112,vera_institute,0.02779194681123735,full,FALSE
+22,Berks County Residential Center1,1040 Berks Rd,Leesport,PA,19533,40.3795474,-76.01592889999999,google_maps+vera_institute,40.3795474,-76.01592889999999,40.379575,-76.019543,vera_institute,0.3061473588691397,full,FALSE
 23,Berlin Federal Correctional Institution,1 Success Loop Dr.,Berlin,NH,03570,44.5213004,-71.1360471,google_maps+vera_institute,44.5213004,-71.1360471,44.520926,-71.137769,vera_institute,0.14272099171436126,full,FALSE
 24,Best Western-Casa De Estrella,6655 Gateway Blvd W.,El Paso,TX,79925,31.7797922,-106.3932017,google_maps+vera_institute,31.7797922,-106.3932017,31.779792,-106.393202,vera_institute,3.603762353653929e-5,full,FALSE
 25,Bluebonnet Detention Center,400 2nd Street,Anson,TX,79501,32.7676451,-99.8880841,preference:google_maps,32.7676451,-99.8880841,32.778038,-99.909668,vera_institute,2.325466336060952,full,TRUE
@@ -180,7 +180,7 @@ canonical_id,canonical_name,facility_address,facility_city,facility_state,facili
 209,Laurel County Correctional Center,440 Hammock Road,London,KY,40744,37.05753970000001,-84.07061379999999,google_maps+vera_institute,37.05753970000001,-84.07061379999999,37.056703,-84.071207,vera_institute,0.1068958178793185,full,FALSE
 210,Lawrence County,80 Sherman Street,Deadwood,SD,57732,44.3742947,-103.7295749,google_maps+vera_institute,44.3742947,-103.7295749,44.375136,-103.729316,vera_institute,0.09578471588511471,full,FALSE
 211,Leavenworth US Penitentiary,1300 Metropolitan Ave.,Leavenworth,KS,66048,39.3299481,-94.93634980000002,google_maps+vera_institute,39.3299481,-94.93634980000002,39.330385,-94.936386,vera_institute,0.048680735379496354,full,FALSE
-212,Lehigh County Jail (Pennsylvania),38 N 4th St,Allentown,PA,18102,40.6048678,-75.4664248,preference:google_maps,40.6048678,-75.4664248,40.99273,-75.175347,vera_institute,49.602145895939614,full,TRUE
+212,Lehigh County Jail (Pennsylvania),38 N 4th St,Allentown,PA,18102,40.6048678,-75.4664248,google_maps+vera_institute,40.6048678,-75.4664248,40.604794,-75.465722,vera_institute,0.05989590726033251,full,FALSE
 213,Levy County Jail,9150 NE 80th Ave,Bronson,FL,32621,29.4651997,-82.6408105,google_maps+vera_institute,29.4651997,-82.6408105,29.466674,-82.641128,vera_institute,0.1667914446505174,full,FALSE
 214,Lexington County Jail,521 Gibson Road,Lexington,SC,29072,33.9791296,-81.25039029999999,google_maps+vera_institute,33.9791296,-81.25039029999999,33.978481,-81.25084,vera_institute,0.0831916953559939,full,FALSE
 215,Limestone County Detention Center,910 North Tyus Street,Groesbeck,TX,76642,31.5268364,-96.5148192,google_maps+vera_institute,31.5268364,-96.5148192,31.528784,-96.512347,vera_institute,0.31906805806198163,full,FALSE
@@ -209,7 +209,7 @@ canonical_id,canonical_name,facility_address,facility_city,facility_state,facili
 238,Minnehaha County Jail,500 North Minnesota Avenue,Sioux Falls,SD,57104,43.5526943,-96.7304941,auto:google_maps+vera_institute,43.5526943,-96.7304941,43.57846,-96.728557,vera_institute,2.869263030211156,full,TRUE
 239,Monroe County Detention Center,5501 College Road,Key West,FL,33040,24.576552,-81.751438,google_maps+vera_institute,24.576552,-81.751438,24.577137,-81.751524,vera_institute,0.0656277705237736,full,FALSE
 240,Monroe County Detention-Dorm,7000 East Dunbar Road,Monroe,MI,48161,41.89553069999999,-83.39339439999999,google_maps+vera_institute,41.89553069999999,-83.39339439999999,41.893515,-83.394064,vera_institute,0.2308863704104681,full,FALSE
-241,Montgomery City Jail,320 North Ripley Street,Montgomery,AL,36104,32.3819047,-86.2979896,google_maps+vera_institute,32.3819047,-86.2979896,32.381556,-86.298258,vera_institute,0.04624532897002599,full,FALSE
+241,Montgomery City Jail,320 North Ripley Street,Montgomery,AL,36104,32.3819047,-86.2979896,google_maps+vera_institute,32.3819047,-86.2979896,32.37878,-86.307623,vera_institute,0.9690586605344468,full,FALSE
 242,Montgomery County Jail,Park Street,Fonda,NY,12068,42.9531454,-74.3726886,google_maps+vera_institute,42.9531454,-74.3726886,42.952984,-74.374064,vera_institute,0.1133663971353059,full,FALSE
 243,Montgomery County Jail,211 East Third Street,Montgomery City,MO,63361,38.9795443,-91.5047677,google_maps+vera_institute,38.9795443,-91.5047677,38.979586,-91.504377,vera_institute,0.034088795345654795,full,FALSE
 244,Montgomery ICE Processing Center,806 Hilbig Rd,Conroe,TX,77301,30.3360804,-95.4425066,preference:google_maps,30.3360804,-95.4425066,30.34444,-95.44922,vera_institute,1.130982136699967,full,TRUE
@@ -553,7 +553,6 @@ canonical_id,canonical_name,facility_address,facility_city,facility_state,facili
 1203,Campbell County Jail,600 W Boxelder Road,Gillette,WY,82718,44.2774703,-105.5124533,google_maps+vera_institute,44.2774703,-105.5124533,44.277316,-105.509858,vera_institute,0.20732826496466022,full,FALSE
 1204,CBP Movement Coordination Area,NA,NA,CA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
 1205,Perryville State Prison,2105 North Citrus Rd,Goodyear,AZ,85395,33.4700674,-112.4365969,auto:google_maps+vera_institute,33.4700674,-112.4365969,33.463292,-112.444222,vera_institute,1.0333784963916304,full,TRUE
-1206,El Centro SPC,1115 North Imperial Avenue,El Centro,CA,92243,32.8030524,-115.5690027,google_maps+vera_institute,32.8030524,-115.5690027,32.802962,-115.569768,vera_institute,0.0722305464759413,full,FALSE
 1207,Imperial County Jail,328 Applestill Road,El Centro,CA,92243,32.7483115,-115.5633429,google_maps+vera_institute,32.7483115,-115.5633429,32.748772,-115.563059,vera_institute,0.05767938145121476,full,FALSE
 1208,Miami FCI (Former MCC),15801 SW 137th Ave,Miami,FL,33177,25.6185517,-80.4110913,preference:google_maps,25.6185517,-80.4110913,25.810125,-80.311667,vera_institute,23.51570616216806,full,TRUE
 1209,Hardee County Jail,900 East Summit Street,Wauchula,FL,33873,27.5432449,-81.8018537,google_maps+vera_institute,27.5432449,-81.8018537,27.543245,-81.801854,vera_institute,3.159878696944337e-5,full,FALSE
@@ -611,6 +610,33 @@ canonical_id,canonical_name,facility_address,facility_city,facility_state,facili
 1261,Bartow Co Jail,104 Zena Dr,Cartersville,GA,30121,34.1912842,-84.7775037,google_maps+vera_institute,34.1912842,-84.7775037,34.191178,-84.77741,vera_institute,0.014619297314824364,full,FALSE
 1262,Lexington Processing @ Fayette Co,600 Old Frankford Cr,Lexington,KY,40510,38.0654485,-84.5456706,google_maps+vera_institute,38.0654485,-84.5456706,38.066145,-84.544855,vera_institute,0.10533840781959844,full,FALSE
 1263,Hernando County Jail,16425 Spring Hill Drive,Brooksville,FL,34604,28.483612,-82.451562,google_maps+vera_institute,28.483612,-82.451562,28.483619,-82.451205,vera_institute,0.03490013759694158,full,FALSE
+1264,Barrett Honor Camp,21077 Lyons Valley Road,Alpine,CA,91901,32.7299284,-116.694398,google_maps+vera_institute,32.7299284,-116.694398,32.73011,-116.69462,vera_institute,0.02896517234583015,full,FALSE
+1265,Santa Clara Co Main Jail,885 North San Pedro St,San Jose,CA,95110,37.3510062,-121.9059419,google_maps+vera_institute,37.3510062,-121.9059419,37.351953,-121.905637,vera_institute,0.10867421439281981,full,FALSE
+1266,Otero County Jail,222 East Second Street,Lajunta,CO,81050,37.9867346,-103.5395792,google_maps+vera_institute,37.9867346,-103.5395792,37.986843,-103.539597,vera_institute,0.012154056230188628,full,FALSE
+1267,San Benito Police Dept.,601 N Oscar Williams Rd,San Benito,TX,78586,26.1537694,-97.64434999999999,google_maps+vera_institute,26.1537694,-97.64434999999999,26.153806,-97.644342,vera_institute,0.0041473255871203015,full,FALSE
+1268,Pamunkey Reg Jail,7240 Courtland Farm Road,Hanover,VA,23069,37.7603678,-77.3535703,auto:google_maps+vera_institute,37.7603678,-77.3535703,37.751957,-77.359025,vera_institute,1.0510138735907595,full,TRUE
+1269,Richmond City Jail,1701 Fairfield Way,Richmond,VA,23223,37.5469062,-77.4232212,google_maps+vera_institute,37.5469062,-77.4232212,37.549124,-77.418883,vera_institute,0.4550695461159179,full,FALSE
+1270,Roanoke County Jail,401 East Main Street,Salem,VA,24153,37.29372,-80.0536152,google_maps+vera_institute,37.29372,-80.0536152,37.293689,-80.053459,vera_institute,0.014240932688312748,full,FALSE
+1271,Walworth County Jail,1770 County Road Nn,Elkhorn,WI,53121,42.66410380000001,-88.49993189999999,google_maps+vera_institute,42.66410380000001,-88.49993189999999,42.663594,-88.499621,vera_institute,0.06212624835850526,full,FALSE
+1272,Teton County Detention Center,180 S. King Street,Jackson,WY,83001,43.4777613,-110.7602493,google_maps+vera_institute,43.4777613,-110.7602493,43.477746,-110.760355,vera_institute,0.00869671466501217,full,FALSE
+1273,Bastrop County Jail,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1274,Bee County Sheriff,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1275,Calcasieu Parish Prison,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1276,Cooke County Jail,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1277,Galveston County Sheriff,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1278,"Iron County, Ut State Cor",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1279,Kerr County Jail,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1280,Lincoln County Jail,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1281,Lynn County Sheriff,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1282,Macon County Sheriff,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1283,Martin County Jail - Juvenile,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1284,Sevier County Jail,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1285,Smith County Jail,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1286,Taylor County Jail,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1287,B.r.r.j. Tazewell,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1288,Washington County Jail,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1289,Wichita County Jail,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
+1290,Winnebago County Sheriff,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
 2001,Atlanta Field Office,"180 Ted Turner Dr. SW, Suite 522",Atlanta,GA,30303,33.749609,-84.3973461,google_maps+vera_institute,33.749609,-84.3973461,33.753164,-84.393159,vera_institute,0.5532783137592231,full,FALSE
 2002,Baltimore Field Office,"31 Hopkins Plaza, 6th Floor",Baltimore,MD,21201,39.2879833,-76.616563,preference:google_maps,39.2879833,-76.616563,39.255423,-76.680689,vera_institute,6.6014893965523145,full,TRUE
 2003,Boston Field Office,1000 District Avenue,Burlington,MA,01803,42.4825992,-71.20881349999999,google_maps+vera_institute,42.4825992,-71.20881349999999,42.482884,-71.208937,vera_institute,0.033248287562935665,full,FALSE
@@ -800,6 +826,7 @@ canonical_id,canonical_name,facility_address,facility_city,facility_state,facili
 2187,CBP O'hare Airport Trm 5 B.c. Ext,"10000 W. Bessie Coleman Drive, Terminal 5",Chicago,IL,60666,41.9808734,-87.8826407,google_maps,41.9808734,-87.8826407,NA,NA,NA,NA,full,FALSE
 2188,ERO Charleston Wv Hold Room,36 Jacobson Drive,Poca,WV,25159,38.4521058,-81.8165897,google_maps,38.4521058,-81.8165897,NA,NA,NA,NA,full,FALSE
 2189,Savannah Hold Room,49 Park of Commerce Blvd,Savannah,GA,31405,32.0686226,-81.1639821,google_maps,32.0686226,-81.1639821,NA,NA,NA,NA,full,FALSE
+2190,Calexico East POE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,no_address,FALSE
 3001,Bartlett Regional Hospital,3260 Hospital Dr,Juneau,AK,99801,58.32901640000001,-134.4649168,google_maps+vera_institute,58.32901640000001,-134.4649168,58.329692,-134.465088,vera_institute,0.07578526691304957,full,FALSE
 3002,Banner University Medical Phoenix,1111 E McDowell Rd,Phoenix,AZ,85006,33.4645789,-112.0575918,google_maps+vera_institute,33.4645789,-112.0575918,33.464564,-112.057366,vera_institute,0.021011040140214918,full,FALSE
 3003,Banner Ironwood Med Ctr,37000 N Gantzel Rd,Queen Creek,AZ,85140,33.2147536,-111.5657225,google_maps+vera_institute,33.2147536,-111.5657225,33.214606,-111.565624,vera_institute,0.018797123319664925,full,FALSE
@@ -1026,3 +1053,4 @@ canonical_id,canonical_name,facility_address,facility_city,facility_state,facili
 3224,Tacoma General Hospital,315 Mlk Jr Way,Tacoma,WA,98405,47.2596251,-122.4528582,google_maps+vera_institute,47.2596251,-122.4528582,47.259537,-122.452902,vera_institute,0.01033888649395768,full,FALSE
 3225,Watertown Regional Medical Center,125 Hospital Dr,Watertown,WI,53098,43.200151,-88.6965991,google_maps+vera_institute,43.200151,-88.6965991,43.200151,-88.696599,vera_institute,8.105740763439312e-6,full,FALSE
 3226,WVU Medicine Berkeley Medical Cntr,2500 Hospital Dr,Martinsburg,WV,25401,39.4764011,-77.9801921,google_maps+vera_institute,39.4764011,-77.9801921,39.477163,-77.980106,vera_institute,0.08504110766548298,full,FALSE
+3227,Lehigh Valley Hospital - Pocono,206 Brown St,East Stroudsburg,PA,18301,40.992888,-75.1744198,preference:google_maps,40.992888,-75.1744198,40.99273,-75.175347,vera_institute,0.07977756031758612,full,FALSE

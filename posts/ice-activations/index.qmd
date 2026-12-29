@@ -1,0 +1,482 @@
+---
+title: "The Trump immigration crackdown activated or reactivated 100 ICE detention facilities"
+subtitle: "73 opened with no significant record of earlier ICE use; 27 were reactivated"
+description: "Classifying the facilities that filled after January 20, 2025 — newly activated, reactivated, or already operating — and how much of the detention surge each group accounts for."
+hide-description: true
+author: "Carwil Bjork-James"
+date: 2026-12-28
+format:
+  html:
+    toc: true
+    css: ../../_styles/facility-directory-dark.css
+execute:
+  echo: false
+  warning: false
+---
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+library(reactable)
+library(reactablefmtr)
+library(htmltools)
+```
+
+Since the January 20, 2025 change of administration, ICE has activated 100 detention facilities that were either brand new or effectively empty[**Effectively empty** is defined as no day with more than three detainees in the daily record, and no more than 100 detainee-days across the year]{.aside} through the final year of the Biden administration — : **73 newly activated** facilities, with no significant record of earlier ICE use, and **27 reactivated** facilities, each of which had held detainees at meaningful scale in some earlier year. The remaining growth came from facilities that were already operating. As we'll see below, detainee growth was split among these three categories.
+
+```{r}
+#| label: data
+#| message: false
+# Pre-computed in the ice-detention project by export-post-data.R (run via
+# copy-data.sh): the classified facility table — activation status, prior-use
+# and population columns, plus each facility's ADP over the matched Oct 1 –
+# Aug 5 windows of FY24 and FY26 (adp24_w / adp26_w) — and the per-facility
+# table behind the three lists below (management, facility type, DDP weekly
+# sparklines, Wikipedia and Detention Reports links).
+fac <- readRDS("data/activations_fac.rds")
+tbl <- readRDS("data/activations_table.rds")
+# Annual statistics panel: FY19-FY26 from ICE spreadsheets, FY10-FY17 rows from
+# the DMCP authorized-facility listings (FY18 has no published source); this
+# feeds the ADP-by-fiscal-year bars.
+p <- bind_rows(
+  readRDS("data/facilities_panel.rds") |> filter(fiscal_year != "FY26"),
+  readRDS("data/facilities_panel_interim.rds") |> filter(fiscal_year == "FY26")
+)
+# Pin the classification counts; if a data refresh shifts them, re-run
+# copy-data.sh (the export script re-runs the report's own pins upstream).
+fw <- fac |>
+  filter(!is.na(size)) |>
+  count(status, size) |>
+  pivot_wider(names_from = size, values_from = n, values_fill = 0) |>
+  arrange(match(status, c("continuous", "biden_open", "reactivated", "newly_activated")))
+stopifnot(fw$large == c(85, 7, 13, 34), fw$medium == c(36, 28, 14, 39))
+```
+
+## The four-way breakdown
+
+```{r}
+#| label: centerpiece
+fourway <- fac |>
+  filter(!is.na(size)) |>
+  count(status, size) |>
+  pivot_wider(names_from = size, values_from = n, values_fill = 0) |>
+  mutate(All = large + medium) |>
+  arrange(match(status, c("continuous", "biden_open", "reactivated", "newly_activated")))
+row_labels <- c(
+  continuous = "**Continuous:** in use before fiscal 2022, occupied throughout",
+  biden_open = "**Activated under Biden:** first occupied, fiscal 2022 – January 2025",
+  reactivated = "**Reactivated:** dormant through January 2025, with earlier ICE use",
+  newly_activated = "**Newly activated:** no significant earlier ICE use")
+fourway |>
+  transmute(Status = row_labels[status],
+            `Large (peak > 100)` = large, `Medium (peak 11–100)` = medium, All) |>
+  bind_rows(tibble(Status = "**Total**", `Large (peak > 100)` = sum(fourway$large),
+                   `Medium (peak 11–100)` = sum(fourway$medium), All = sum(fourway$All))) |>
+  knitr::kable(align = "lrrr", format.args = list(big.mark = ","))
+```
+
+The 121 facilities that were in use before fiscal 2022 and stayed occupied took on more detainees under the Trump administration, but the activated and reactivated facilities account for the larger share of the expansion. Comparing identical calendar windows in the daily record — October 1 through August 5 of fiscal 2024 and of fiscal 2026 — the average daily population of the continuously occupied facilities rose from 36,974 to 46,298, an increase of 9,324; the newly activated and reactivated facilities, which held essentially no one in the fiscal 2024 window, held 16,461 in the fiscal 2026 window.
+
+```{r}
+#| label: category-chart
+#| include: false
+# The daily-population-by-category chart. This post deliberately does not
+# display it: the chunk keeps the ggplot2 rendering here, active, and saves
+# it as a standalone graphic next to this page —
+# activations_category_chart.png, with its alt-text companion — for use
+# outside the post. No link to it appears in the page.
+library(scales)
+library(ggtext)
+cat_daily <- readRDS("data/activations_cat_daily.rds")
+cat_levels <- c("continuous", "biden_open", "reactivated", "newly_activated", "outside")
+cat_lab <- c(continuous = "Continuous", biden_open = "Activated under Biden",
+             reactivated = "Reactivated", newly_activated = "Newly activated",
+             outside = "Not in ICE annual statistics")
+cat_pal <- c(continuous = "#2b5f8f", biden_open = "#9dc3e0",
+             reactivated = "#e69138", newly_activated = "#b3402e",
+             outside = "#a8a8a8")
+cat_daily <- cat_daily |>
+  mutate(status = factor(status, cat_levels)) |>
+  arrange(week, status)   # stack bottom-up in factor-level order
+stopifnot(all(!is.na(cat_daily$pop)))
+chart_tot <- cat_daily |> group_by(week) |> summarise(pop = sum(pop))
+stopifnot(round(max(chart_tot$pop)) == 74724,   # pin: chart peak
+          format(chart_tot$week[which.max(chart_tot$pop)], "%b %Y") == "Jan 2026",
+          round(mean(cat_daily$pop[cat_daily$status == "outside"])) == 872)
+chart <- ggplot(cat_daily, aes(week, pop, fill = status)) +
+  # geom_area stacks in reverse group order by default (first level on top);
+  # reverse = TRUE renders the factor levels bottom-up as listed.
+  geom_area(color = "white", linewidth = 0.25, position = position_stack(reverse = TRUE)) +
+  geom_vline(xintercept = as.Date("2025-01-20"), linetype = "dashed", linewidth = 0.4) +
+  annotate("text", x = as.Date("2025-01-13"), y = max(chart_tot$pop),
+           label = "Jan 20, 2025", hjust = 1.05, size = 3.1) +
+  scale_fill_manual(values = cat_pal, labels = cat_lab, breaks = cat_levels, name = NULL) +
+  scale_x_date(date_breaks = "4 months", date_labels = "%b %Y", expand = expansion(mult = c(0, 0.02))) +
+  scale_y_continuous(labels = comma, expand = expansion(mult = c(0, 0.05))) +
+  labs(x = NULL, y = "Detainees (daily average)",
+       caption = "**Data Sources:** Deportation Data Project daily facility population, release of August 6, 2026 (through August 5, 2026). Category definitions in the data note.") +
+  theme_minimal(base_size = 11) +
+  theme(legend.title = element_blank(),
+        legend.position = "top",
+        panel.grid.minor = element_blank(),
+        plot.caption = element_textbox_simple(hjust = 0, size = 8))
+ggsave("activations_category_chart.png", chart, width = 9.5, height = 4.4, dpi = 192)
+writeLines("Stacked area chart of the daily ICE detention population in Deportation Data Project records, January 2024 through August 2026, stacked bottom to top into continuously occupied facilities, facilities activated under the Biden administration, reactivated facilities, newly activated facilities, and a thin gray band of facilities that never appear in ICE's annual statistics. The continuous band is the largest throughout, rising from about 37,000 detainees in 2024 to about 51,000 by January 2026; the newly activated and reactivated bands are flat at zero until January 2025 and rise to about 14,500 and 4,800 respectively by January 2026, when the total peaks near 74,700. A dashed vertical line marks January 20, 2025.",
+           "activations_category_chart-alt.txt")
+```
+
+The gray band is the part of the daily record this page does not classify: detainees held at facilities that never appear in ICE's annual statistics — ERO field offices, hold rooms, staging and medical sites — averaging about 870 detainees per night over this period. The six largest of these sites — those reaching a daily peak of 400 or more — have been added to the lists below. Our comparisons of the daily record against ICE's published statistics cover the full unreported population in detail for [fiscal 2025](/posts/ddp-comparison/) and [fiscal 2026](/posts/ddp-comparison-26/).
+
+```{r}
+#| label: growth
+# Window ADPs (adp24_w / adp26_w) are precomputed upstream over the matched
+# calendar windows Oct 1 2023 – Aug 5 2024 and Oct 1 2025 – Aug 5 2026.
+growth_tab <- fac |>
+  filter(!is.na(size)) |>
+  mutate(adp24 = replace_na(adp24_w, 0), adp26 = replace_na(adp26_w, 0)) |>
+  summarise(n = n(), fy24 = sum(adp24), fy26 = sum(adp26), change = sum(adp26) - sum(adp24),
+            .by = status) |>
+  mutate(order = match(status, c("continuous", "biden_open", "reactivated", "newly_activated"))) |>
+  arrange(order)
+stopifnot(round(sum(growth_tab$change)) == 26566)   # pin: prose cites these totals
+growth_tab |>
+  transmute(Group = row_labels[status], Facilities = n,
+            `FY24 window` = round(fy24), `FY26 window` = round(fy26),
+            Change = paste0("+", format(round(change), big.mark = ","))) |>
+  bind_rows(tibble(Group = "Total", Facilities = sum(growth_tab$n),
+                   `FY24 window` = round(sum(growth_tab$fy24)),
+                   `FY26 window` = round(sum(growth_tab$fy26)),
+                   Change = paste0("+", format(round(sum(growth_tab$change)), big.mark = ",")))) |>
+  knitr::kable(col.names = c("Group", "Facilities",
+    "ADP, Oct 1 2023 – Aug 5 2024", "ADP, Oct 1 2025 – Aug 5 2026", "Change"),
+    align = "lrrrr", format.args = list(big.mark = ","))
+```
+
+Among the facilities that stayed occupied, 102 of 121 held more detainees in the fiscal 2026 window than over the same days in fiscal year 2024, and 19 held fewer. The largest single increase was at the Adelanto ICE Processing Center, which was nearly empty in fiscal 2024 (reported ADP 5.4) and averaged 1,651 over the fiscal 2026 window; the largest decline was at the Dilley Immigration Processing Center (−1,163). 
+
+```{r}
+#| label: bar-helper
+# ADP-by-year bar cell, in the facility directory's style: one bar per fiscal
+# year FY10-FY26 with a half-width FY18 gap (ICE published no statistics for
+# FY18), scaled to the row's maximum, with FY labels on the first and last
+# data bars only (larger than the directory's 5.5px). Bar color marks the
+# administration in office: Democratic years blue, Republican years red,
+# transition years gray; FY25 is red — this analysis treats January 20, 2025
+# as the change of administration.
+.party_col <- c(
+  setNames(rep("#3a6ea8", 7), paste0("FY", 10:16)),          # Obama
+  FY17 = "#9aa0a6", FY18 = NA,                                # transition; no data
+  setNames(rep("#b23a30", 2), paste0("FY", 19:20)),          # Trump I
+  FY21 = "#9aa0a6",                                           # transition
+  setNames(rep("#3a6ea8", 3), paste0("FY", 22:24)),          # Biden
+  setNames(rep("#b23a30", 2), paste0("FY", 25:26))           # Trump II
+)
+fy_bars_svg <- function(values, width = 150, bar_h = 24) {
+  if (all(is.na(values))) return("")
+  max_v <- max(values, na.rm = TRUE)
+  if (!is.finite(max_v) || max_v == 0) return("")
+  n <- length(values); nms <- names(values)
+  gap <- 1.2
+  total_w <- width - gap * (n - 1)
+  bar_w <- total_w / (n - 0.5); half_w <- bar_w / 2
+  label_h <- 10
+  total_h <- bar_h + label_h
+  bar_x <- numeric(n); w_each <- numeric(n); x <- 0
+  for (i in seq_len(n)) {
+    bar_x[i] <- x
+    w_each[i] <- if (nms[i] == "FY18") half_w else bar_w
+    x <- x + w_each[i] + gap
+  }
+  has_data <- !is.na(values) & values > 0
+  first_i <- which(has_data)[1]
+  last_i <- tail(which(has_data), 1)
+  rects <- character(n)
+  for (i in seq_len(n)) {
+    if (has_data[i]) {
+      h <- max(1.5, values[[i]] / max_v * bar_h)
+      rects[i] <- sprintf('<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" fill="%s" rx="0.5"/>',
+                          bar_x[i], bar_h - h, w_each[i], h, .party_col[[nms[i]]])
+    }
+  }
+  lbl_y <- bar_h + label_h - 1
+  labels <- character(0)
+  for (i in unique(c(first_i, last_i))) {
+    cx <- bar_x[i] + w_each[i] / 2
+    labels <- c(labels, sprintf('<text x="%.1f" y="%d" font-size="7" font-family="sans-serif" fill="#888" text-anchor="middle">%s</text>',
+                                cx, lbl_y, nms[i]))
+  }
+  paste0(
+    sprintf('<svg width="%d" height="%d" style="display:block;overflow:visible;">', width, total_h),
+    paste(rects, collapse = ""), paste(labels, collapse = ""), "</svg>") |> HTML()
+}
+years <- paste0("FY", c(10:18, 19:26))
+bar_values <- function(cid) {
+  v <- p |> filter(canonical_id == cid, fiscal_year %in% years) |>
+    select(fiscal_year, adp) |>
+    mutate(adp = as.numeric(adp)) |>
+    deframe()
+  out <- rep(NA_real_, length(years)); names(out) <- years
+  out[names(v)] <- v
+  out
+}
+
+# DDP daily-population sparkline (weekly averages over the full daily record,
+# October 2022 - August 2026), rendered with the facility directory's
+# area-sparkline renderer.
+sparkline_svg <- function(values, width = 140, line_height = 26,
+                           color = "#4682b4", area_opacity = 0.15,
+                           mark_date = NULL) {
+  if (is.null(values) || length(values) == 0 || all(is.na(values))) return("")
+  values[is.na(values)] <- 0
+  n <- length(values)
+  if (n < 2) return("")
+  max_v <- max(values)
+  if (max_v == 0) return("")
+
+  label_h <- 9
+  total_h <- line_height + label_h
+
+  xs <- (seq_len(n) - 1) / (n - 1) * width
+  ys <- line_height - values / max_v * line_height
+
+  pts      <- paste(sprintf("%.1f,%.1f", xs, ys), collapse = " ")
+  area_pts <- paste0(
+    sprintf("0,%.1f ", line_height), pts,
+    sprintf(" %.1f,%.1f", width, line_height)
+  )
+
+  # Jan 1 reference lines (white, drawn over the fill) and an optional dashed
+  # marker line at a named date
+  jan_lines <- ""
+  mark_line <- ""
+  if (!is.null(names(values)) && !anyNA(names(values))) {
+    start_date <- as.Date(names(values)[1])
+    end_date   <- as.Date(tail(names(values), 1))
+    span_days  <- as.numeric(end_date - start_date)
+    if (span_days > 0) {
+      jan1s <- seq(
+        as.Date(paste0(as.integer(format(start_date, "%Y")) + 1L, "-01-01")),
+        as.Date(paste0(as.integer(format(end_date,   "%Y")),       "-01-01")),
+        by = "year"
+      )
+      jan1s <- jan1s[jan1s > start_date & jan1s < end_date]
+      jan_lines <- paste(vapply(jan1s, function(d) {
+        xp <- as.numeric(d - start_date) / span_days * width
+        sprintf(
+          '<line x1="%.1f" x2="%.1f" y1="0" y2="%d" stroke="white" stroke-width="0.8" opacity="0.7"/>',
+          xp, xp, line_height
+        )
+      }, character(1)), collapse = "")
+      if (!is.null(mark_date)) {
+        d <- as.Date(mark_date)
+        if (d > start_date && d < end_date) {
+          xp <- as.numeric(d - start_date) / span_days * width
+          mark_line <- sprintf(
+            '<line x1="%.1f" x2="%.1f" y1="0" y2="%d" stroke="#222" stroke-width="1" stroke-dasharray="2.5,1.5" opacity="0.85"/>',
+            xp, xp, line_height
+          )
+        }
+      }
+    }
+  }
+
+  # Date labels: format week date as "MonYY" (e.g. "Sep23", "Mar26")
+  fmt_date  <- function(d) format(as.Date(d), "%b%y")
+  start_lbl <- if (!is.null(names(values))) fmt_date(names(values)[1])   else ""
+  end_lbl   <- if (!is.null(names(values))) fmt_date(tail(names(values), 1)) else ""
+
+  lbl_y  <- line_height + label_h - 1
+  labels <- paste0(
+    sprintf('<text x="0" y="%d" font-size="6.5" font-family="sans-serif" fill="#888" text-anchor="start">%s</text>',
+            lbl_y, start_lbl),
+    sprintf('<text x="%d" y="%d" font-size="6.5" font-family="sans-serif" fill="#888" text-anchor="end">%s</text>',
+            width, lbl_y, end_lbl)
+  )
+
+  paste0(
+    sprintf('<svg width="%d" height="%d" style="display:block;overflow:visible;">',
+            width, total_h),
+    sprintf('<polygon points="%s" fill="%s" opacity="%.2f"/>',
+            area_pts, color, area_opacity),
+    sprintf('<polyline points="%s" fill="none" stroke="%s" stroke-width="1.2"/>',
+            pts, color),
+    jan_lines,
+    mark_line,
+    labels,
+    "</svg>"
+  ) |> HTML()
+}
+```
+
+```{r}
+#| label: reactable-helper
+dir_reactable <- function(df, show_prior = TRUE) {
+  icon_link <- function(url, css_class, label, title) {
+    tags$a(
+      href = url, target = "_blank", title = title,
+      style = "text-decoration:none; margin-right:4px;",
+      tags$span(class = css_class, role = "img", `aria-label` = label))
+  }
+  cols <- list(
+    Facility = colDef(minWidth = 190, align = "left", html = TRUE, sticky = "left",
+                      cell = function(v) paste0("<strong>", v, "</strong>")),
+    Icons = colDef(name = "", html = TRUE, sortable = FALSE, align = "center",
+                   minWidth = 46, maxWidth = 46,
+                   style = list(verticalAlign = "center"),
+                   cell = function(value, index) {
+                     row <- df[index, ]
+                     out <- list()
+                     if (!is.null(row$wiki_url) && !is.na(row$wiki_url) && nzchar(row$wiki_url)) {
+                       out <- c(out, list(icon_link(
+                         row$wiki_url, "icon-wiki", "Wikipedia article",
+                         paste0("Wikipedia article: ", row$Facility))))
+                     }
+                     if (!is.null(row$detrep_url) && !is.na(row$detrep_url) && nzchar(row$detrep_url)) {
+                       out <- c(out, list(icon_link(
+                         row$detrep_url, "icon-detrep", "Detention Reports statistical report",
+                         paste0("Detention Reports statistical report: ", row$Facility))))
+                     }
+                     if (length(out) == 0) ""
+                     else tagList(out)
+                   }),
+    City = colDef(minWidth = 110, align = "left"),
+    ST = colDef(maxWidth = 40, align = "left"),
+    Type = colDef(minWidth = 130, align = "left"),
+    Management = colDef(minWidth = 140, align = "left"),
+    Bars = colDef(name = "ADP by fiscal year", minWidth = 170, html = TRUE,
+                  sortable = FALSE),
+    Sparkline = colDef(name = "Daily pop. (DDP)", minWidth = 150,
+                       sortable = FALSE, html = TRUE,
+                       cell = function(value, index)
+                         sparkline_svg(df$Sparkline[[index]], mark_date = "2025-01-20")))
+  if (show_prior) {
+    cols[["Prior peak"]] <- colDef(name = "Prior peak ADP",
+                                    format = colFormat(digits = 0, separators = TRUE))
+  }
+  cols[["wiki_url"]] <- colDef(show = FALSE)
+  cols[["detrep_url"]] <- colDef(show = FALSE)
+  cols <- c(cols, list(
+    FY24 = colDef(name = "FY24", format = colFormat(digits = 1)),
+    `FY25 @ Jan 3` = colDef(name = "FY25 (Biden)", format = colFormat(digits = 1)),
+    FY26 = colDef(name = "FY26", format = colFormat(digits = 1)),
+    `Peak since 1/20` = colDef(name = "Trump Peak", format = colFormat(digits = 0, separators = TRUE)),
+    `14-day ADP` = colDef(name = "Latest 14-day ADP", format = colFormat(digits = 1)),
+    `First use` = colDef(name = "First recorded use")))
+  reactable(
+    df,
+    columns = cols,
+    sortable = TRUE, compact = TRUE, wrap = FALSE, highlight = TRUE,
+    pagination = TRUE, defaultPageSize = 12,
+    showPageSizeOptions = TRUE, pageSizeOptions = c(12, 25, 50, 100),
+    defaultSortOrder = "desc",
+    theme = nytimes(font_size = 13))
+}
+build_table <- function(status, show_prior = TRUE, first_label) {
+  fac_t <- tbl |> filter(status == !!status) |> arrange(desc(post_peak))
+  out <- tibble(
+    Facility = fac_t$canonical_name,
+    Icons = "",
+    City = coalesce(fac_t$facility_city, "—"),
+    ST = fac_t$facility_state,
+    Type = fac_t$facility_type_wiki,
+    Management = fac_t$management,
+    Bars = map(fac_t$canonical_id, ~bar_values(.x) |> fy_bars_svg()),
+    Sparkline = as.list(fac_t$ddp_sparkline),
+    `Prior peak` = round(fac_t$prior_peak),
+    FY24 = fac_t$fy24, `FY25 @ Jan 3` = fac_t$fy25_jan3, FY26 = fac_t$fy26,
+    `Peak since 1/20` = round(fac_t$post_peak),
+    `14-day ADP` = round(fac_t$adp_14, 1),
+    `First use` = first_label(fac_t))
+  if (!show_prior) out <- select(out, -`Prior peak`)
+  bind_cols(out, fac_t |> select(wiki_url, detrep_url))
+}
+```
+
+
+## Newly activated facilities
+
+Seventy-three facilities — 34 large, 39 midsized — reached meaningful occupancy for the first time on record after January 20, 2025. Fifty-seven of them have no recorded ICE use of any kind before fiscal 2025. The other sixteen carry only trace records: ten show a detainee-day or two in a single year before fiscal 2022, and six were briefly used — one detainee at a time — in fiscal 2023 or 2024 (D. Ray James Correctional Institution GA, Central Valley Annex CA, Flagler County Jail FL, Lincoln County Jail NE, Laramie County Jail WY, and Ursula Centralized Processing Center TX).
+
+::: {.column-screen-inset-right}
+```{r}
+#| label: new-table
+build_table("newly_activated", show_prior = FALSE,
+            first_label = function(d) if_else(d$first_fy_any <= 2024,
+              paste0("FY", d$first_fy_any, " (trace)"), paste0("FY", d$first_fy_any))) |>
+  dir_reactable(show_prior = FALSE)
+```
+:::
+
+## Reactivated facilities
+
+Twenty-seven facilities — 13 large, 14 midsized — recorded at most 100 detainee-days in the year before the inauguration (no facility more than 60, none more than three detainees on any single day), then filled after January 20, 2025. Each had held ICE detainees at meaningful scale in some earlier year.
+
+
+::: {.column-screen-inset-right}
+```{r}
+#| label: reactivated-table
+build_table("reactivated", show_prior = TRUE,
+            first_label = function(d) paste0("FY", d$first_fy_any)) |>
+  dir_reactable(show_prior = TRUE)
+```
+:::
+
+## Facilities first opened under the Biden administration
+
+Thirty-five facilities — 7 large, 28 midsized — first reached significant occupancy between fiscal 2022 and January 19, 2025. Most operated through the transition; three went empty during 2024 and refilled after the inauguration (Woodbury County Jail IA, Cascade County Jail MT, and Pennington County Jail SD). The most recent openings in this group came just before the inauguration: Nassau County Correctional Center (NY) first held two or more detainees on October 11, 2024, and Douglas County Jail (WI) on January 8, 2025 — neither had held more than one detainee on any earlier recorded day.
+
+::: {.column-screen-inset-right}
+```{r}
+#| label: biden-table
+build_table("biden_open", show_prior = FALSE,
+            first_label = function(d) format(d$sig_date, "%b %Y")) |>
+  dir_reactable(show_prior = FALSE)
+```
+:::
+
+
+<style>
+.footnote-block {
+  font-size: 0.75em;
+  color: var(--bs-secondary-color, #6c757d);
+  line-height: 1.2;
+  margin-top: 0.5rem;
+}
+</style>
+
+::: {.footnote-block}
+### Data note
+
+**Facilities analyzed here:** Every ICE detention facility with a recorded daily population above 10 at some point between January 20, 2025 and August 5, 2026 in the Deportation Data Project (DDP) daily facility population data — 256 facilities (139 large: peak above 100; 117 midsized: peak 11–100). Facilities holding fewer than 11 detainees at peak are excluded throughout. The universe also includes the largest facilities that never appear in ICE's annual statistics: any facility outside the panel reaching a daily peak of at least 400 since the inauguration, or an average above 100 over the fiscal-2026 comparison window. Five qualify — El Paso Soft Sided Facility (TX), the Arizona Removal Operations Coordination Center (AZ), the Krome Hold Room (FL), Ursula Centralized Processing Center (TX), and the Los Angeles ERO field office (CA). Their ICE-spreadsheet columns are unreported, so their classification rests on the daily record and the earlier sources below; the remaining unreported facilities are analyzed in the comparisons cited under the chart above.
+
+| Test | Definition | Source |
+|:--|:--|:--|
+| Significant use | Average daily population above 2 in a fiscal year, or a day with at least 2 detainees in the daily record | All sources below |
+| Dormant, daily data | No day with more than 2 detainees, **or** at most 100 detainee-days across the year, between Jan 20, 2024 and Jan 19, 2025 | DDP daily facility population |
+| Dormant, ICE spreadsheets | Absent or average daily population below 2 in FY2024 **and** absent or below 2 in FY2025 as of the January 3, 2025 snapshot | ICE annual statistics; Jan 3, 2025 snapshot |
+| In use before FY2022 | Significant use in fiscal 2021 or earlier | All sources below |
+| First occupied under Biden | First significant use between Oct 1, 2021 and Jan 19, 2025 | All sources below |
+| Reactivated | Dormant by both dormancy tests, with significant use in an earlier year | All sources below |
+| Newly activated | Dormant by both dormancy tests, with no significant use in any earlier year | All sources below |
+
+**Prior-use evidence extends beyond the annual-statistics panel**, which covers FY2010–FY2026 (FY2018 was never published) and, in its early years, only the facilities on ICE's authorized-facility listings. Three additional sources cover the gap: the November 2017 ERO facility list (obtained via FOIA by the Immigrant Legal Resource Council and published by the National Immigrant Justice Center, with ADP for FY2009–FY2017), the FY2007–FY2012 average daily population table released under ICE FOIA 14-06388, and the DDP daily record itself, which begins October 1, 2022 and shows facilities in use during fiscal 2023 that never appear in ICE's annual statistics. 
+
+**First-use dating** uses the earliest fiscal year with any nonzero reported population across those sources, plus each facility's first day of recorded DDP population. ICE annual statistics date first use only to the fiscal year; first-use dates of October 2022 in the daily record fall on the record's first day and are the earliest observable, not necessarily the true opening. No daily source covers fiscal 2022, so first-use dating for that year rests on the annual statistics, and facilities absent from those statistics have no fiscal 2022 record. Facilities that held only a detainee or two in an earlier year are labeled "trace" in the tables.
+
+**Table graphics.** The bar chart shows each facility's reported average daily population by fiscal year, scaled to the row's maximum, with a half-width gap at FY2018 (no statistics published) and no bar where ICE reported no population. Bar colors mark the administration in office during each fiscal year: blue for Democratic years (FY2010–FY2016, FY2022–FY2024), red for Republican years (FY2019–FY2020, FY2025–FY2026), and gray for transition years (FY2017, FY2021). Fiscal 2025 is colored red because this analysis treats January 20, 2025 as the change of administration. The sparkline shows weekly-average daily population over the full daily record, with a dashed line at January 20, 2025. The **W** icon links to the facility's Wikipedia article where one exists, and the hexagon icon to its statistical report at Detention Reports (detentionreports.com).
+
+### Data Sources
+
+**Daily population:** Deportation Data Project, detention facility daily population and stints data, release of August 6, 2026 (daily record beginning October 1, 2022, through August 5, 2026), deportationdata.org.
+
+**ICE annual statistics, FY2019–FY2026:** U.S. Immigration and Customs Enforcement, "ICE Facilities Data" workbooks, ice.gov/detain/detention-management (FY2026 through the July 20, 2026 snapshot).
+
+**Authorized-facility listings, FY2010–FY2017:** ICE, authorized detention facility listings for fiscal years 2015 and 2017 (annual average daily populations).
+
+**January 3, 2025 snapshot:** U.S. Immigration and Customs Enforcement, *FY25_detentionStats01032025.xlsx* (IIDS data as of December 23, 2024), recovered from the Internet Archive capture of ice.gov/detain/detention-management of January 15, 2025.
+
+**November 2017 facility list:** ICE ERO Custody Management Division, "Facility List Report," IIDS as of November 6, 2017, published by the National Immigrant Justice Center, immigrantjustice.org/ice-detention-facilities-as-of-november-2017.
+
+**FY2007–FY2012 populations:** ICE ERO, response to FOIA request 14-06388 (average daily population by facility, FY2007–FY2012).
+:::
