@@ -3,6 +3,7 @@ title: "The Trump immigration crackdown activated or reactivated 100 ICE detenti
 subtitle: "73 opened with no significant record of earlier ICE use; 27 were reactivated"
 description: "Classifying the facilities that filled after January 20, 2025 — newly activated, reactivated, or already operating — and how much of the detention surge each group accounts for."
 hide-description: true
+image: activations_category_chart.png 
 author: "Carwil Bjork-James"
 date: 2026-12-28
 format:
@@ -80,12 +81,14 @@ The 121 facilities that were in use before fiscal 2022 and stayed occupied took 
 
 ```{r}
 #| label: category-chart
-#| include: false
-# The daily-population-by-category chart. This post deliberately does not
-# display it: the chunk keeps the ggplot2 rendering here, active, and saves
-# it as a standalone graphic next to this page —
+#| fig-width: 9.5
+#| fig-height: 4.4
+#| fig-alt: "Stacked area chart of the daily ICE detention population in Deportation Data Project records, January 2024 through August 2026, stacked bottom to top into continuously occupied facilities, facilities activated under the Biden administration, reactivated facilities, newly activated facilities, and a thin gray band of facilities that never appear in ICE's annual statistics. The continuous band is the largest throughout, rising from about 37,000 detainees in 2024 to about 51,000 by January 2026; the newly activated and reactivated bands are flat at zero until January 2025 and rise to about 14,500 and 4,800 respectively by January 2026, when the total peaks near 74,700. A dashed vertical line marks January 20, 2025."
+#| message: false
+# The daily-population-by-category chart, displayed in the page. The same
+# ggplot is also saved as a standalone graphic next to this page —
 # activations_category_chart.png, with its alt-text companion — for use
-# outside the post. No link to it appears in the page.
+# outside the post; no link to that file appears in the page.
 library(scales)
 library(ggtext)
 cat_daily <- readRDS("data/activations_cat_daily.rds")
@@ -124,6 +127,7 @@ chart <- ggplot(cat_daily, aes(week, pop, fill = status)) +
 ggsave("activations_category_chart.png", chart, width = 9.5, height = 4.4, dpi = 192)
 writeLines("Stacked area chart of the daily ICE detention population in Deportation Data Project records, January 2024 through August 2026, stacked bottom to top into continuously occupied facilities, facilities activated under the Biden administration, reactivated facilities, newly activated facilities, and a thin gray band of facilities that never appear in ICE's annual statistics. The continuous band is the largest throughout, rising from about 37,000 detainees in 2024 to about 51,000 by January 2026; the newly activated and reactivated bands are flat at zero until January 2025 and rise to about 14,500 and 4,800 respectively by January 2026, when the total peaks near 74,700. A dashed vertical line marks January 20, 2025.",
            "activations_category_chart-alt.txt")
+chart
 ```
 
 The gray band is the part of the daily record this page does not classify: detainees held at facilities that never appear in ICE's annual statistics — ERO field offices, hold rooms, staging and medical sites — averaging about 870 detainees per night over this period. The six largest of these sites — those reaching a daily peak of 400 or more — have been added to the lists below. Our comparisons of the daily record against ICE's published statistics cover the full unreported population in detail for [fiscal 2025](/posts/ddp-comparison/) and [fiscal 2026](/posts/ddp-comparison-26/).

@@ -133,6 +133,9 @@ format:
       - text: '<meta name="google-site-verification" content="oYAivVKE7UFgQ66hZw62En45B3ax7yay-PnLASmXZoM" />'
       - text: '<meta name="fediverse:creator" content="@Carwil@mastodon.online" />'
       - text: '<link rel="me" href="https://mastodon.online/@Carwil" />'
+      - text: |
+          <script data-goatcounter="https://coventry.goatcounter.com/count"
+                  async src="//gc.zgo.at/count.js"></script>
 
 
 filters:

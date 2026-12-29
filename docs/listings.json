@@ -1,16 +1,25 @@
 [
   {
-    "listing": "/tags/israel.html",
+    "listing": "/tags/ice.html",
     "items": [
-      "/micro/2026-12-19-eisenkot-continues-strikes.html"
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html"
     ]
   },
   {
-    "listing": "/tags/thinking-about-the-state.html",
+    "listing": "/tags/yuval-abraham.html",
     "items": []
   },
   {
-    "listing": "/tags/foreign-policy.html",
+    "listing": "/tags/human-rights.html",
+    "items": [
+      "/micro/2026-12-17-ice-detention-map-commons.html"
+    ]
+  },
+  {
+    "listing": "/tags/mission-dakar-djibouti.html",
     "items": []
   },
   {
@@ -18,19 +27,30 @@
     "items": []
   },
   {
-    "listing": "/tags/san-francisco.html",
+    "listing": "/tags/anthropology.html",
     "items": [
-      "/micro/2026-11-26-waymo-transit-lane.html"
+      "/micro/2026-10-26-leiris-1951.html"
     ]
   },
   {
-    "listing": "/tags/print-and-post.html",
-    "items": []
+    "listing": "/tags/racial-geography.html",
+    "items": [
+      "/posts/deadly-rural-indigenous.html",
+      "/talks/2026-erip-geog-violence.html"
+    ]
   },
   {
-    "listing": "/tags/colonialism.html",
+    "listing": "/tags/film.html",
     "items": [
-      "/micro/2026-10-26-leiris-1951.html"
+      "/micro/2026-12-04-go-see-naza.html"
+    ]
+  },
+  {
+    "listing": "/tags/artificial-intelligence.html",
+    "items": [
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html"
     ]
   },
   {
@@ -64,13 +84,17 @@
     ]
   },
   {
-    "listing": "/tags/indigenous.html",
+    "listing": "/tags/texas.html",
     "items": [
-      "/posts/deadly-rural-indigenous.html"
+      "/micro/2026-12-27-private-ice-states-implications.html"
     ]
   },
   {
-    "listing": "/tags/anthropic.html",
+    "listing": "/tags/uncategorized.html",
+    "items": []
+  },
+  {
+    "listing": "/tags/generative-ai.html",
     "items": [
       "/posts/unpacking-hugging-face.html"
     ]
@@ -90,14 +114,20 @@
     "items": []
   },
   {
-    "listing": "/tags/palestine.html",
+    "listing": "/tags/chatgpt.html",
     "items": [
-      "/micro/2026-12-04-go-see-naza.html"
+      "/posts/superintelligence-alternate-hypotheses.html"
     ]
   },
   {
-    "listing": "/tags/naza.html",
+    "listing": "/tags/paul-rivet.html",
     "items": []
+  },
+  {
+    "listing": "/tags/transit.html",
+    "items": [
+      "/micro/2026-11-26-waymo-transit-lane.html"
+    ]
   },
   {
     "listing": "/tags/media-and-technology.html",
@@ -108,52 +138,60 @@
     ]
   },
   {
-    "listing": "/tags/jacob-coxon.html",
+    "listing": "/tags/electoral-politics.html",
     "items": [
-      "/posts/unpacking-hugging-face.html"
+      "/micro/2026-12-27-private-ice-states-implications.html"
     ]
   },
   {
-    "listing": "/tags/bolivia.html",
+    "listing": "/tags/ftx.html",
     "items": [
-      "/posts/deadly-rural-indigenous.html",
-      "/talks/2026-erip-geog-violence.html"
+      "/micro/2026-12-02-altruists-race-poly-money.html"
     ]
   },
   {
-    "listing": "/tags/rabbit-hole-documentary.html",
+    "listing": "/tags/the-future.html",
     "items": [
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
+      "/posts/superintelligence-alternate-hypotheses.html"
     ]
   },
   {
-    "listing": "/tags/iran.html",
+    "listing": "/tags/epistemology.html",
     "items": []
   },
   {
-    "listing": "/tags/michel-leiris.html",
+    "listing": "/tags/science.html",
     "items": [
-      "/micro/2026-10-26-leiris-1951.html"
+      "/posts/superintelligence-alternate-hypotheses.html"
     ]
   },
   {
-    "listing": "/tags/hugging-face-incident.html",
+    "listing": "/tags/vijay-prashad.html",
+    "items": []
+  },
+  {
+    "listing": "/tags/archives.html",
+    "items": []
+  },
+  {
+    "listing": "/tags/race.html",
     "items": [
-      "/posts/unpacking-hugging-face.html"
+      "/micro/2026-12-02-altruists-race-poly-money.html"
     ]
   },
   {
-    "listing": "/tags/dario-amodei.html",
-    "items": [
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html"
-    ]
+    "listing": "/tags/protest.html",
+    "items": []
   },
   {
     "listing": "/tags/lethal-conflict.html",
     "items": [
       "/posts/deadly-rural-indigenous.html"
     ]
+  },
+  {
+    "listing": "/tags/philosophy.html",
+    "items": []
   },
   {
     "listing": "/tags/wikipedia.html",
@@ -168,7 +206,13 @@
     "items": []
   },
   {
-    "listing": "/tags/anti-imperialism.html",
+    "listing": "/tags/corecivic.html",
+    "items": [
+      "/micro/2026-12-27-private-operator-thread.html"
+    ]
+  },
+  {
+    "listing": "/tags/consciousness.html",
     "items": []
   },
   {
@@ -191,371 +235,6 @@
     "listing": "/tags/ai-wins.html",
     "items": [
       "/micro/2026-11-02-tab-stash-zotero.html"
-    ]
-  },
-  {
-    "listing": "/talks.html",
-    "items": [
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/talks/2021-aag-blocks.html",
-      "/talks/2025-wcna-interview.html",
-      "/talks/2025-slaca-blood.html",
-      "/talks/2022-ultimate-consequences.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-04.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-11.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-12.html",
-    "items": [
-      "/posts/ice-activations/index.html",
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-03.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2025-02.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2025-06.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2025-07.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-09.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-08.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2025-12.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2025-05.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-06.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-07.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-05.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/months/2026-10.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
-    ]
-  },
-  {
-    "listing": "/feed.html",
-    "items": [
-      "/posts/ice-activations/index.html",
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-19-eisenkot-continues-strikes.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html",
-      "/micro/2026-12-04-go-see-naza.html",
-      "/micro/2026-12-02-altruists-race-poly-money.html",
-      "/micro/2026-11-26-waymo-transit-lane.html",
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/micro/2026-11-02-tab-stash-zotero.html",
-      "/posts/deadly-rural-indigenous.html",
-      "/micro/2026-10-26-leiris-1951.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html",
-      "/talks/2026-erip-geog-violence.html",
-      "/talks/2026-wikimania-automating.html",
-      "/micro/2026-06-01-wikipedia-in-my-research.html"
     ]
   },
   {
@@ -610,6 +289,391 @@
     ]
   },
   {
+    "listing": "/feed.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-04.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-11.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-12.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-03.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2025-02.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2025-06.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2025-07.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-09.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-08.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2025-12.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2025-05.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-06.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-07.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-05.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/months/2026-10.html",
+    "items": [
+      "/posts/ice-activations/index.html",
+      "/micro/2026-12-27-ice-gao-healthcare.html",
+      "/micro/2026-12-27-private-ice-states-implications.html",
+      "/micro/2026-12-27-private-operator-thread.html",
+      "/micro/2026-12-19-eisenkot-continues-strikes.html",
+      "/micro/2026-12-17-ice-detention-map-commons.html",
+      "/micro/2026-12-04-go-see-naza.html",
+      "/micro/2026-12-02-altruists-race-poly-money.html",
+      "/micro/2026-11-26-waymo-transit-lane.html",
+      "/micro/2026-11-11-huang-colom-headlines.html",
+      "/micro/2026-11-02-tab-stash-zotero.html",
+      "/posts/deadly-rural-indigenous.html",
+      "/micro/2026-10-26-leiris-1951.html",
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html",
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
+    ]
+  },
+  {
+    "listing": "/talks.html",
+    "items": [
+      "/talks/2026-erip-geog-violence.html",
+      "/talks/2026-wikimania-automating.html",
+      "/talks/2021-aag-blocks.html",
+      "/talks/2025-wcna-interview.html",
+      "/talks/2025-slaca-blood.html",
+      "/talks/2022-ultimate-consequences.html"
+    ]
+  },
+  {
+    "listing": "/tags/lasalle-corrections.html",
+    "items": [
+      "/micro/2026-12-27-private-operator-thread.html"
+    ]
+  },
+  {
     "listing": "/tags/cryptocurrency.html",
     "items": [
       "/micro/2026-12-02-altruists-race-poly-money.html"
@@ -636,6 +700,10 @@
     ]
   },
   {
+    "listing": "/tags/anti-imperialism.html",
+    "items": []
+  },
+  {
     "listing": "/tags/ai-failure-modes.html",
     "items": []
   },
@@ -650,39 +718,59 @@
     ]
   },
   {
-    "listing": "/tags/protest.html",
+    "listing": "/tags/dhs.html",
     "items": []
   },
   {
-    "listing": "/tags/race.html",
-    "items": [
-      "/micro/2026-12-02-altruists-race-poly-money.html"
-    ]
-  },
-  {
-    "listing": "/tags/archives.html",
+    "listing": "/tags/physics.html",
     "items": []
   },
   {
-    "listing": "/tags/vijay-prashad.html",
+    "listing": "/tags/dario-amodei.html",
+    "items": [
+      "/posts/superintelligence-alternate-hypotheses.html",
+      "/posts/unpacking-hugging-face.html"
+    ]
+  },
+  {
+    "listing": "/tags/hugging-face-incident.html",
+    "items": [
+      "/posts/unpacking-hugging-face.html"
+    ]
+  },
+  {
+    "listing": "/tags/michel-leiris.html",
+    "items": [
+      "/micro/2026-10-26-leiris-1951.html"
+    ]
+  },
+  {
+    "listing": "/tags/iran.html",
     "items": []
   },
   {
-    "listing": "/tags/science.html",
+    "listing": "/tags/health-care.html",
     "items": [
-      "/posts/superintelligence-alternate-hypotheses.html"
+      "/micro/2026-12-27-ice-gao-healthcare.html"
     ]
   },
   {
-    "listing": "/tags/the-future.html",
+    "listing": "/tags/rabbit-hole-documentary.html",
     "items": [
-      "/posts/superintelligence-alternate-hypotheses.html"
+      "/micro/2026-06-01-wikipedia-in-my-research.html"
     ]
   },
   {
-    "listing": "/tags/ftx.html",
+    "listing": "/tags/bolivia.html",
     "items": [
-      "/micro/2026-12-02-altruists-race-poly-money.html"
+      "/posts/deadly-rural-indigenous.html",
+      "/talks/2026-erip-geog-violence.html"
+    ]
+  },
+  {
+    "listing": "/tags/jacob-coxon.html",
+    "items": [
+      "/posts/unpacking-hugging-face.html"
     ]
   },
   {
@@ -692,19 +780,25 @@
     ]
   },
   {
-    "listing": "/tags/transit.html",
+    "listing": "/tags/geo-group.html",
     "items": [
-      "/micro/2026-11-26-waymo-transit-lane.html"
+      "/micro/2026-12-27-private-operator-thread.html"
     ]
   },
   {
-    "listing": "/tags/paul-rivet.html",
+    "listing": "/tags/naza.html",
     "items": []
   },
   {
-    "listing": "/tags/chatgpt.html",
+    "listing": "/tags/palestine.html",
     "items": [
-      "/posts/superintelligence-alternate-hypotheses.html"
+      "/micro/2026-12-04-go-see-naza.html"
+    ]
+  },
+  {
+    "listing": "/tags/georgia.html",
+    "items": [
+      "/micro/2026-12-27-private-ice-states-implications.html"
     ]
   },
   {
@@ -719,14 +813,20 @@
     "items": []
   },
   {
-    "listing": "/tags/generative-ai.html",
+    "listing": "/tags/borders.html",
+    "items": []
+  },
+  {
+    "listing": "/tags/anthropic.html",
     "items": [
       "/posts/unpacking-hugging-face.html"
     ]
   },
   {
-    "listing": "/tags/uncategorized.html",
-    "items": []
+    "listing": "/tags/indigenous.html",
+    "items": [
+      "/posts/deadly-rural-indigenous.html"
+    ]
   },
   {
     "listing": "/tags/genocide.html",
@@ -751,73 +851,24 @@
     "items": []
   },
   {
-    "listing": "/tags/artificial-intelligence.html",
-    "items": [
-      "/micro/2026-11-11-huang-colom-headlines.html",
-      "/posts/superintelligence-alternate-hypotheses.html",
-      "/posts/unpacking-hugging-face.html"
-    ]
+    "listing": "/tags/chaos-theory.html",
+    "items": []
   },
   {
-    "listing": "/tags/film.html",
-    "items": [
-      "/micro/2026-12-04-go-see-naza.html"
-    ]
-  },
-  {
-    "listing": "/tags/racial-geography.html",
-    "items": [
-      "/posts/deadly-rural-indigenous.html",
-      "/talks/2026-erip-geog-violence.html"
-    ]
-  },
-  {
-    "listing": "/tags/anthropology.html",
+    "listing": "/tags/colonialism.html",
     "items": [
       "/micro/2026-10-26-leiris-1951.html"
     ]
   },
   {
-    "listing": "/tags/mission-dakar-djibouti.html",
+    "listing": "/tags/print-and-post.html",
     "items": []
   },
   {
-    "listing": "/tags/human-rights.html",
+    "listing": "/tags/san-francisco.html",
     "items": [
-      "/micro/2026-12-17-ice-detention-map-commons.html"
+      "/micro/2026-11-26-waymo-transit-lane.html"
     ]
-  },
-  {
-    "listing": "/tags/yuval-abraham.html",
-    "items": []
-  },
-  {
-    "listing": "/pubs.html",
-    "items": [
-      "/pubs/2024-bsj-violence.html",
-      "/pubs/2024-jlas-lethal-repression.html"
-    ]
-  },
-  {
-    "listing": "/threads/bolivia-municipal-data.html",
-    "items": []
-  },
-  {
-    "listing": "/tags/ice.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html",
-      "/micro/2026-12-27-private-ice-states-implications.html",
-      "/micro/2026-12-27-private-operator-thread.html",
-      "/micro/2026-12-17-ice-detention-map-commons.html"
-    ]
-  },
-  {
-    "listing": "/tags/borders.html",
-    "items": []
-  },
-  {
-    "listing": "/tags/dhs.html",
-    "items": []
   },
   {
     "listing": "/tags/immigration.html",
@@ -832,65 +883,28 @@
     ]
   },
   {
-    "listing": "/tags/chaos-theory.html",
+    "listing": "/tags/foreign-policy.html",
     "items": []
   },
   {
-    "listing": "/tags/georgia.html",
-    "items": [
-      "/micro/2026-12-27-private-ice-states-implications.html"
-    ]
-  },
-  {
-    "listing": "/tags/electoral-politics.html",
-    "items": [
-      "/micro/2026-12-27-private-ice-states-implications.html"
-    ]
-  },
-  {
-    "listing": "/tags/health-care.html",
-    "items": [
-      "/micro/2026-12-27-ice-gao-healthcare.html"
-    ]
-  },
-  {
-    "listing": "/tags/philosophy.html",
+    "listing": "/tags/thinking-about-the-state.html",
     "items": []
   },
   {
-    "listing": "/tags/consciousness.html",
+    "listing": "/tags/israel.html",
+    "items": [
+      "/micro/2026-12-19-eisenkot-continues-strikes.html"
+    ]
+  },
+  {
+    "listing": "/pubs.html",
+    "items": [
+      "/pubs/2024-bsj-violence.html",
+      "/pubs/2024-jlas-lethal-repression.html"
+    ]
+  },
+  {
+    "listing": "/threads/bolivia-municipal-data.html",
     "items": []
-  },
-  {
-    "listing": "/tags/lasalle-corrections.html",
-    "items": [
-      "/micro/2026-12-27-private-operator-thread.html"
-    ]
-  },
-  {
-    "listing": "/tags/corecivic.html",
-    "items": [
-      "/micro/2026-12-27-private-operator-thread.html"
-    ]
-  },
-  {
-    "listing": "/tags/physics.html",
-    "items": []
-  },
-  {
-    "listing": "/tags/epistemology.html",
-    "items": []
-  },
-  {
-    "listing": "/tags/geo-group.html",
-    "items": [
-      "/micro/2026-12-27-private-operator-thread.html"
-    ]
-  },
-  {
-    "listing": "/tags/texas.html",
-    "items": [
-      "/micro/2026-12-27-private-ice-states-implications.html"
-    ]
   }
 ]
