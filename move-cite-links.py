@@ -3,14 +3,15 @@
 # URLs that cannot be paired with a title are left in place.
 #
 # Handles two Quarto footnote pathways:
-#   - endnotes: <li id="fnN"> items whose citations sit in <span class="citation">
+#   - endnotes: <li id="fnN"> items (citation text is bare; URLs moved onto
+#     the first quoted or italic title inside the note)
 #   - margin notes (reference-location: margin): <div id="fnN"> items whose
 #     content starts with <sup>N</sup> and is the bare citation
 import re
 import sys
 import glob
 
-TITLE = re.compile(r'<span>“.*?”</span>|<em>.*?</em>', re.S)
+TITLE = re.compile(r'<span>“.*?”</span>|<span>«.*?»</span>|<em>.*?</em>', re.S)
 URL = re.compile(r'<a\s+href="(https?://[^"]+)"[^>]*>(.*?)</a>', re.S)
 CITE = re.compile(r'<span class="citation"[^>]*>.*?\)</span>', re.S)
 NOTE = re.compile(r'<li id="fn\d+".*?</li>|<div id="fn\d+".*?</div>', re.S)
@@ -52,7 +53,7 @@ def process_note(m):
     block = m.group(0)
     if '<span class="citation"' in block:
         return CITE.sub(move_urls, block)
-    if MARGIN.match(block):
+    if MARGIN.match(block) or block.startswith('<li id="fn'):
         return move_urls(block)
     return block
 

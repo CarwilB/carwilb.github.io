@@ -6,6 +6,15 @@
    are defined site-wide in site-palette.css (raspberry in light,
    terracotta in dark) so posts and pages can use them too. */
 
+/* ---- Standard media width ----
+   .feed-inline-media floats at two-fifths of the item body column; that is
+   the feed's standard image width. Feed-pull thumbnails and blog-card
+   images are sized to match it on desktop (narrow screens go full width
+   via the single-column grid below). */
+:root {
+  --feed-media-width: 40%;
+}
+
 .feed-tabs {
   display: flex;
   gap: 1.25rem;
@@ -92,6 +101,16 @@
   border-color: var(--feed-accent);
   color: var(--feed-accent-strong);
 }
+/* Dark mode: Bootstrap's tertiary-bg doesn't flip reliably in the slate
+   theme (chips came out white-on-white); pin the chip colors explicitly. */
+body.quarto-dark .feed-tag {
+  background: #2c3237;
+  color: #e9ecef;
+  border-color: rgba(233, 231, 236, 0.55);
+}
+body.quarto-dark .feed-tag:hover {
+  color: var(--feed-accent-strong);
+}
 
 /* Horizontal link card to a related blog post (blog-* front matter on
    a micro item, or the same markup emitted by micro-chrome.lua) */
@@ -130,6 +149,19 @@ body.quarto-dark .feed-bloglink {
   border-color: rgba(224, 138, 103, 0.35);
 }
 body.quarto-dark .feed-bloglink-thumb img { opacity: 0.92; }
+
+/* Desktop: the card's thumbnail takes the standard media width (two-fifths
+   of the card, ≈ two-fifths of the item body). Narrow screens keep the
+   compact fixed-width thumb. */
+@media (min-width: 768px) {
+  .feed-bloglink {
+    grid-template-columns: var(--feed-media-width) minmax(0, 1fr);
+  }
+  .feed-bloglink-thumb img {
+    width: 100%;
+    height: auto;
+  }
+}
 
 /* Quotation box */
 .feed-quote {
@@ -173,6 +205,19 @@ body.quarto-dark .feed-bloglink-thumb img { opacity: 0.92; }
   border-radius: 4px;
   border: 1px solid var(--bs-border-color);
 }
+/* Desktop: the pull's thumbnail column widens to the standard media width
+   (two-fifths of the item body, computed against the full grid so the text
+   column keeps its share), and the image keeps its natural aspect like the
+   inline media float. Narrow screens stay full width. */
+@media (min-width: 768px) {
+  .feed-item-post {
+    grid-template-columns:
+      calc((100% - 170px - 1.5rem) * 0.4) minmax(0, 1fr) 170px;
+  }
+  .feed-post-image img {
+    height: auto;
+  }
+}
 .feed-actions a { font-weight: 600; margin-right: 0.75rem; }
 
 /* Thread marker on feed items */
@@ -183,7 +228,7 @@ body.quarto-dark .feed-bloglink-thumb img { opacity: 0.92; }
    listing description). */
 .feed-inline-media {
   float: left;
-  width: 33%;
+  width: var(--feed-media-width);
   margin: 0.2rem 1rem 0.4rem 0;
 }
 /* image-side: right front matter floats the image on the right instead */

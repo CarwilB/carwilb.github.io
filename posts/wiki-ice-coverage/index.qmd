@@ -3,7 +3,7 @@ title: "ICE detention facilities in red on Wikipedia"
 subtitle: "Mapping Wikipedia articles on immigration detention and how you can help complete the picture"
 description: "Mapping Wikipedia articles on immigration detention and how you can help complete the picture"
 author: "Carwil Bjork-James"
-date: last-modified
+date: "2026-12-17"
 image: coverage_map_screenshot.png
 format:
   html:
@@ -187,7 +187,13 @@ If you're creating a new article, please remember to follow Wikipedia guidelines
 
 ### Ranked worklist: the top `{r} n_need_80` facilities
 
-The largest unconnected facilities, in article-creation order. The **article** column links to Wikipedia's create page for the best candidate title (the facility's name where no candidate title is pinned), shown in red as a red link would be on Wikipedia. The milestone column marks the ranks at which the listed coverage thresholds are first reached; row **`{r} n_need_80`** is the last one needed to cover 80% of the not-yet-connected population.
+The largest unconnected facilities, in article-creation order. The **article** column links to Wikipedia's create page for the best candidate title (the facility's name where no candidate title is pinned), shown in red as a red link would be on Wikipedia. Facilities that have gained a Wikipedia page since publication link in blue instead, as explained under the table. The milestone column marks the ranks at which the listed coverage thresholds are first reached; row **`{r} n_need_80`** is the last one needed to cover 80% of the not-yet-connected population.
+
+::: column-margin
+::: callout-note
+**Blue links** are facilities added to Wikipedia since this analysis on December 17: new articles at their listed titles, and redirects that now land on live coverage (e.g., Desert View Annex to the Adelanto article). Rankings and coverage figures are unchanged.
+:::
+:::
 
 ```{r}
 #| label: worklist
@@ -210,6 +216,32 @@ create_link <- function(title) {
           url, htmltools::htmlEscape(title))
 }
 
+# Facilities that have gained a Wikipedia page since this analysis was
+# published (scanned 2026-12-29 by following each create-page link; the
+# analysis, rankings, and coverage figures below are unchanged). These link
+# in blue, as an existing Wikipedia page would; see the callout under the
+# table.
+added_since <- c(
+  "Krome North Service Processing Center",
+  "Golden State Annex",
+  "Mesa Verde ICE Processing Center",
+  "Desert View Annex",
+  "Alexandria Staging Facility"
+)
+
+wiki_page_link <- function(facility, title) {
+  added <- facility %in% added_since
+  ifelse(
+    added,
+    sprintf(
+      '<a href="https://en.wikipedia.org/wiki/%s" target="_blank">%s</a>',
+      utils::URLencode(title, reserved = TRUE),
+      htmltools::htmlEscape(title)
+    ),
+    create_link(title)
+  )
+}
+
 unc |>
   slice_head(n = n_need_80) |>
   mutate(
@@ -224,7 +256,7 @@ unc |>
       .default = ""
     ),
     article_title = if_else(candidate_title, link_target, facility_name),
-    article = create_link(article_title)
+    article = wiki_page_link(facility_name, article_title)
   ) |>
   select(rank, facility_name, adp, article,
          `cum. all detainees`, `cum. unconnected`, milestone) |>

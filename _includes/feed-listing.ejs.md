@@ -50,9 +50,12 @@ const hostLabel = (u) => {
 };
 // Anchor id for an item, derived from its local path; used by the
 // permalink fragment (#feed-<slug>) in date links and RSS links.
+// Posts laid out as <dir>/index.qmd fall back to the directory name so
+// that two such pulls don't collide on "feed-index".
 const itemAnchor = (item) => {
-  const base = String(item.path || "").split("/").pop()
-    .replace(/\.(qmd|yml|md|html)$/, "");
+  const parts = String(item.path || "").split("/").filter((p) => p && p !== "." && p !== "..");
+  let base = (parts.pop() || "").replace(/\.(qmd|yml|md|html)$/, "");
+  if (!base || base === "index") base = parts.pop() || base;
   return "feed-" + (base || slugTag(item.title || "item"));
 };
 // Thread membership: items arrive sorted date-descending.
